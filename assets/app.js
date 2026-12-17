@@ -30,14 +30,15 @@
       (isUnv(c.s) ? `<span class="unv" title="一句话来自参考表格，尚未核实">待核</span>` : "") + `</button>`;
   }
 
+  const SL = () => IND.share_basis?.label || "成本占比";
   function segBox(seg) {
     const has = seg.share && seg.share.v != null, sub = has && (seg.share.of || seg.share.in);
     const tipt = has ? esc((seg.share.note || "") + "｜" + (IND.sources[seg.share.s]?.org || "")) : "";
     const inTip = has && seg.share.in ? esc("已含在" + seg.share.in.map(segName).join("、") + "里，不再相加｜") : "";
     const sh = !has ? "" : seg.share.of
       ? `<span class="share" data-tipt="${tipt}"><span class="subtag">子项</span>占${esc(segName(seg.share.of))} <b>${seg.share.v}%</b></span>`
-      : sub ? `<span class="share" data-tipt="${inTip}${tipt}"><span class="subtag">子项</span>成本占比 <b>${seg.share.v}%</b></span>`
-      : `<span class="share" data-tipt="${tipt}">成本占比 <b>${seg.share.v}%</b></span>`;
+      : sub ? `<span class="share" data-tipt="${inTip}${tipt}"><span class="subtag">子项</span>${SL()} <b>${seg.share.v}%</b></span>`
+      : `<span class="share" data-tipt="${tipt}">${SL()} <b>${seg.share.v}%</b></span>`;
     const bar = has ? `<div class="sbar${sub ? " sub" : ""}"><i style="width:${Math.min(100, seg.share.v)}%"></i></div>` : `<div style="height:6px"></div>`;
     const loc = seg.localization?.t ? `<p class="loc">国产化：${esc(seg.localization.t)}</p>` : "";
     const leaders = seg.companies.filter(c => c.leader), rest = seg.companies.filter(c => !c.leader);
@@ -54,8 +55,8 @@
     for (const st of IND.chain) for (const g of st.groups) for (const sg of g.segments)
       if (sg.share && sg.share.v != null && !sg.share.of && !sg.share.in) { sum += sg.share.v; items.push(`${esc(sg.name)} ${sg.share.v}%`); }
     const S = IND.sources[b.s];
-    return `<div class="basis"><b>成本占比口径：</b>${esc(b.t)}（${esc(S?.org || "")}，${esc(S?.date || "")}）。下列环节合计 <b class="num">${Math.round(sum * 10) / 10}%</b>${b.rest ? "，" + esc(b.rest) : ""}。
-      <span class="note">标「子项」的环节已含在别的环节里（例如零件含在关节总成里），不参与合计；设备和下游应用不计入成本。</span></div>`;
+    return `<div class="basis"><b>${SL()}口径：</b>${esc(b.t)}（${esc(S?.org || "")}，${esc(S?.date || "")}）。下列环节合计 <b class="num">${Math.round(sum * 10) / 10}%</b>${b.rest ? "，" + esc(b.rest) : ""}。
+      <span class="note">标「子项」的环节已含在别的环节里（例如零件含在关节总成里），不参与合计${b.label ? "" : "；设备和下游应用不计入成本"}。</span></div>`;
   }
   function renderChain() {
     return `${basisLine()}<div class="chain">${IND.chain.map(st => `<section class="stage ${st.color}">
@@ -96,7 +97,7 @@
     const ov = s.overseas.length ? `<ul class="ovs">${s.overseas.map(o => `<li><b>${esc(COMP[o.id]?.name || o.id)}</b> <span class="mk">${MK[COMP[o.id]?.market] || ""}</span> ${esc(o.t)}${cites(o.s)}</li>`).join("")}</ul>` : `<span class="note">暂无</span>`;
     const ld = s.companies.filter(c => c.leader);
     open(`<div class="segd"><div class="ch"><h2>${esc(s.name)}</h2><span class="code">${esc(st.stage)}</span></div>
-      ${s.share && s.share.v != null ? `<p><span class="lab">${s.share.of ? "占" + esc(segName(s.share.of)) : "成本占比"}</span><b class="num">${s.share.v}%</b> <span class="note">${s.share.in ? esc("子项，已含在" + s.share.in.map(segName).join("、") + "里，不再相加。") : ""}${esc(s.share.note || "")}</span>${cites([s.share.s])}</p>` : ""}
+      ${s.share && s.share.v != null ? `<p><span class="lab">${s.share.of ? "占" + esc(segName(s.share.of)) : SL()}</span><b class="num">${s.share.v}%</b> <span class="note">${s.share.in ? esc("子项，已含在" + s.share.in.map(segName).join("、") + "里，不再相加。") : ""}${esc(s.share.note || "")}</span>${cites([s.share.s])}</p>` : ""}
       <p><span class="lab">技术壁垒</span>${esc(s.barrier || "暂无")}</p>
       <p><span class="lab">国产化</span>${esc(s.localization?.t || "暂无可靠数据")}${cites(s.localization?.s)}</p>
       <p><span class="lab">与海外差距</span>${esc(s.gap?.t || "暂无可靠数据")}${cites(s.gap?.s)}</p>
@@ -219,7 +220,7 @@
       ${hitHtml}
       <p class="tag">${esc(ind.tagline)}</p>
       <div class="stgs">${stages}</div>
-      ${top ? `<div class="row"><span class="lab">成本大头</span><span>${top}</span></div>` : ""}
+      ${top ? `<div class="row"><span class="lab">${ind.share_basis?.label ? "规模大头" : "成本大头"}</span><span>${top}</span></div>` : ""}
       <div class="row"><span class="lab">龙头</span><span>${ld || "暂未认定"}</span></div>
       <div class="ift"><span><b class="num">${st.cos}</b> 家公司（A股 <b class="num">${st.a}</b>）</span>
         ${st.unv ? `<span class="unv">${st.unv} 条说法待核实</span>` : ""}<span class="go">${hits && hits.length === 1 ? "看这家公司 →" : "查看产业链 →"}</span></div></a>`;

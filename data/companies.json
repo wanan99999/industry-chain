@@ -990,5 +990,157 @@
   "name": "浙富控股",
   "market": "A",
   "ex": "SZ"
+ },
+ "000420": {
+  "name": "吉林化纤",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000501": {
+  "name": "武商集团",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000530": {
+  "name": "冰山冷热",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000558": {
+  "name": "天府文旅",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000811": {
+  "name": "冰轮环境",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000888": {
+  "name": "峨眉山A",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002051": {
+  "name": "中工国际",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002159": {
+  "name": "三特索道",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002639": {
+  "name": "雪人集团",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002659": {
+  "name": "凯文教育",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002701": {
+  "name": "奥瑞金",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002707": {
+  "name": "众信旅游",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002780": {
+  "name": "三夫户外",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002878": {
+  "name": "元隆雅图",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002899": {
+  "name": "英派斯",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300005": {
+  "name": "探路者",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300859": {
+  "name": "西域旅游",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301010": {
+  "name": "晶雪节能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301058": {
+  "name": "中粮科工",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600158": {
+  "name": "中体产业",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600325": {
+  "name": "华发股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600697": {
+  "name": "欧亚集团",
+  "market": "A",
+  "ex": "SH"
+ },
+ "601188": {
+  "name": "龙江交通",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603099": {
+  "name": "长白山",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-technoalpin": {
+  "name": "天冰（TechnoAlpin）",
+  "market": "EU"
+ },
+ "x-prinoth": {
+  "name": "普瑞诺特（Prinoth）",
+  "market": "EU"
+ },
+ "x-kassbohrer": {
+  "name": "凯斯鲍尔（Kässbohrer）",
+  "market": "EU"
+ },
+ "x-doppelmayr": {
+  "name": "多贝玛亚（Doppelmayr）",
+  "market": "EU"
+ },
+ "x-amer": {
+  "name": "亚玛芬体育（Amer Sports）",
+  "market": "US"
+ },
+ "x-carving": {
+  "name": "北京卡宾滑雪集团",
+  "market": "PRIVATE"
+ },
+ "x-xuangong": {
+  "name": "河钢集团宣工公司",
+  "market": "PRIVATE"
+ },
+ "x-snowmiracle": {
+  "name": "热雪奇迹",
+  "market": "PRIVATE"
  }
 }
