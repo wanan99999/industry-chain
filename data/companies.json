@@ -364,5 +364,447 @@
   "name": "栗村化学",
   "market": "KR",
   "code": "008730.KS"
+ },
+ "300007": {
+  "name": "汉威科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300024": {
+  "name": "机器人",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300083": {
+  "name": "创世纪",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300100": {
+  "name": "双林股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300124": {
+  "name": "汇川技术",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300258": {
+  "name": "精锻科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300354": {
+  "name": "东华测试",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300403": {
+  "name": "汉宇集团",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300503": {
+  "name": "昊志机电",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300580": {
+  "name": "贝斯特",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300607": {
+  "name": "拓斯达",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300660": {
+  "name": "江苏雷利",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300718": {
+  "name": "长盛轴承",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300809": {
+  "name": "华辰装备",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301368": {
+  "name": "丰立智能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301413": {
+  "name": "安培龙",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301525": {
+  "name": "儒竞科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301550": {
+  "name": "斯菱智驱",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "601100": {
+  "name": "恒立液压",
+  "market": "A",
+  "ex": "SH"
+ },
+ "601689": {
+  "name": "拓普集团",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603009": {
+  "name": "北特科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603121": {
+  "name": "华培动力",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603662": {
+  "name": "柯力传感",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603667": {
+  "name": "五洲新春",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603728": {
+  "name": "鸣志电器",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603915": {
+  "name": "国茂股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688017": {
+  "name": "绿的谐波",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688028": {
+  "name": "沃尔德",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688052": {
+  "name": "纳芯微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688071": {
+  "name": "华依科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688160": {
+  "name": "步科股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688165": {
+  "name": "埃夫特",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688279": {
+  "name": "峰岹科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688286": {
+  "name": "敏芯股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688320": {
+  "name": "禾川科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688322": {
+  "name": "奥比中光",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688582": {
+  "name": "芯动联科",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688698": {
+  "name": "伟创电气",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688836": {
+  "name": "宇树科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "920491": {
+  "name": "奥迪威",
+  "market": "A",
+  "ex": "BJ"
+ },
+ "920593": {
+  "name": "鼎智科技",
+  "market": "A",
+  "ex": "BJ"
+ },
+ "002472": {
+  "name": "双环传动",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002896": {
+  "name": "中大力德",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000837": {
+  "name": "秦川机床",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002975": {
+  "name": "博杰股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "001306": {
+  "name": "夏厦精密",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "003021": {
+  "name": "兆威机电",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002139": {
+  "name": "拓邦股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002338": {
+  "name": "奥普光电",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002979": {
+  "name": "雷赛智能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002050": {
+  "name": "三花智控",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002046": {
+  "name": "国机精工",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000970": {
+  "name": "中科三环",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002520": {
+  "name": "日发精机",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002031": {
+  "name": "巨轮智能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002747": {
+  "name": "埃斯顿",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002553": {
+  "name": "南方精工",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-hds": {
+  "name": "哈默纳科",
+  "market": "JP",
+  "code": "6324.T"
+ },
+ "x-nab": {
+  "name": "纳博特斯克",
+  "market": "JP",
+  "code": "6268.T"
+ },
+ "x-thk": {
+  "name": "THK",
+  "market": "JP",
+  "code": "6481.T"
+ },
+ "x-nsk": {
+  "name": "NSK",
+  "market": "JP",
+  "code": "6471.T"
+ },
+ "x-schaeffler": {
+  "name": "舍弗勒",
+  "market": "EU",
+  "code": "SHA0.DE"
+ },
+ "x-skf": {
+  "name": "SKF",
+  "market": "EU",
+  "code": "SKF-B.ST"
+ },
+ "x-stm": {
+  "name": "意法半导体",
+  "market": "US",
+  "code": "STM"
+ },
+ "x-tesla": {
+  "name": "特斯拉",
+  "market": "US",
+  "code": "TSLA"
+ },
+ "x-nv": {
+  "name": "英伟达",
+  "market": "US",
+  "code": "NVDA"
+ },
+ "x-ub": {
+  "name": "优必选",
+  "market": "HK",
+  "code": "9880.HK"
+ },
+ "x-geely": {
+  "name": "吉利汽车",
+  "market": "HK",
+  "code": "0175.HK"
+ },
+ "x-bmw": {
+  "name": "宝马集团",
+  "market": "EU",
+  "code": "BMW.DE"
+ },
+ "x-gxo": {
+  "name": "GXO",
+  "market": "US",
+  "code": "GXO"
+ },
+ "x-nt": {
+  "name": "南通振康",
+  "market": "PRIVATE"
+ },
+ "x-neugart": {
+  "name": "纽卡特",
+  "market": "PRIVATE"
+ },
+ "x-wittenstein": {
+  "name": "威腾斯坦",
+  "market": "PRIVATE"
+ },
+ "x-nj": {
+  "name": "南京工艺",
+  "market": "PRIVATE"
+ },
+ "x-kollmorgen": {
+  "name": "科尔摩根",
+  "market": "PRIVATE"
+ },
+ "x-maxon": {
+  "name": "Maxon",
+  "market": "PRIVATE"
+ },
+ "x-heidenhain": {
+  "name": "海德汉",
+  "market": "PRIVATE"
+ },
+ "x-tamagawa": {
+  "name": "多摩川",
+  "market": "PRIVATE"
+ },
+ "x-faulhaber": {
+  "name": "Faulhaber",
+  "market": "PRIVATE"
+ },
+ "x-xinjian": {
+  "name": "新剑传动",
+  "market": "PRIVATE"
+ },
+ "x-blue": {
+  "name": "蓝点触控",
+  "market": "PRIVATE"
+ },
+ "x-kunwei": {
+  "name": "坤维科技",
+  "market": "PRIVATE"
+ },
+ "x-yuli": {
+  "name": "宇立仪器",
+  "market": "PRIVATE"
+ },
+ "x-ati": {
+  "name": "ATI",
+  "market": "PRIVATE"
+ },
+ "x-tekscan": {
+  "name": "Tekscan",
+  "market": "PRIVATE"
+ },
+ "x-bosch": {
+  "name": "博世",
+  "market": "PRIVATE"
+ },
+ "x-reishauer": {
+  "name": "莱斯豪尔",
+  "market": "PRIVATE"
+ },
+ "x-agibot": {
+  "name": "智元机器人",
+  "market": "PRIVATE"
+ },
+ "x-galbot": {
+  "name": "银河通用",
+  "market": "PRIVATE"
+ },
+ "x-leju": {
+  "name": "乐聚机器人",
+  "market": "PRIVATE"
+ },
+ "x-figure": {
+  "name": "Figure",
+  "market": "PRIVATE"
+ },
+ "x-boston": {
+  "name": "波士顿动力",
+  "market": "PRIVATE"
+ },
+ "x-agility": {
+  "name": "Agility",
+  "market": "PRIVATE"
  }
 }

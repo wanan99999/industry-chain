@@ -1,3 +1,10 @@
 [
-  {"id": "solid-state-battery", "name": "固态电池"}
+  {
+    "id": "solid-state-battery",
+    "name": "固态电池"
+  },
+  {
+    "id": "humanoid-robot",
+    "name": "人形机器人"
+  }
 ]

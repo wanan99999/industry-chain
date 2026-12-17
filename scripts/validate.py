@@ -167,6 +167,10 @@ for item in lst:
                 E(f"{tag} {sg.get('name')} 子项 of={sh['of']} 不是本行业的环节 id")
             elif not (segs_all[sh["of"]].get("share") or {}).get("v"):
                 E(f"{tag} {sg.get('name')} 子项的上一级 {sh['of']} 没有成本占比")
+        elif sh.get("in"):
+            for pid in sh["in"]:
+                if pid not in segs_all:
+                    E(f"{tag} {sg.get('name')} 子项 in 里的 {pid} 不是本行业的环节 id")
         else:
             tot += sh["v"]; n_sh += 1
     if n_sh:

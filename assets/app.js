@@ -1,7 +1,7 @@
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
-  const MK = {A: "A股", HK: "港股", US: "美股", JP: "日股", KR: "韩股", TW: "台股", PRIVATE: "未上市"};
+  const MK = {A: "A股", HK: "港股", US: "美股", JP: "日股", KR: "韩股", TW: "台股", EU: "欧股", PRIVATE: "未上市"};
   const get = u => fetch(u + "?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
   let IND, COMP, Q, SRC_NO, VIEW = "chain";
 
@@ -31,10 +31,12 @@
   }
 
   function segBox(seg) {
-    const has = seg.share && seg.share.v != null, sub = has && seg.share.of;
+    const has = seg.share && seg.share.v != null, sub = has && (seg.share.of || seg.share.in);
     const tipt = has ? esc((seg.share.note || "") + "｜" + (IND.sources[seg.share.s]?.org || "")) : "";
-    const sh = !has ? "" : sub
+    const inTip = has && seg.share.in ? esc("已含在" + seg.share.in.map(segName).join("、") + "里，不再相加｜") : "";
+    const sh = !has ? "" : seg.share.of
       ? `<span class="share" data-tipt="${tipt}"><span class="subtag">子项</span>占${esc(segName(seg.share.of))} <b>${seg.share.v}%</b></span>`
+      : sub ? `<span class="share" data-tipt="${inTip}${tipt}"><span class="subtag">子项</span>成本占比 <b>${seg.share.v}%</b></span>`
       : `<span class="share" data-tipt="${tipt}">成本占比 <b>${seg.share.v}%</b></span>`;
     const bar = has ? `<div class="sbar${sub ? " sub" : ""}"><i style="width:${Math.min(100, seg.share.v)}%"></i></div>` : `<div style="height:6px"></div>`;
     const loc = seg.localization?.t ? `<p class="loc">国产化：${esc(seg.localization.t)}</p>` : "";
@@ -50,10 +52,10 @@
     const b = IND.share_basis; if (!b) return "";
     let sum = 0, items = [];
     for (const st of IND.chain) for (const g of st.groups) for (const sg of g.segments)
-      if (sg.share && sg.share.v != null && !sg.share.of) { sum += sg.share.v; items.push(`${esc(sg.name)} ${sg.share.v}%`); }
+      if (sg.share && sg.share.v != null && !sg.share.of && !sg.share.in) { sum += sg.share.v; items.push(`${esc(sg.name)} ${sg.share.v}%`); }
     const S = IND.sources[b.s];
     return `<div class="basis"><b>成本占比口径：</b>${esc(b.t)}（${esc(S?.org || "")}，${esc(S?.date || "")}）。下列材料环节合计 <b class="num">${Math.round(sum * 10) / 10}%</b>${b.rest ? "，" + esc(b.rest) : ""}。
-      <span class="note">标「子项」的占比是占上一级环节的比例，已含在上一级里，不再相加；设备不计入材料成本。</span></div>`;
+      <span class="note">标「子项」的环节已含在别的环节里（例如零件含在关节总成里），不参与合计；设备和下游应用不计入成本。</span></div>`;
   }
   function renderChain() {
     return `${basisLine()}<div class="chain">${IND.chain.map(st => `<section class="stage ${st.color}">
@@ -94,7 +96,7 @@
     const ov = s.overseas.length ? `<ul class="ovs">${s.overseas.map(o => `<li><b>${esc(COMP[o.id]?.name || o.id)}</b> <span class="mk">${MK[COMP[o.id]?.market] || ""}</span> ${esc(o.t)}${cites(o.s)}</li>`).join("")}</ul>` : `<span class="note">暂无</span>`;
     const ld = s.companies.filter(c => c.leader);
     open(`<div class="segd"><div class="ch"><h2>${esc(s.name)}</h2><span class="code">${esc(st.stage)}</span></div>
-      ${s.share && s.share.v != null ? `<p><span class="lab">${s.share.of ? "占" + esc(segName(s.share.of)) : "成本占比"}</span><b class="num">${s.share.v}%</b> <span class="note">${esc(s.share.note || "")}</span>${cites([s.share.s])}</p>` : ""}
+      ${s.share && s.share.v != null ? `<p><span class="lab">${s.share.of ? "占" + esc(segName(s.share.of)) : "成本占比"}</span><b class="num">${s.share.v}%</b> <span class="note">${s.share.in ? esc("子项，已含在" + s.share.in.map(segName).join("、") + "里，不再相加。") : ""}${esc(s.share.note || "")}</span>${cites([s.share.s])}</p>` : ""}
       <p><span class="lab">技术壁垒</span>${esc(s.barrier || "暂无")}</p>
       <p><span class="lab">国产化</span>${esc(s.localization?.t || "暂无可靠数据")}${cites(s.localization?.s)}</p>
       <p><span class="lab">与海外差距</span>${esc(s.gap?.t || "暂无可靠数据")}${cites(s.gap?.s)}</p>
@@ -206,7 +208,7 @@
       const n = x.groups.reduce((k, g) => k + g.segments.length, 0);
       return `<span class="stg ${x.color}"><b>${esc(x.stage)}</b>${n} 个环节</span>`;
     }).join("");
-    const top = st.segs.filter(x => x.s.share?.v != null && !x.s.share.of).sort((p, q) => q.s.share.v - p.s.share.v).slice(0, 3)
+    const top = st.segs.filter(x => x.s.share?.v != null && !x.s.share.of && !x.s.share.in).sort((p, q) => q.s.share.v - p.s.share.v).slice(0, 3)
       .map(x => `<span class="cs">${esc(x.s.name)} <b class="num">${x.s.share.v}%</b></span>`).join("");
     const ld = st.leaders.map(id => esc(COMP[id]?.name || id)).join("、");
     const hitHtml = hits && hits.length ? `<div class="hits">${hits.map(h => `<div><b>${esc(COMP[h.id]?.name || h.id)}</b>${COMP[h.id]?.market === "A" ? ` <span class="num note">${esc(h.id)}</span>` : ` <span class="mk">${MK[COMP[h.id]?.market] || ""}</span>`}
