@@ -155,6 +155,30 @@ for item in lst:
                             chk(c["ls"], f"{w} {nm} 龙头")
                             if all(src.get(i, {}).get("unverified") for i in c["ls"]):
                                 E(f"{tag} {w} {nm} 龙头依据不能只来自未核实来源")
+    # 成本占比合计：顶层（没有 of 的）占比加起来不能超过 100%；子项必须用 of 指向本行业已有环节
+    segs_all = {sg.get("id"): sg for st in ind.get("chain", []) for g in st.get("groups", []) for sg in g.get("segments", [])}
+    tot, n_sh = 0.0, 0
+    for sg in segs_all.values():
+        sh = sg.get("share")
+        if not sh or sh.get("v") is None:
+            continue
+        if sh.get("of"):
+            if sh["of"] not in segs_all:
+                E(f"{tag} {sg.get('name')} 子项 of={sh['of']} 不是本行业的环节 id")
+            elif not (segs_all[sh["of"]].get("share") or {}).get("v"):
+                E(f"{tag} {sg.get('name')} 子项的上一级 {sh['of']} 没有成本占比")
+        else:
+            tot += sh["v"]; n_sh += 1
+    if n_sh:
+        if tot > 100.5:
+            E(f"{tag} 顶层成本占比合计 {tot:.1f}% 超过 100%：有环节重复计算了，被包含的那项要加 \"of\" 改成子项")
+        if not ind.get("share_basis"):
+            E(f"{tag} 有成本占比但缺 share_basis（写明口径和出处）")
+        elif tot < 90:
+            W(f"{tag} 顶层成本占比合计只有 {tot:.1f}%，检查是否漏了环节，并在 share_basis.rest 写明其余部分")
+        print(f"{tag} 顶层成本占比合计 {tot:.1f}%")
+        if ind.get("share_basis"):
+            chk([ind["share_basis"].get("s")], "share_basis")
     for sid in src:
         if sid not in used:
             W(f"{tag} 出处 {sid} 没被任何地方引用")

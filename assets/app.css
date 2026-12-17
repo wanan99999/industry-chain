@@ -164,3 +164,7 @@ table.t td{font-family:var(--mono)}
 .hits{background:#fff8e6;border:1px solid #f0dca8;border-radius:8px;padding:6px 10px;margin:8px 0 4px;font-size:13px}
 .hits>div{margin:2px 0}
 .hseg{color:var(--ink2);margin-left:6px}
+.basis{background:#fff;border:1px solid var(--line);border-radius:8px;padding:9px 14px;font-size:13px;color:var(--ink2);margin:0 0 16px}
+.basis b{color:var(--ink)} .basis .note{display:block;margin-top:2px}
+.subtag{font-size:10px;color:var(--ink2);border:1px solid #b9c1cc;border-radius:3px;padding:0 3px;margin-right:4px}
+.sbar.sub i{opacity:.35;background:repeating-linear-gradient(45deg,currentColor 0 4px,transparent 4px 7px)}
