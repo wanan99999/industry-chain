@@ -1142,5 +1142,453 @@
  "x-snowmiracle": {
   "name": "热雪奇迹",
   "market": "PRIVATE"
+ },
+ "002738": {
+  "name": "中矿资源",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002497": {
+  "name": "雅化集团",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000408": {
+  "name": "藏格矿业",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002756": {
+  "name": "永兴材料",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000762": {
+  "name": "西藏矿业",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002240": {
+  "name": "盛新锂能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002176": {
+  "name": "江特电机",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300390": {
+  "name": "天华新能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000792": {
+  "name": "盐湖股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-sqm": {
+  "name": "SQM",
+  "market": "US",
+  "code": "SQM"
+ },
+ "301358": {
+  "name": "湖南裕能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300769": {
+  "name": "德方纳米",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688275": {
+  "name": "万润新能",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300432": {
+  "name": "富临精工",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603906": {
+  "name": "龙蟠科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688779": {
+  "name": "五矿新能",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002386": {
+  "name": "天原股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300035": {
+  "name": "中科电气",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "001301": {
+  "name": "尚太科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301349": {
+  "name": "信德新材",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-posco": {
+  "name": "浦项未来",
+  "market": "KR",
+  "code": "003670.KS"
+ },
+ "x-hui": {
+  "name": "惠强新材",
+  "market": "PRIVATE"
+ },
+ "x-zxr": {
+  "name": "中兴新材",
+  "market": "PRIVATE"
+ },
+ "002080": {
+  "name": "中材科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002108": {
+  "name": "沧州明珠",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-asahi": {
+  "name": "旭化成",
+  "market": "JP",
+  "code": "3407.T"
+ },
+ "301217": {
+  "name": "铜冠铜箔",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301150": {
+  "name": "中一科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301511": {
+  "name": "德福科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688388": {
+  "name": "嘉元科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-skc": {
+  "name": "SKC",
+  "market": "KR",
+  "code": "011790.KS"
+ },
+ "603876": {
+  "name": "鼎胜新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600219": {
+  "name": "南山铝业",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688516": {
+  "name": "奥特维",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300648": {
+  "name": "星云股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300490": {
+  "name": "华自科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300619": {
+  "name": "金银河",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-pnt": {
+  "name": "PNT",
+  "market": "KR",
+  "code": "137400.KQ"
+ },
+ "x-hi": {
+  "name": "海辰储能",
+  "market": "PRIVATE"
+ },
+ "x-calb": {
+  "name": "中创新航",
+  "market": "HK",
+  "code": "3931.HK"
+ },
+ "x-rept": {
+  "name": "瑞浦兰钧",
+  "market": "HK",
+  "code": "0666.HK"
+ },
+ "x-aesc": {
+  "name": "远景动力",
+  "market": "PRIVATE"
+ },
+ "x-cornex": {
+  "name": "楚能新能源",
+  "market": "PRIVATE"
+ },
+ "x-lishen": {
+  "name": "天津力神",
+  "market": "PRIVATE"
+ },
+ "002455": {
+  "name": "百川股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688411": {
+  "name": "海博思创",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-rong": {
+  "name": "融科储能",
+  "market": "PRIVATE"
+ },
+ "x-pun": {
+  "name": "北京普能",
+  "market": "PRIVATE"
+ },
+ "x-sumi": {
+  "name": "住友电工",
+  "market": "JP",
+  "code": "5802.T"
+ },
+ "300274": {
+  "name": "阳光电源",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002335": {
+  "name": "科华数据",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300827": {
+  "name": "上能电气",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-soar": {
+  "name": "索英电气",
+  "market": "PRIVATE"
+ },
+ "x-nari": {
+  "name": "南瑞继保",
+  "market": "PRIVATE"
+ },
+ "300693": {
+  "name": "盛弘股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603063": {
+  "name": "禾望电气",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002518": {
+  "name": "科士达",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-huawei": {
+  "name": "华为",
+  "market": "PRIVATE"
+ },
+ "300444": {
+  "name": "双杰电气",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-pe": {
+  "name": "Power Electronics",
+  "market": "PRIVATE"
+ },
+ "x-sma": {
+  "name": "SMA",
+  "market": "EU",
+  "code": "S92.DE"
+ },
+ "x-sedg": {
+  "name": "SolarEdge",
+  "market": "US",
+  "code": "SEDG"
+ },
+ "002402": {
+  "name": "和而泰",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301162": {
+  "name": "国能日新",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002837": {
+  "name": "英维克",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300990": {
+  "name": "同飞股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301018": {
+  "name": "申菱环境",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002454": {
+  "name": "松芝股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300499": {
+  "name": "高澜股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002960": {
+  "name": "青鸟消防",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300902": {
+  "name": "国安达",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-flu": {
+  "name": "Fluence",
+  "market": "US",
+  "code": "FLNC"
+ },
+ "601766": {
+  "name": "中国中车",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-env": {
+  "name": "远景能源",
+  "market": "PRIVATE"
+ },
+ "688599": {
+  "name": "天合光能",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688676": {
+  "name": "金盘科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600522": {
+  "name": "中天科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-rh": {
+  "name": "融和元储",
+  "market": "PRIVATE"
+ },
+ "x-xyz": {
+  "name": "新源智储",
+  "market": "PRIVATE"
+ },
+ "x-sing": {
+  "name": "奇点能源",
+  "market": "PRIVATE"
+ },
+ "688063": {
+  "name": "派能科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "605117": {
+  "name": "德业股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300763": {
+  "name": "锦浪科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301658": {
+  "name": "首航新能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002184": {
+  "name": "海得控制",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300772": {
+  "name": "运达股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688248": {
+  "name": "南网科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300982": {
+  "name": "苏文电能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-toshiba": {
+  "name": "东芝",
+  "market": "PRIVATE"
+ },
+ "600995": {
+  "name": "南网储能",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002169": {
+  "name": "智光电气",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "601222": {
+  "name": "林洋能源",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-rwe": {
+  "name": "RWE",
+  "market": "EU",
+  "code": "RWE.DE"
  }
 }

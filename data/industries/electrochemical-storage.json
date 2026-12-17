@@ -1,0 +1,2584 @@
+{
+  "share_basis": {
+    "t": "2026 年上半年 4 小时储能系统投标报价构成（均价 0.522 元/Wh），子项材料另按 2026 年 6 月铁锂电芯材料成本估算",
+    "s": "S108",
+    "rest": "直流侧除电芯外（电池管理、温控、消防、箱体等）约 16.3% 未拆分"
+  },
+  "id": "electrochemical-storage",
+  "name": "电化学储能",
+  "updated": "2026-12-17",
+  "status": "公开资料核实版",
+  "tagline": "电芯占储能系统成本约七成，2026 年电芯涨价带动系统价格回升；龙头集中在电芯、变流器和系统集成。",
+  "sources": {
+    "S1": {
+      "org": "国家能源局",
+      "title": "2025年新型储能发展情况新闻发布会",
+      "date": "2026-01-30",
+      "url": "https://www.nea.gov.cn/20260130/50f657ce87f848e1a9a1861d1fd9aa23/c.html"
+    },
+    "S2": {
+      "org": "国家能源局",
+      "title": "上半年能源形势新闻发布会",
+      "date": "2026-07-30",
+      "url": "https://www.nea.gov.cn/20260730/bfdc5fcbd54a44a58a5f03ea900d0f9b/c.html"
+    },
+    "S3": {
+      "org": "国家能源局",
+      "title": "前三季度能源形势新闻发布会",
+      "date": "2026-10-30",
+      "url": "https://www.nea.gov.cn/20261030/60b6985fcbf24fa282063c92bd688eb6/c.html"
+    },
+    "S4": {
+      "org": "华宝证券",
+      "title": "储能行业深度报告，图12锂电池储能系统成本构成",
+      "date": "2023-01-04",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202301051581717969_1.pdf"
+    },
+    "S5": {
+      "org": "东吴证券",
+      "title": "电动车6月月报，第48页铁锂中性涨价情景",
+      "date": "2026-06-17",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202606171823645033_1.pdf"
+    },
+    "S6": {
+      "org": "东吴证券",
+      "title": "国轩高科深度研究，图38全球储能电池出货量",
+      "date": "2026-06-18",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202606181823659851_1.pdf"
+    },
+    "S7": {
+      "org": "Wood Mackenzie",
+      "title": "Chinese integrators capture 76% of global BESS market as dominance expands",
+      "date": "2026-06-29",
+      "url": "https://www.woodmac.com/press-releases/2026-bess-market-share-chinese-integrators-76-percent-global-dominance-2025"
+    },
+    "S8": {
+      "org": "中投产业研究院",
+      "title": "2026年中国新型储能行业深度分析报告，第24页",
+      "date": "2026-06-03",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202606041823230049_1.pdf"
+    },
+    "S9": {
+      "org": "平安证券",
+      "title": "储能全景图2024（上）大储篇，第42页主要参与者",
+      "date": "2024-10-30",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202410301640596846_1.pdf"
+    },
+    "S10": {
+      "org": "爱建证券",
+      "title": "2026年电新行业策略报告，第23页系统成本与交直流侧",
+      "date": "2025-12-30",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202512301811201512_1.pdf"
+    },
+    "S11": {
+      "org": "爱建证券（引述EVTank）",
+      "title": "恩捷股份首次覆盖，图33干法隔膜出货",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202604291821741116_1.pdf"
+    },
+    "S12": {
+      "org": "华安证券",
+      "title": "中创新航首次覆盖，第13页中国企业储能电池出货",
+      "date": "2025-07-29",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202507311719015769_1.pdf"
+    },
+    "S13": {
+      "org": "东吴证券",
+      "title": "工商储专题，第42页中国企业工商业储能系统出货排名",
+      "date": "2026-05-06",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202605061821976179_1.pdf"
+    },
+    "S14": {
+      "org": "东吴证券",
+      "title": "国内储能深度，第30页系统软硬件",
+      "date": "2025-09-26",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202509261750810071_1.pdf"
+    },
+    "S15": {
+      "org": "万联证券",
+      "title": "大储增势明确，户储多点并进",
+      "date": "2024-12-31",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202412311641493244_1.pdf"
+    },
+    "S16": {
+      "org": "中原证券",
+      "title": "新型储能产业链之河南概况（一）",
+      "date": "2025-07-30",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202507301718535733_1.pdf"
+    },
+    "S17": {
+      "org": "交银国际",
+      "title": "新型储能技术百花齐放，液流电池商业化正在加速",
+      "date": "2025-02-25",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202502261643511950_1.pdf"
+    },
+    "S18": {
+      "org": "爱建证券",
+      "title": "智能汽车行业系列报告（九），特斯拉能源与存储业务",
+      "date": "2026-02-02",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202602031819522098_1.pdf"
+    },
+    "S19": {
+      "org": "国信证券",
+      "title": "锂电储能产业链双周报，2026年6月第1期",
+      "date": "2026-06-13",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202606141823549956_1.pdf"
+    },
+    "S20": {
+      "org": "天齐锂业",
+      "title": "2025年年度报告，锂资源与SQM持股",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820811002_1.pdf"
+    },
+    "S21": {
+      "org": "致远新能（引述EVTank）",
+      "title": "2025年年度报告，第35页负极材料排名",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225232464.PDF"
+    },
+    "S22": {
+      "org": "宁德时代",
+      "title": "2026年半年度报告，钠离子储能合作",
+      "date": "2026-07-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-07-24/1225442062.PDF"
+    },
+    "S23": {
+      "org": "华自科技",
+      "title": "城步儒林储能电站合同披露，第171页",
+      "date": "2022-09-02",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-09-02/1214516451.PDF"
+    },
+    "S24": {
+      "org": "和而泰",
+      "title": "募集说明书，储能控制技术",
+      "date": "2023-05-17",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-05-17/1216837522.PDF"
+    },
+    "S25": {
+      "org": "LG新能源",
+      "title": "LG Energy Solution Releases 2026 Third-Quarter Financial Results - LG Energy Solution Corporate Newsroom",
+      "date": "2026-11-03",
+      "url": "https://news.lgensol.com/company-news/press-releases/5549/"
+    },
+    "S26": {
+      "org": "浦项集团",
+      "title": "POSCO Future M secures KRW 1 trillion artificial graphite anode order, laying the groundwork for a quantum leap in the anode business – Official POSCO Group Newsroom",
+      "date": "2026-03-19",
+      "url": "https://newsroom.posco.com/en/posco-future-m-secures-krw-1-trillion-artificial-graphite-anode-order-laying-the-groundwork-for-a-quantum-leap-in-the-anode-business/"
+    },
+    "S27": {
+      "org": "旭化成",
+      "title": "锂离子电池隔膜业务转移公告",
+      "date": "2024-02-07",
+      "url": "https://www.asahi-kasei.com/news/2023/vkdjgi00000001xw-att/e240207_2.pdf"
+    },
+    "S28": {
+      "org": "Fluence",
+      "title": "Fluence Validates Safety of Gridstack Pro 5000 in Benchmark-Setting Fire Safety Tests",
+      "date": "2025-06-12",
+      "url": "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-validates-safety-gridstack-pro-5000-benchmark-setting"
+    },
+    "S29": {
+      "org": "东芝",
+      "title": "太陽光発電所への蓄電池併設プロジェクトを初完工",
+      "date": "2026-11-16",
+      "url": "https://www.global.toshiba/jp/news/energy/2026/11/news-20261116-01.html"
+    },
+    "S30": {
+      "org": "SKC",
+      "title": "SK Nexilis 电池铜箔技术",
+      "date": "2025-02-12",
+      "url": "https://www.skc.kr/m/eng/Conmmunication/pr/newsDetail.do?gubun=&seq=1624"
+    },
+    "S31": {
+      "org": "先导智能",
+      "title": "募集说明书（申报稿）第25页",
+      "date": "2020-07-08",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202007081390324072_1.pdf"
+    },
+    "S32": {
+      "org": "深圳新星",
+      "title": "2026年半年度报告 第11页",
+      "date": "2026-08-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225510046.PDF"
+    },
+    "S33": {
+      "org": "RWE",
+      "title": "2024年年度报告 第29页",
+      "date": "2025-03-20",
+      "url": "https://view.group.rwe/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2024-gj/2025-03-20-rwe-geschaeftsbericht-2024.pdf"
+    },
+    "S34": {
+      "org": "中矿资源",
+      "title": "2025年年度报告",
+      "date": "2026-04-10",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225089391.PDF"
+    },
+    "S35": {
+      "org": "天齐锂业",
+      "title": "2025年年度报告摘要",
+      "date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225044816.PDF"
+    },
+    "S36": {
+      "org": "赣锋锂业",
+      "title": "2025年年度报告摘要",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059952.PDF"
+    },
+    "S37": {
+      "org": "雅化集团",
+      "title": "2025年年度报告",
+      "date": "2026-04-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225181781.PDF"
+    },
+    "S38": {
+      "org": "藏格矿业",
+      "title": "2025年年度报告摘要",
+      "date": "2026-03-14",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-14/1225009931.PDF"
+    },
+    "S39": {
+      "org": "永兴材料",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225207009.PDF"
+    },
+    "S40": {
+      "org": "西藏矿业",
+      "title": "2025年年度报告",
+      "date": "2026-04-10",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088270.PDF"
+    },
+    "S41": {
+      "org": "盛新锂能",
+      "title": "2025年年度报告",
+      "date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225044105.PDF"
+    },
+    "S42": {
+      "org": "江特电机",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225240830.PDF"
+    },
+    "S43": {
+      "org": "天华新能",
+      "title": "2025年年度报告",
+      "date": "2026-04-02",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-02/1225077003.PDF"
+    },
+    "S44": {
+      "org": "盐湖股份",
+      "title": "2025年年度报告摘要",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225061822.PDF"
+    },
+    "S45": {
+      "org": "湖南裕能",
+      "title": "2025年年度报告",
+      "date": "2026-04-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225155057.PDF"
+    },
+    "S46": {
+      "org": "富临精工",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225247752.PDF"
+    },
+    "S47": {
+      "org": "德方纳米",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225249571.PDF"
+    },
+    "S48": {
+      "org": "万润新能",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225181328.PDF"
+    },
+    "S49": {
+      "org": "龙蟠科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225195645.PDF"
+    },
+    "S50": {
+      "org": "五矿新能",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225227380.PDF"
+    },
+    "S51": {
+      "org": "天原股份",
+      "title": "2025年年度报告",
+      "date": "2026-03-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225033568.PDF"
+    },
+    "S52": {
+      "org": "当升科技",
+      "title": "2025年年度报告",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225057127.PDF"
+    },
+    "S53": {
+      "org": "杉杉股份",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225263248.PDF"
+    },
+    "S54": {
+      "org": "中科电气",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225248167.PDF"
+    },
+    "S55": {
+      "org": "璞泰来",
+      "title": "2025年年度报告",
+      "date": "2026-03-06",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-06/1224998510.PDF"
+    },
+    "S56": {
+      "org": "翔丰华",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-22",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225141259.PDF"
+    },
+    "S57": {
+      "org": "尚太科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-22",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225138388.PDF"
+    },
+    "S58": {
+      "org": "信德新材",
+      "title": "2025年年度报告摘要",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063165.PDF"
+    },
+    "S59": {
+      "org": "天赐材料",
+      "title": "2025年年度报告",
+      "date": "2026-03-11",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-11/1225004511.PDF"
+    },
+    "S60": {
+      "org": "多氟多",
+      "title": "2025年年度报告",
+      "date": "2026-04-16",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-16/1225107815.pdf"
+    },
+    "S61": {
+      "org": "新宙邦",
+      "title": "2025年年度报告摘要",
+      "date": "2026-03-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225026295.PDF"
+    },
+    "S62": {
+      "org": "瑞泰新材",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225191232.PDF"
+    },
+    "S63": {
+      "org": "中材科技",
+      "title": "2025年年度报告",
+      "date": "2026-03-20",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225018612.PDF"
+    },
+    "S64": {
+      "org": "沧州明珠",
+      "title": "2025年年度报告",
+      "date": "2026-04-22",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225137099.PDF"
+    },
+    "S65": {
+      "org": "铜冠铜箔",
+      "title": "2025年年度报告",
+      "date": "2026-04-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225118023.PDF"
+    },
+    "S66": {
+      "org": "德福科技",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225182171.PDF"
+    },
+    "S67": {
+      "org": "中一科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225218473.PDF"
+    },
+    "S68": {
+      "org": "嘉元科技",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225126554.PDF"
+    },
+    "S69": {
+      "org": "诺德股份",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225150989.PDF"
+    },
+    "S70": {
+      "org": "万顺新材",
+      "title": "2025年年度报告",
+      "date": "2026-04-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225162341.PDF"
+    },
+    "S71": {
+      "org": "鼎胜新材",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225255092.PDF"
+    },
+    "S72": {
+      "org": "先导智能",
+      "title": "2025年年度报告",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225058761.PDF"
+    },
+    "S73": {
+      "org": "赢合科技",
+      "title": "2025年年度报告",
+      "date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225043968.PDF"
+    },
+    "S74": {
+      "org": "奥特维",
+      "title": "2025年年度报告",
+      "date": "2026-04-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145661.PDF"
+    },
+    "S75": {
+      "org": "星云股份",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178023.PDF"
+    },
+    "S76": {
+      "org": "利元亨",
+      "title": "2025年年度报告",
+      "date": "2026-04-16",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-16/1225106170.PDF"
+    },
+    "S77": {
+      "org": "华自科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225155577.PDF"
+    },
+    "S78": {
+      "org": "宁德时代",
+      "title": "2025年年度报告",
+      "date": "2026-03-09",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-09/1225002666.PDF"
+    },
+    "S79": {
+      "org": "亿纬锂能",
+      "title": "2025年年度报告",
+      "date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045391.PDF"
+    },
+    "S80": {
+      "org": "国轩高科",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225241935.PDF"
+    },
+    "S81": {
+      "org": "百川股份",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225225883.PDF"
+    },
+    "S82": {
+      "org": "南都电源",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225251834.PDF"
+    },
+    "S83": {
+      "org": "盛弘股份",
+      "title": "2025年年度报告",
+      "date": "2026-04-10",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225089821.PDF"
+    },
+    "S84": {
+      "org": "上能电气",
+      "title": "2025年年度报告",
+      "date": "2026-04-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225169447.PDF"
+    },
+    "S85": {
+      "org": "禾望电气",
+      "title": "2025年年度报告摘要",
+      "date": "2026-03-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032699.PDF"
+    },
+    "S86": {
+      "org": "科士达",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225189514.PDF"
+    },
+    "S87": {
+      "org": "双杰电气",
+      "title": "2025年年度报告",
+      "date": "2026-04-10",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225090121.PDF"
+    },
+    "S88": {
+      "org": "海博思创",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225243730.PDF"
+    },
+    "S89": {
+      "org": "国能日新",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-11",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225091855.PDF"
+    },
+    "S90": {
+      "org": "比亚迪",
+      "title": "2025年年度报告",
+      "date": "2026-03-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225046995.PDF"
+    },
+    "S91": {
+      "org": "松芝股份",
+      "title": "2025年年度报告摘要",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225057467.PDF"
+    },
+    "S92": {
+      "org": "申菱环境",
+      "title": "2025年年度报告",
+      "date": "2026-04-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225181199.PDF"
+    },
+    "S93": {
+      "org": "同飞股份",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-01/1225066350.PDF"
+    },
+    "S94": {
+      "org": "高澜股份",
+      "title": "2025年年度报告",
+      "date": "2026-04-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225160679.PDF"
+    },
+    "S95": {
+      "org": "青鸟消防",
+      "title": "2025年年度报告",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225056700.PDF"
+    },
+    "S96": {
+      "org": "国安达",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225213445.PDF"
+    },
+    "S97": {
+      "org": "天合光能",
+      "title": "2025年年度报告",
+      "date": "2026-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225263857.PDF"
+    },
+    "S98": {
+      "org": "中天科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225177318.PDF"
+    },
+    "S99": {
+      "org": "德业股份",
+      "title": "2025年年度报告",
+      "date": "2026-04-10",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225089135.PDF"
+    },
+    "S100": {
+      "org": "派能科技",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-01/1225068722.PDF"
+    },
+    "S101": {
+      "org": "锦浪科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225187516.PDF"
+    },
+    "S102": {
+      "org": "首航新能",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225237241.PDF"
+    },
+    "S103": {
+      "org": "海得控制",
+      "title": "2025年年度报告",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225209767.PDF"
+    },
+    "S104": {
+      "org": "运达股份",
+      "title": "2025年年度报告摘要",
+      "date": "2026-03-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225025721.PDF"
+    },
+    "S105": {
+      "org": "南网储能",
+      "title": "2025年年度报告",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225060596.PDF"
+    },
+    "S106": {
+      "org": "智光电气",
+      "title": "2025年年度报告",
+      "date": "2026-04-15",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103142.PDF"
+    },
+    "S107": {
+      "org": "林洋能源",
+      "title": "2025年年度报告",
+      "date": "2026-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262743.PDF"
+    },
+    "S108": {
+      "org": "寻熵研究院",
+      "title": "2026上半年储能系统和EPC价格全景分析（1521 条有效投标报价统计）",
+      "date": "2026-07-20",
+      "url": "https://www.seeconsulting.cn/20260720-2/"
+    }
+  },
+  "research": [
+    {
+      "key": "define",
+      "title": "1 行业是什么",
+      "points": [
+        {
+          "t": "电化学储能通过可逆的化学反应存电、放电。本篇以磷酸铁锂系统为主，同时列出全钒液流路线，后者不套用锂电材料比例。",
+          "s": [
+            "S4",
+            "S9",
+            "S17"
+          ]
+        },
+        {
+          "t": "装机功率看能以多快的速度放电，单位为GW。容量看能存多少电，单位为GWh。用容量除以功率可估算额定时长。",
+          "s": [
+            "S1",
+            "S3"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chain",
+      "title": "2 产业链和成本构成",
+      "points": [
+        {
+          "t": "2026 年上半年 4 小时储能系统报价均价 0.522 元/Wh：电芯约 0.359 元/Wh（约 69%），直流侧其他（电池管理、温控、消防、箱体）约 16%，交流侧（变流器、升压、能量管理）约 15%。电芯材料里正极约占 42%，是另一层口径，不能直接相乘。",
+          "s": [
+            "S108",
+            "S5"
+          ]
+        },
+        {
+          "t": "系统价格在回升：2026 年上半年电芯均价比 2025 年全年上涨 23%，4 小时系统均价上涨 13%。",
+          "s": [
+            "S108"
+          ]
+        },
+        {
+          "t": "电芯组成模组和电池簇，电池管理系统监测状态，变流器负责交直流转换，能量管理系统安排充放电。集成商把这些设备与温控、消防一起交付。",
+          "s": [
+            "S4",
+            "S10"
+          ]
+        },
+        {
+          "t": "电芯材料成本不包含全部制造成本。铜箔、铝箔单列，碳酸锂已进入正极等材料，不能重复计价。",
+          "s": [
+            "S5",
+            "S19"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "size",
+      "title": "3 市场有多大",
+      "points": [
+        {
+          "t": "我国新型储能累计投运规模从2025年底的136GW、351GWh增至2026年9月底的167GW、435GWh，按期末容量与功率估算，平均时长约2.60小时。",
+          "s": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "t": "2025年底，锂离子电池占全国新型储能装机的96.1%。其余还包括压缩空气、飞轮和液流电池等技术，不能把新型储能总量直接当作电化学装机。",
+          "s": [
+            "S1"
+          ]
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "全国新型储能累计投运规模（GW，含非电化学技术）",
+        "x": [
+          "2025年底",
+          "2026年6月",
+          "2026年9月"
+        ],
+        "y": [
+          136,
+          153,
+          167
+        ],
+        "s": "S3"
+      }
+    },
+    {
+      "key": "compete",
+      "title": "4 竞争格局和龙头",
+      "points": [
+        {
+          "t": "2025年全球储能电池出货量中，宁德时代约占25%，亿纬锂能和海辰储能各约占12%。电池出货与电站并网存在时间差。",
+          "s": [
+            "S6"
+          ]
+        },
+        {
+          "t": "按Wood Mackenzie的2025年全球系统集成统计，特斯拉、阳光电源和比亚迪居前三。比较榜单时先确认是否包括变流器。",
+          "s": [
+            "S7",
+            "S10"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "barrier",
+      "title": "5 技术壁垒和国产化",
+      "points": [
+        {
+          "t": "国内厂商已覆盖电芯、变流器、安全设备和集成。系统要在电网波动时稳定运行，还要控制电芯温差，不能只对比电芯容量。",
+          "s": [
+            "S8",
+            "S9",
+            "S10"
+          ]
+        },
+        {
+          "t": "同一系统中，温控和消防可以合并到其他设备，也可以单列。缺少统一的项目清单时，无法从剩余比例推算单项成本。",
+          "s": [
+            "S4",
+            "S10"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "overseas",
+      "title": "6 海外龙头和差距",
+      "points": [
+        {
+          "t": "中国集成商2025年占全球电池储能系统市场的76%，全球前十中有8家总部位于中国。这是企业市场份额，不能用来代替设备国产化率。",
+          "s": [
+            "S7"
+          ]
+        },
+        {
+          "t": "特斯拉自研变流器和管理软件，国内电芯厂、变流器厂也在向系统交付延伸。跨地区比较仍需核对电网要求与运维范围。",
+          "s": [
+            "S10",
+            "S14"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "drivers",
+      "title": "7 驱动因素和风险",
+      "points": [
+        {
+          "t": "2025年全国新型储能等效利用小时约1195小时。新建规模增加后，能否真正被调度决定设备利用水平。",
+          "s": [
+            "S1",
+            "S14"
+          ]
+        },
+        {
+          "t": "工商业项目依赖负荷与电价时段匹配。材料价格、实际循环次数和电池衰减都会改变全寿命成本。",
+          "s": [
+            "S5",
+            "S13"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "track",
+      "title": "8 跟踪指标",
+      "points": [
+        {
+          "t": "每季度对照累计投运功率、容量、平均时长和利用小时。新增项目与存量项目分开，避免把累计量当成当季需求。",
+          "s": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "t": "按电芯发货、系统交付、并网投运三个阶段跟踪同一项目，比较时统一交直流边界，避免把同一批设备重复计入市场规模。",
+          "s": [
+            "S6",
+            "S7",
+            "S10"
+          ]
+        }
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "stage": "上游",
+      "groups": [
+        {
+          "name": "锂资源与电芯材料",
+          "segments": [
+            {
+              "id": "lithium",
+              "name": "锂资源与锂盐",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，锂盐已进入材料成本，不能重复相加。"
+              },
+              "barrier": "原料杂质控制和锂盐提纯影响下游材料一致性。",
+              "localization": {
+                "t": "国内有矿石和盐湖两条路线，部分企业能切换锂盐品种。",
+                "s": [
+                  "S5",
+                  "S19",
+                  "S34",
+                  "S35"
+                ]
+              },
+              "gap": {
+                "t": "国内加工能力与上游矿源所在地不同，不能用加工量推算资源自给率。",
+                "s": [
+                  "S5",
+                  "S19",
+                  "S34",
+                  "S35"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-sqm",
+                  "s": [
+                    "S20"
+                  ],
+                  "t": "在智利阿塔卡马盐湖开发锂资源，天齐锂业持有其部分股权。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "002460",
+                  "s": [
+                    "S36"
+                  ],
+                  "desc": "生产电池级碳酸锂和氢氧化锂，应用覆盖储能与动力电池。"
+                },
+                {
+                  "id": "002466",
+                  "s": [
+                    "S20"
+                  ],
+                  "desc": "布局硬岩锂矿与盐湖卤水，兼有国内外锂资源项目。"
+                },
+                {
+                  "id": "002738",
+                  "s": [
+                    "S34"
+                  ],
+                  "desc": "具备年产7.1万吨电池级锂盐的能力，产品进入中韩正极材料供应链。"
+                },
+                {
+                  "id": "002497",
+                  "s": [
+                    "S37"
+                  ],
+                  "desc": "生产锂盐，自研推矿装置并优化结晶设备。"
+                },
+                {
+                  "id": "000408",
+                  "s": [
+                    "S38"
+                  ],
+                  "desc": "旗下藏格锂业2025年生产碳酸锂8808吨，销售8957吨。"
+                },
+                {
+                  "id": "002756",
+                  "s": [
+                    "S39"
+                  ],
+                  "desc": "将采矿、选矿与电池级碳酸锂深加工连成一条生产链。"
+                },
+                {
+                  "id": "000762",
+                  "s": [
+                    "S40"
+                  ],
+                  "desc": "推进扎布耶万吨级电池级碳酸锂项目，项目规模不等于实际销量。"
+                },
+                {
+                  "id": "002240",
+                  "s": [
+                    "S41"
+                  ],
+                  "desc": "印尼盛拓6万吨锂盐项目于2025年8月开始批量供货。"
+                },
+                {
+                  "id": "002176",
+                  "s": [
+                    "S42"
+                  ],
+                  "desc": "向正极材料厂商供应碳酸锂，用于磷酸铁锂等材料。"
+                },
+                {
+                  "id": "300390",
+                  "s": [
+                    "S43"
+                  ],
+                  "desc": "生产电池级氢氧化锂与碳酸锂，服务多种正极体系。"
+                },
+                {
+                  "id": "000792",
+                  "s": [
+                    "S44"
+                  ],
+                  "desc": "依托盐湖资源生产电池级碳酸锂，处于正极材料上游。"
+                }
+              ]
+            },
+            {
+              "id": "cathode",
+              "name": "铁锂正极（材料口径）",
+              "share": {
+                "v": 42,
+                "s": "S5",
+                "note": "东吴证券2026年6月铁锂中性涨价情景，占电芯材料成本，正极材料，含上游原料及加工。",
+                "of": "cells"
+              },
+              "barrier": "正极需要同时兼顾压实密度、循环寿命和批次稳定性。",
+              "localization": {
+                "t": "国内有多家规模化铁锂供应商。",
+                "s": [
+                  "S5",
+                  "S45",
+                  "S46"
+                ]
+              },
+              "gap": {
+                "t": "海外电芯企业也采购正极材料，缺少按储能用途分拆的可比份额。",
+                "s": [
+                  "S5",
+                  "S45",
+                  "S46"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-lges",
+                  "s": [
+                    "S25"
+                  ],
+                  "t": "在北美拓展铁锂正极供应商，属于采购方。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "301358",
+                  "s": [
+                    "S45"
+                  ],
+                  "desc": "生产磷酸盐正极材料，2025年销量113.71万吨，涵盖动力与储能用途。",
+                  "ls": [
+                    "S45"
+                  ],
+                  "leader": "公司年报披露磷酸盐正极材料销量连续6年行业第一，未单列储能份额。"
+                },
+                {
+                  "id": "300769",
+                  "s": [
+                    "S47"
+                  ],
+                  "desc": "开发纳米磷酸铁锂材料，参与纳米正极材料密度测试等国际标准制定。"
+                },
+                {
+                  "id": "688275",
+                  "s": [
+                    "S48"
+                  ],
+                  "desc": "提供动力和储能电池正极材料，核心产品磷酸铁锂产销量同比增长。"
+                },
+                {
+                  "id": "300432",
+                  "s": [
+                    "S46"
+                  ],
+                  "desc": "旗下江西升华生产磷酸铁锂，采用固相法与草酸亚铁工艺。"
+                },
+                {
+                  "id": "603906",
+                  "s": [
+                    "S49"
+                  ],
+                  "desc": "通过锂源布局动力和储能用磷酸铁锂，年报披露在建产能50.5万吨，尚不能计作出货。"
+                },
+                {
+                  "id": "688779",
+                  "s": [
+                    "S50"
+                  ],
+                  "desc": "生产磷酸铁锂及三元正极，产品覆盖储能、动力和消费电子。"
+                },
+                {
+                  "id": "002386",
+                  "s": [
+                    "S51"
+                  ],
+                  "desc": "采用固相法生产磷酸铁锂正极材料，年报列为大批量生产阶段。"
+                },
+                {
+                  "id": "300073",
+                  "s": [
+                    "S52"
+                  ],
+                  "desc": "布局磷酸铁锂和磷酸锰铁锂等正极材料，未单列储能销量。"
+                }
+              ]
+            },
+            {
+              "id": "anode",
+              "name": "石墨负极（材料口径）",
+              "share": {
+                "v": 5,
+                "s": "S5",
+                "note": "东吴证券2026年6月铁锂中性涨价情景，占电芯材料成本，仅石墨活性物质，包覆料和粘结剂不再另算。",
+                "of": "cells"
+              },
+              "barrier": "石墨结构、包覆与加工一致性影响循环表现。",
+              "localization": {
+                "t": "国内供应集中于贝特瑞、上海杉杉和中科星城等企业。",
+                "s": [
+                  "S5",
+                  "S21",
+                  "S53"
+                ]
+              },
+              "gap": {
+                "t": "全用途负极出货无法替代储能专用产品的国别份额。",
+                "s": [
+                  "S5",
+                  "S21",
+                  "S53"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-posco",
+                  "s": [
+                    "S26"
+                  ],
+                  "t": "韩国厂商，2026年披露获得人造石墨负极订单。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "920185",
+                  "s": [
+                    "S21"
+                  ],
+                  "desc": "供应锂电负极材料，2025年出货59.5万吨，覆盖多类电池。",
+                  "ls": [
+                    "S21"
+                  ],
+                  "leader": "EVTank统计的2025年中国负极材料企业中出货第一，不限储能。"
+                },
+                {
+                  "id": "600884",
+                  "s": [
+                    "S53",
+                    "S21"
+                  ],
+                  "desc": "旗下上海杉杉供应人造及天然石墨等负极，2025年负极出货51.8万吨。",
+                  "ls": [
+                    "S21"
+                  ],
+                  "leader": "EVTank统计的2025年中国负极材料企业中，上海杉杉出货第二。"
+                },
+                {
+                  "id": "300035",
+                  "s": [
+                    "S54",
+                    "S21"
+                  ],
+                  "desc": "通过中科星城布局负极材料一体化生产，2025年中科星城出货37.3万吨。"
+                },
+                {
+                  "id": "603659",
+                  "s": [
+                    "S55"
+                  ],
+                  "desc": "供应负极材料，多款产品已在储能等领域客户中量产导入。"
+                },
+                {
+                  "id": "300890",
+                  "s": [
+                    "S56"
+                  ],
+                  "desc": "生产石墨负极，面向储能及动力等应用。"
+                },
+                {
+                  "id": "001301",
+                  "s": [
+                    "S57"
+                  ],
+                  "desc": "生产人造石墨负极材料，持续优化不同型号的产品结构。"
+                },
+                {
+                  "id": "301349",
+                  "s": [
+                    "S58"
+                  ],
+                  "desc": "提供负极包覆材料，用于快充及储能等领域，属于负极上游。"
+                }
+              ]
+            },
+            {
+              "id": "electrolyte",
+              "name": "电解液（材料口径）",
+              "share": {
+                "v": 11,
+                "s": "S5",
+                "note": "东吴证券2026年6月铁锂中性涨价情景，占电芯材料成本，电解液含锂盐，不能再叠加六氟磷酸锂。",
+                "of": "cells"
+              },
+              "barrier": "锂盐纯度和配方要适配电芯的温度与循环要求。",
+              "localization": {
+                "t": "国内同时具备锂盐生产和电解液配制能力。",
+                "s": [
+                  "S5",
+                  "S19",
+                  "S59",
+                  "S60"
+                ]
+              },
+              "gap": {
+                "t": "电解液总销量无法反映某一地区储能电芯的配方认证进度。",
+                "s": [
+                  "S5",
+                  "S19",
+                  "S59",
+                  "S60"
+                ]
+              },
+              "overseas": [],
+              "companies": [
+                {
+                  "id": "002709",
+                  "s": [
+                    "S59"
+                  ],
+                  "desc": "生产锂电池电解液，2025年销量超过72万吨，同比增长约44%，包含非储能产品。"
+                },
+                {
+                  "id": "300037",
+                  "s": [
+                    "S61"
+                  ],
+                  "desc": "供应锂离子电池电解液，应用覆盖动力、储能和消费电子。"
+                },
+                {
+                  "id": "301238",
+                  "s": [
+                    "S62"
+                  ],
+                  "desc": "生产锂离子电池电解液等材料，面向下游电池企业。"
+                },
+                {
+                  "id": "002407",
+                  "s": [
+                    "S60"
+                  ],
+                  "desc": "生产电解液原料六氟磷酸锂，2025年年报列示产能6.5万吨每年。"
+                }
+              ]
+            },
+            {
+              "id": "film",
+              "name": "隔膜（材料口径）",
+              "share": {
+                "v": 6,
+                "s": "S5",
+                "note": "东吴证券2026年6月铁锂中性涨价情景，占电芯材料成本，成本模型用湿法涂覆膜，干法排名仅供对照。",
+                "of": "cells"
+              },
+              "barrier": "膜厚、孔隙均匀性及热稳定性需要同时控制。",
+              "localization": {
+                "t": "国内厂商具备干法、湿法和涂覆能力。",
+                "s": [
+                  "S5",
+                  "S11",
+                  "S63"
+                ]
+              },
+              "gap": {
+                "t": "干法膜企业排名与湿法涂覆膜成本分属不同工艺，不能混用。",
+                "s": [
+                  "S5",
+                  "S11",
+                  "S63"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-asahi",
+                  "s": [
+                    "S27"
+                  ],
+                  "t": "在日、韩及北美布局锂电池隔膜业务。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300568",
+                  "s": [
+                    "S11"
+                  ],
+                  "desc": "生产干法隔膜，2025年在EVTank统计的干法隔膜出货中占31.6%。",
+                  "ls": [
+                    "S11"
+                  ],
+                  "leader": "2025年干法隔膜出货第一，份额31.6%，不限储能用途。"
+                },
+                {
+                  "id": "x-hui",
+                  "s": [
+                    "S11"
+                  ],
+                  "desc": "提供干法隔膜，2025年出货份额22.9%。",
+                  "ls": [
+                    "S11"
+                  ],
+                  "leader": "EVTank统计的2025年干法隔膜出货第二，份额22.9%。"
+                },
+                {
+                  "id": "x-zxr",
+                  "s": [
+                    "S11"
+                  ],
+                  "desc": "生产干法隔膜，2025年出货份额13%，排名第三。"
+                },
+                {
+                  "id": "002812",
+                  "s": [
+                    "S11"
+                  ],
+                  "desc": "供应锂电池隔膜，2025年干法隔膜出货份额10.5%。"
+                },
+                {
+                  "id": "002080",
+                  "s": [
+                    "S63"
+                  ],
+                  "desc": "2025年销售锂电隔膜33亿平方米，储能产品出货占比约25%。"
+                },
+                {
+                  "id": "002108",
+                  "s": [
+                    "S64"
+                  ],
+                  "desc": "通过沧州锂电隔膜等企业开展锂电隔膜业务，未单列储能份额。"
+                }
+              ]
+            },
+            {
+              "id": "cu",
+              "name": "铜箔（材料口径）",
+              "share": {
+                "v": 21,
+                "s": "S5",
+                "note": "东吴证券2026年6月铁锂中性涨价情景，占电芯材料成本，负极集流体，铜价与加工费已含。",
+                "of": "cells"
+              },
+              "barrier": "铜箔薄化时仍需保持抗拉能力，减少卷绕断带。",
+              "localization": {
+                "t": "国产铜箔已有明确的储能用途产品。",
+                "s": [
+                  "S5",
+                  "S19",
+                  "S65",
+                  "S66"
+                ]
+              },
+              "gap": {
+                "t": "厚度和加工费差异会影响成本，缺少同规格的海外储能份额。",
+                "s": [
+                  "S5",
+                  "S19",
+                  "S65",
+                  "S66"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-skc",
+                  "s": [
+                    "S30"
+                  ],
+                  "t": "旗下SKNexilis开发电池集流体用铜箔。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "301217",
+                  "s": [
+                    "S65"
+                  ],
+                  "desc": "生产储能、动力和数码电池用铜箔，明确区分不同用途。"
+                },
+                {
+                  "id": "301150",
+                  "s": [
+                    "S67"
+                  ],
+                  "desc": "2025年销售锂电铜箔约5.52万吨，占公司铜箔销量79.51%。"
+                },
+                {
+                  "id": "301511",
+                  "s": [
+                    "S66"
+                  ],
+                  "desc": "生产负极集流体铜箔，开发高强度、高延伸及极薄产品。"
+                },
+                {
+                  "id": "688388",
+                  "s": [
+                    "S68"
+                  ],
+                  "desc": "提供锂电铜箔，年报将其与电子电路铜箔分开列示。"
+                },
+                {
+                  "id": "600110",
+                  "s": [
+                    "S69"
+                  ],
+                  "desc": "开发锂电池用多孔铜箔等产品，未将全部销量归入储能。"
+                }
+              ]
+            },
+            {
+              "id": "al",
+              "name": "铝箔（材料口径）",
+              "share": {
+                "v": 4,
+                "s": "S5",
+                "note": "东吴证券2026年6月铁锂中性涨价情景，占电芯材料成本，正极集流体，铝价与加工费已含。",
+                "of": "cells"
+              },
+              "barrier": "薄箔要保持厚度均匀和表面质量，配合正极涂布。",
+              "localization": {
+                "t": "国内已有电池箔生产和标准制定能力。",
+                "s": [
+                  "S5",
+                  "S19",
+                  "S70",
+                  "S71"
+                ]
+              },
+              "gap": {
+                "t": "通用铝箔总产量无法直接比较储能用铝箔竞争力。",
+                "s": [
+                  "S5",
+                  "S19",
+                  "S70",
+                  "S71"
+                ]
+              },
+              "overseas": [],
+              "companies": [
+                {
+                  "id": "603876",
+                  "s": [
+                    "S71",
+                    "S32"
+                  ],
+                  "desc": "生产电池铝箔，向电池制造环节提供正极集流体材料。"
+                },
+                {
+                  "id": "300057",
+                  "s": [
+                    "S70"
+                  ],
+                  "desc": "旗下江苏中基参与锂离子电池用铝及铝合金箔国家标准起草。"
+                },
+                {
+                  "id": "600219",
+                  "s": [
+                    "S32"
+                  ],
+                  "desc": "深圳新星半年报将其列为国内电池铝箔供应商，未区分储能和动力用途。"
+                }
+              ]
+            },
+            {
+              "id": "equipment",
+              "name": "制造与测试设备",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，设备投资通过折旧影响制造成本。"
+              },
+              "barrier": "大容量电芯生产要兼顾节拍、良率和整线追溯。",
+              "localization": {
+                "t": "国产设备覆盖电芯制造、模组装配和测试。",
+                "s": [
+                  "S19",
+                  "S72",
+                  "S73",
+                  "S74"
+                ]
+              },
+              "gap": {
+                "t": "项目订单和实际验收存在时间差，缺少储能专用设备份额。",
+                "s": [
+                  "S19",
+                  "S72",
+                  "S73",
+                  "S74"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-pnt",
+                  "s": [
+                    "S31"
+                  ],
+                  "t": "韩国涂布、辊压与分条设备供应商。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300450",
+                  "s": [
+                    "S72"
+                  ],
+                  "desc": "提供储能制造装备，已支持多家客户交付GWh级储能项目。"
+                },
+                {
+                  "id": "300457",
+                  "s": [
+                    "S73"
+                  ],
+                  "desc": "供应锂电池生产设备，下游覆盖动力电池和通信备电等应用。"
+                },
+                {
+                  "id": "688516",
+                  "s": [
+                    "S74"
+                  ],
+                  "desc": "提供锂电和储能模组、电池包生产线。"
+                },
+                {
+                  "id": "300648",
+                  "s": [
+                    "S75"
+                  ],
+                  "desc": "开发电池仿真和生产过程测试系统，并向储能变流器延伸。"
+                },
+                {
+                  "id": "688499",
+                  "s": [
+                    "S76"
+                  ],
+                  "desc": "开发锂电智能装备，产品布局包括储能设备。"
+                },
+                {
+                  "id": "300490",
+                  "s": [
+                    "S77"
+                  ],
+                  "desc": "提供锂电池及材料智能装备，同时布局新能源设备和系统。"
+                },
+                {
+                  "id": "300619",
+                  "s": [
+                    "S31"
+                  ],
+                  "desc": "先导智能2020年披露其提供涂布、分切与卷绕设备，未单列储能订单。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "stage": "中游",
+      "groups": [
+        {
+          "name": "电池系统与替代路线",
+          "segments": [
+            {
+              "id": "cells",
+              "name": "储能电池（子项仅按电芯材料计）",
+              "share": {
+                "v": 68.8,
+                "s": "S108",
+                "note": "2026 年上半年储能电芯报价均价 0.359 元/Wh ÷ 4 小时储能系统报价均价 0.522 元/Wh；电芯均价不区分时长，按 4 小时系统折算"
+              },
+              "barrier": "大容量电池要同时保证循环寿命、温差控制与成组一致性。",
+              "localization": {
+                "t": "2025年全球储能电池出货中，中国厂商居前。",
+                "s": [
+                  "S4",
+                  "S6",
+                  "S78"
+                ]
+              },
+              "gap": {
+                "t": "同一统计中，LG新能源约占3%，三星SDI约占1%，不能与动力装机份额混用。",
+                "s": [
+                  "S4",
+                  "S6",
+                  "S78"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-lges",
+                  "s": [
+                    "S6"
+                  ],
+                  "t": "2025年全球储能电池出货份额约3%。"
+                },
+                {
+                  "id": "x-samsungsdi",
+                  "s": [
+                    "S6"
+                  ],
+                  "t": "2025年全球储能电池出货份额约1%。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300750",
+                  "s": [
+                    "S78",
+                    "S6"
+                  ],
+                  "desc": "推出采用587Ah电芯的储能方案，海外发布9MWh的TENERStack系统。",
+                  "ls": [
+                    "S6"
+                  ],
+                  "leader": "2025年全球储能电池出货份额约25%，居首。"
+                },
+                {
+                  "id": "300014",
+                  "s": [
+                    "S79",
+                    "S6"
+                  ],
+                  "desc": "2025年储能电池收入约244.41亿元，占总营收39.76%。",
+                  "ls": [
+                    "S6"
+                  ],
+                  "leader": "2025年全球储能电池出货份额约12%，位居前列。"
+                },
+                {
+                  "id": "x-hi",
+                  "s": [
+                    "S6",
+                    "S10"
+                  ],
+                  "desc": "供应储能电池和直流侧储能系统，2024年进入全球直流侧系统集成前五。",
+                  "ls": [
+                    "S6"
+                  ],
+                  "leader": "2025年全球储能电池出货份额约12%，位居前列。"
+                },
+                {
+                  "id": "002594",
+                  "s": [
+                    "S6",
+                    "S8"
+                  ],
+                  "desc": "生产磷酸铁锂刀片电芯并向大规模储能系统延伸。",
+                  "ls": [
+                    "S6"
+                  ],
+                  "leader": "2025年全球储能电池出货份额约10%。"
+                },
+                {
+                  "id": "x-calb",
+                  "s": [
+                    "S6",
+                    "S12"
+                  ],
+                  "desc": "提供储能电池，2025年全球出货份额约9%。"
+                },
+                {
+                  "id": "x-rept",
+                  "s": [
+                    "S9",
+                    "S12"
+                  ],
+                  "desc": "供应大型储能电池，2024年在中国企业全球储能电池出货榜列第五。"
+                },
+                {
+                  "id": "002074",
+                  "s": [
+                    "S80",
+                    "S6"
+                  ],
+                  "desc": "生产储能电池和电池系统，2025年全球储能电池出货份额约5%。"
+                },
+                {
+                  "id": "300438",
+                  "s": [
+                    "S6",
+                    "S9"
+                  ],
+                  "desc": "供应大储电芯，2025年全球储能电池出货份额约3%。"
+                },
+                {
+                  "id": "x-aesc",
+                  "s": [
+                    "S12"
+                  ],
+                  "desc": "供应储能电池，2024年在中国企业全球出货榜列第七。"
+                },
+                {
+                  "id": "x-cornex",
+                  "s": [
+                    "S12"
+                  ],
+                  "desc": "提供储能电芯，2024年在中国企业全球出货榜列第八。"
+                },
+                {
+                  "id": "x-lishen",
+                  "s": [
+                    "S12"
+                  ],
+                  "desc": "供应储能电池，2024年在中国企业全球出货榜列第九。"
+                },
+                {
+                  "id": "002455",
+                  "s": [
+                    "S81"
+                  ],
+                  "desc": "旗下海基新能源提供工商业和风光配储电芯及系统。"
+                },
+                {
+                  "id": "300068",
+                  "s": [
+                    "S82",
+                    "S9"
+                  ],
+                  "desc": "覆盖电力储能、通信和数据中心备电，具有电池与系统交付能力。"
+                }
+              ]
+            },
+            {
+              "id": "alternatives",
+              "name": "钠离子与全钒液流",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，独立技术路线，不套用铁锂成本表。"
+              },
+              "barrier": "钠电要从合作协议核实到交付，液流电池要同时验证电堆与电解液寿命。",
+              "localization": {
+                "t": "国内有钠电储能合作和全钒液流整装厂商。",
+                "s": [
+                  "S17",
+                  "S22"
+                ]
+              },
+              "gap": {
+                "t": "日本已有液流系统供应商，技术路线不同，不能直接比较单体容量。",
+                "s": [
+                  "S17",
+                  "S22"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-sumi",
+                  "s": [
+                    "S17"
+                  ],
+                  "t": "日本全钒液流电池系统厂商。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300750",
+                  "s": [
+                    "S22"
+                  ],
+                  "desc": "与海博思创签署3年60GWh钠离子电池储能战略合作协议，协议量不等于出货量。"
+                },
+                {
+                  "id": "688411",
+                  "s": [
+                    "S22"
+                  ],
+                  "desc": "参与钠离子储能系统合作，协议覆盖3年，未将协议规模计作投运。"
+                },
+                {
+                  "id": "601727",
+                  "s": [
+                    "S17"
+                  ],
+                  "desc": "布局全钒液流电池电堆和整装系统，覆盖核心部件与系统集成。"
+                },
+                {
+                  "id": "x-rong",
+                  "s": [
+                    "S17"
+                  ],
+                  "desc": "参与钒电解液及液流电池整装系统供应。"
+                },
+                {
+                  "id": "x-pun",
+                  "s": [
+                    "S17"
+                  ],
+                  "desc": "提供液流电池电堆及系统，属于长时储能技术路线。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "功率转换、控制与安全",
+          "segments": [
+            {
+              "id": "pcs",
+              "name": "储能变流器（系统口径）",
+              "share": {
+                "v": 14.9,
+                "s": "S108",
+                "note": "交流侧合计：4 小时系统均价 0.522 元/Wh 减直流侧均价 0.444 元/Wh，以变流器为主，含升压变、能量管理等，报告未再拆分"
+              },
+              "barrier": "双向转换效率、并网响应与故障支撑能力需要同时验证。",
+              "localization": {
+                "t": "2025年国内市场储能变流器出货前列包括科华数能、上能电气和索英电气。",
+                "s": [
+                  "S4",
+                  "S8",
+                  "S15",
+                  "S83"
+                ]
+              },
+              "gap": {
+                "t": "海外厂商在全球榜单中有较长交付记录，不同年份与地区的排名不能混排。",
+                "s": [
+                  "S4",
+                  "S8",
+                  "S15",
+                  "S83"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-pe",
+                  "s": [
+                    "S15"
+                  ],
+                  "t": "西班牙厂商，2023年全球储能变流器出货排名第一。"
+                },
+                {
+                  "id": "x-sma",
+                  "s": [
+                    "S15"
+                  ],
+                  "t": "德国厂商，2023年全球储能变流器出货排名第三。"
+                },
+                {
+                  "id": "x-sedg",
+                  "s": [
+                    "S16"
+                  ],
+                  "t": "中原证券列举的海外储能变流器市场参与者。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300274",
+                  "s": [
+                    "S8",
+                    "S9"
+                  ],
+                  "desc": "提供大储变流器及系统集成，具备从电力转换到整套交付能力。",
+                  "ls": [
+                    "S8"
+                  ],
+                  "leader": "中投产业研究院列其2025年全球储能变流器出货第一，未披露单厂份额。"
+                },
+                {
+                  "id": "002335",
+                  "s": [
+                    "S9",
+                    "S15"
+                  ],
+                  "desc": "通过科华数能布局储能变流器，同时提供系统集成。",
+                  "ls": [
+                    "S8"
+                  ],
+                  "leader": "2025年国内市场储能变流器出货排名第一，统计主体为科华数能。"
+                },
+                {
+                  "id": "300827",
+                  "s": [
+                    "S84"
+                  ],
+                  "desc": "2025年储能双向变流器及系统集成产品收入约20.37亿元，占营收36.18%。",
+                  "ls": [
+                    "S8"
+                  ],
+                  "leader": "2025年国内市场储能变流器出货第二，收入含集成业务。"
+                },
+                {
+                  "id": "x-soar",
+                  "s": [
+                    "S8"
+                  ],
+                  "desc": "提供储能变流器，2025年国内市场出货第三。"
+                },
+                {
+                  "id": "x-nari",
+                  "s": [
+                    "S8",
+                    "S13"
+                  ],
+                  "desc": "提供储能变流器，2025年国内市场出货第四，也参与工商业系统交付。"
+                },
+                {
+                  "id": "300124",
+                  "s": [
+                    "S8"
+                  ],
+                  "desc": "提供双向功率转换设备，2025年国内储能变流器出货第六。"
+                },
+                {
+                  "id": "300693",
+                  "s": [
+                    "S83"
+                  ],
+                  "desc": "研发模块化储能变流器，覆盖电网侧与工商业场景。"
+                },
+                {
+                  "id": "603063",
+                  "s": [
+                    "S85"
+                  ],
+                  "desc": "提供集中式储能变流器，可配套电站级功率转换。"
+                },
+                {
+                  "id": "300648",
+                  "s": [
+                    "S75"
+                  ],
+                  "desc": "从电池测试扩展至大功率电力电子测控和储能变流器。"
+                },
+                {
+                  "id": "002518",
+                  "s": [
+                    "S86"
+                  ],
+                  "desc": "产品覆盖模块化及集中式储能变流器、逆变升压一体化系统。"
+                },
+                {
+                  "id": "x-huawei",
+                  "s": [
+                    "S9"
+                  ],
+                  "desc": "平安证券将其列入国内大储变流器供应商。"
+                },
+                {
+                  "id": "300444",
+                  "s": [
+                    "S87"
+                  ],
+                  "desc": "自研变流器，可与自有液冷储能及控制平台配套。"
+                }
+              ]
+            },
+            {
+              "id": "bms",
+              "name": "电池管理（系统口径）",
+              "share": {
+                "v": null,
+                "s": "S108",
+                "note": "属于直流侧除电芯外的部分（电池管理、温控、消防、箱体等合计约 16.3%，即 0.444−0.359 元/Wh），报告未再拆分；暂无可靠数据"
+              },
+              "barrier": "荷电状态估算偏差会影响可用容量，需要监测、保护与均衡协同。",
+              "localization": {
+                "t": "国内集成商已有自研电池管理系统和云端监测。",
+                "s": [
+                  "S4",
+                  "S24",
+                  "S88"
+                ]
+              },
+              "gap": {
+                "t": "特斯拉同样自研，公开资料缺少同工况估算误差对照。",
+                "s": [
+                  "S4",
+                  "S24",
+                  "S88"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-tesla",
+                  "s": [
+                    "S14"
+                  ],
+                  "t": "自研电池管理系统，与变流器和站级软件协同。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "688411",
+                  "s": [
+                    "S88"
+                  ],
+                  "desc": "开发电池数字模型和云端BMS，可远程告警、估算状态并实施智能均衡。"
+                },
+                {
+                  "id": "300444",
+                  "s": [
+                    "S87"
+                  ],
+                  "desc": "自研BMS，与液冷系统和储能运维监控平台配套。"
+                },
+                {
+                  "id": "002402",
+                  "s": [
+                    "S24"
+                  ],
+                  "desc": "布局电池安全诊断和寿命管理技术，募集说明书披露部分储能产品已应用，未单列出货。"
+                }
+              ]
+            },
+            {
+              "id": "ems",
+              "name": "能量管理（系统口径）",
+              "share": {
+                "v": null,
+                "s": "S108",
+                "note": "含在交流侧合计（挂在储能变流器环节）里，报告未单独给出；暂无可靠数据",
+                "in": [
+                  "pcs"
+                ]
+              },
+              "barrier": "需要把负荷预测、风光出力和设备安全边界转成可执行计划。",
+              "localization": {
+                "t": "国内已有结合新能源出力预测的调度产品。",
+                "s": [
+                  "S4",
+                  "S14",
+                  "S89"
+                ]
+              },
+              "gap": {
+                "t": "自研平台和第三方软件的收费边界不同，缺乏可比的软件价值占比。",
+                "s": [
+                  "S4",
+                  "S14",
+                  "S89"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-tesla",
+                  "s": [
+                    "S14"
+                  ],
+                  "t": "自研站级能量管理系统，将电池与功率控制连接起来。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "301162",
+                  "s": [
+                    "S89"
+                  ],
+                  "desc": "储能EMS接入新能源预测模型，帮助风光配储场站调整充放电计划。"
+                },
+                {
+                  "id": "300444",
+                  "s": [
+                    "S87"
+                  ],
+                  "desc": "自研EMS，覆盖风光配储、电网侧及工商业等场景。"
+                },
+                {
+                  "id": "002518",
+                  "s": [
+                    "S86"
+                  ],
+                  "desc": "提供第二代储能系统能量管理及监控平台，支持调峰调频。"
+                },
+                {
+                  "id": "002594",
+                  "s": [
+                    "S90"
+                  ],
+                  "desc": "将EMS与电池储能系统、变流器整合，服务发电侧和用电侧。"
+                }
+              ]
+            },
+            {
+              "id": "thermal",
+              "name": "温控与液冷",
+              "share": {
+                "v": null,
+                "s": "S108",
+                "note": "属于直流侧除电芯外的部分（电池管理、温控、消防、箱体等合计约 16.3%，即 0.444−0.359 元/Wh），报告未再拆分；暂无可靠数据"
+              },
+              "barrier": "降低电芯温差的同时还要控制泵、风机等设备耗电。",
+              "localization": {
+                "t": "国内厂商可配套电芯和变流器温控。",
+                "s": [
+                  "S4",
+                  "S10",
+                  "S91",
+                  "S92"
+                ]
+              },
+              "gap": {
+                "t": "厂商可能将冷却设备集成在电池舱内，跨项目报价边界不同。",
+                "s": [
+                  "S4",
+                  "S10",
+                  "S91",
+                  "S92"
+                ]
+              },
+              "overseas": [],
+              "companies": [
+                {
+                  "id": "002837",
+                  "s": [
+                    "S9"
+                  ],
+                  "desc": "提供大储温控设备，平安证券将其列为储能安全环节主要厂商。"
+                },
+                {
+                  "id": "300990",
+                  "s": [
+                    "S93",
+                    "S9"
+                  ],
+                  "desc": "生产工业温控设备，应用范围包括储能及电力电子。"
+                },
+                {
+                  "id": "301018",
+                  "s": [
+                    "S92"
+                  ],
+                  "desc": "配套电化学储能装置温控设备，也提供电池工厂低湿环境设备。"
+                },
+                {
+                  "id": "002454",
+                  "s": [
+                    "S91"
+                  ],
+                  "desc": "开发液冷式储能电站电池热管理系统，包括80kW顶出风卧式机组。"
+                },
+                {
+                  "id": "300499",
+                  "s": [
+                    "S94"
+                  ],
+                  "desc": "生产储能液冷设备，不同产品的标准冷却容量存在差异。"
+                }
+              ]
+            },
+            {
+              "id": "fire",
+              "name": "消防与安全",
+              "share": {
+                "v": null,
+                "s": "S108",
+                "note": "属于直流侧除电芯外的部分（电池管理、温控、消防、箱体等合计约 16.3%，即 0.444−0.359 元/Wh），报告未再拆分；暂无可靠数据"
+              },
+              "barrier": "早期异常识别需要与分级报警、灭火和电气保护联动。",
+              "localization": {
+                "t": "国内厂商可覆盖站、舱、簇和电池包多个层级。",
+                "s": [
+                  "S4",
+                  "S9",
+                  "S95"
+                ]
+              },
+              "gap": {
+                "t": "项目场景与验收条件不同，暂无同一安全配置下的海外成本比较。",
+                "s": [
+                  "S4",
+                  "S9",
+                  "S95"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-flu",
+                  "s": [
+                    "S28"
+                  ],
+                  "t": "公布GridstackPro5000大规模消防安全测试结果。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "002960",
+                  "s": [
+                    "S95"
+                  ],
+                  "desc": "形成从站级到电池包级的4层储能消防方案，覆盖探测和灭火。"
+                },
+                {
+                  "id": "300902",
+                  "s": [
+                    "S96"
+                  ],
+                  "desc": "向储能电站、电力电网等场景供应消防产品。"
+                },
+                {
+                  "id": "688411",
+                  "s": [
+                    "S88"
+                  ],
+                  "desc": "通过电池状态监测、保护及远程告警参与安全管理，属于预警端。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "color": "orange"
+    },
+    {
+      "stage": "下游",
+      "groups": [
+        {
+          "name": "系统交付与项目运营",
+          "segments": [
+            {
+              "id": "grid",
+              "name": "电网与新能源系统集成",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，集成覆盖电池与控制设备，不另计一层比例。"
+              },
+              "barrier": "交付范围是否包括变流器，会改变设备边界与排名。",
+              "localization": {
+                "t": "2025年中国集成商全球份额76%，不能解释为零部件国产率。",
+                "s": [
+                  "S7",
+                  "S8",
+                  "S10"
+                ]
+              },
+              "gap": {
+                "t": "特斯拉位居全球第一，中国企业占前十中的8席。",
+                "s": [
+                  "S7",
+                  "S8",
+                  "S10"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-tesla",
+                  "s": [
+                    "S7",
+                    "S18"
+                  ],
+                  "t": "以Megapack等产品提供系统，2025年全球集成排名第一。"
+                },
+                {
+                  "id": "x-flu",
+                  "s": [
+                    "S10"
+                  ],
+                  "t": "2024年进入全球交流侧储能系统集成前五。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300274",
+                  "s": [
+                    "S7",
+                    "S10"
+                  ],
+                  "desc": "从变流器延伸至交流侧储能系统，交付范围包含功率转换。",
+                  "ls": [
+                    "S7"
+                  ],
+                  "leader": "按WoodMackenzie统计，2025年全球电池储能系统集成市场排名第二。"
+                },
+                {
+                  "id": "002594",
+                  "s": [
+                    "S90",
+                    "S7"
+                  ],
+                  "desc": "储能业务覆盖电芯到并网，年报披露已服务超过650个大型储能项目。",
+                  "ls": [
+                    "S7"
+                  ],
+                  "leader": "按WoodMackenzie统计，2025年全球电池储能系统集成排名第三。"
+                },
+                {
+                  "id": "688411",
+                  "s": [
+                    "S88",
+                    "S10"
+                  ],
+                  "desc": "提供电化学储能系统及配套技术服务，2024年进入全球交流侧集成前五。"
+                },
+                {
+                  "id": "601766",
+                  "s": [
+                    "S9",
+                    "S10"
+                  ],
+                  "desc": "旗下中车株洲所提供交流侧储能系统，2024年进入全球前五。"
+                },
+                {
+                  "id": "x-env",
+                  "s": [
+                    "S7"
+                  ],
+                  "desc": "参与储能系统集成，列入WoodMackenzie区域市场排名，与远景动力电芯业务分开统计。"
+                },
+                {
+                  "id": "688599",
+                  "s": [
+                    "S97"
+                  ],
+                  "desc": "提供大型地面电站、工商业与户用储能三类方案。"
+                },
+                {
+                  "id": "688676",
+                  "s": [
+                    "S9"
+                  ],
+                  "desc": "平安证券将其列为国内大储系统集成参与者，未据此认定独立BMS份额。"
+                },
+                {
+                  "id": "000400",
+                  "s": [
+                    "S9"
+                  ],
+                  "desc": "参与电站级储能系统集成，本次未将集团排名直接归给独立软件产品。"
+                },
+                {
+                  "id": "600522",
+                  "s": [
+                    "S98"
+                  ],
+                  "desc": "提供多场景储能系统方案，从设备制造延伸至项目交付。"
+                },
+                {
+                  "id": "300068",
+                  "s": [
+                    "S82",
+                    "S9"
+                  ],
+                  "desc": "面向电力、通信和数据中心提供电池及储能系统方案。"
+                },
+                {
+                  "id": "x-rh",
+                  "s": [
+                    "S9"
+                  ],
+                  "desc": "参与国内大型储能项目系统集成，未引用缺乏统一边界的市场份额。"
+                },
+                {
+                  "id": "x-xyz",
+                  "s": [
+                    "S9"
+                  ],
+                  "desc": "提供电站级系统集成服务，平安证券将其列入大储产业链。"
+                }
+              ]
+            },
+            {
+              "id": "commercial",
+              "name": "工商业与家庭储能",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，柜体、逆变器和用户侧系统的范围不同。"
+              },
+              "barrier": "项目需要匹配现场负荷、并网功率以及分时用电需求。",
+              "localization": {
+                "t": "国产厂商覆盖工商业储能柜、光储设备和户用系统。",
+                "s": [
+                  "S13",
+                  "S86",
+                  "S99"
+                ]
+              },
+              "gap": {
+                "t": "户用和工商业的功率等级不同，不能套用大储集成排名。",
+                "s": [
+                  "S13",
+                  "S86",
+                  "S99"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-tesla",
+                  "s": [
+                    "S18"
+                  ],
+                  "t": "提供Powerwall家庭储能设备，全年储能部署数据还包括大型系统。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "x-sing",
+                  "s": [
+                    "S13"
+                  ],
+                  "desc": "提供工商业储能系统，在起点储能研究院截至2026年一季度的中国企业出货榜列第一。",
+                  "ls": [
+                    "S13"
+                  ],
+                  "leader": "截至2026年一季度，中国企业工商业储能系统出货排名第一，非全球大储份额。"
+                },
+                {
+                  "id": "688063",
+                  "s": [
+                    "S100",
+                    "S13"
+                  ],
+                  "desc": "深耕锂电池储能超过10年，进入工商业储能系统出货榜。"
+                },
+                {
+                  "id": "002518",
+                  "s": [
+                    "S86"
+                  ],
+                  "desc": "提供工商业及家庭储能系统，可配套模块化变流器。"
+                },
+                {
+                  "id": "605117",
+                  "s": [
+                    "S99"
+                  ],
+                  "desc": "推出内置2.56kWh电池的微型混合储能系统，支持多机并联。"
+                },
+                {
+                  "id": "300763",
+                  "s": [
+                    "S101"
+                  ],
+                  "desc": "从光伏逆变器延伸到多场景储能系统，开发系列化产品。"
+                },
+                {
+                  "id": "301658",
+                  "s": [
+                    "S102"
+                  ],
+                  "desc": "面向光伏和储能场景提供设备，采用光储一体化产品路线。"
+                },
+                {
+                  "id": "300444",
+                  "s": [
+                    "S87"
+                  ],
+                  "desc": "提供工商业液冷储能系统，并参与光储充换示范应用。"
+                },
+                {
+                  "id": "002184",
+                  "s": [
+                    "S103"
+                  ],
+                  "desc": "储能业务采用代工与自主品牌并行模式，聚焦标准产品和构网技术。"
+                },
+                {
+                  "id": "688599",
+                  "s": [
+                    "S97",
+                    "S13"
+                  ],
+                  "desc": "同时面向工商业与户用市场，进入中国企业工商业储能出货榜。"
+                }
+              ]
+            },
+            {
+              "id": "epc",
+              "name": "工程总包与调试",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，包含建设、施工与验收服务，不属于设备物料表。"
+              },
+              "barrier": "系统交付之后还要完成并网测试、调试与工程验收。",
+              "localization": {
+                "t": "国内已有总包、系统集成和电力调试等不同分工。",
+                "s": [
+                  "S9",
+                  "S23",
+                  "S104"
+                ]
+              },
+              "gap": {
+                "t": "海外合同是否包括土建、并网和长期运维会影响报价，缺同口径对比。",
+                "s": [
+                  "S9",
+                  "S23",
+                  "S104"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-toshiba",
+                  "s": [
+                    "S29"
+                  ],
+                  "t": "2026年完成日本大分市光伏配储工程总包。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300490",
+                  "s": [
+                    "S23"
+                  ],
+                  "desc": "承接城步儒林100MW、200MWh储能电站新建工程总包，属于历史合同案例。"
+                },
+                {
+                  "id": "300772",
+                  "s": [
+                    "S104"
+                  ],
+                  "desc": "提供储能项目咨询、工程总包、设备供应、验收调试和运维服务。"
+                },
+                {
+                  "id": "688248",
+                  "s": [
+                    "S9"
+                  ],
+                  "desc": "参与系统集成和电站调试，区别于投资运营商南网储能。"
+                },
+                {
+                  "id": "300982",
+                  "s": [
+                    "S9"
+                  ],
+                  "desc": "平安证券将其列入大型储能系统集成环节，未将通用电力总包收入视为储能收入。"
+                }
+              ]
+            },
+            {
+              "id": "operation",
+              "name": "储能电站投资与运营",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，运营关注利用小时和实际放电量。"
+              },
+              "barrier": "电站要在可用容量、调度要求和寿命损耗间协调。",
+              "localization": {
+                "t": "国内有独立储能运营商，也有设备商向运营延伸。",
+                "s": [
+                  "S1",
+                  "S14",
+                  "S105",
+                  "S106"
+                ]
+              },
+              "gap": {
+                "t": "不同电力市场的收入结构不一致，应先核对结算规则。",
+                "s": [
+                  "S1",
+                  "S14",
+                  "S105",
+                  "S106"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-rwe",
+                  "s": [
+                    "S33"
+                  ],
+                  "t": "年报披露电池储能项目的两年试点安排。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "600995",
+                  "s": [
+                    "S105"
+                  ],
+                  "desc": "2025年底在运新型储能65.42万千瓦，抽水蓄能另计。"
+                },
+                {
+                  "id": "002169",
+                  "s": [
+                    "S106"
+                  ],
+                  "desc": "储能业务分为产品与系统集成销售、独立储能电站投资运营两部分。"
+                },
+                {
+                  "id": "601222",
+                  "s": [
+                    "S107",
+                    "S9"
+                  ],
+                  "desc": "参与储能电站运营，并参与工商业液冷储能柜及效率检测标准制定。"
+                },
+                {
+                  "id": "300772",
+                  "s": [
+                    "S104"
+                  ],
+                  "desc": "从储能电站投资延伸至系统设备交付及后续运维。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "color": "teal"
+    }
+  ]
+}
