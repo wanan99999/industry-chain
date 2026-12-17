@@ -54,7 +54,7 @@
     for (const st of IND.chain) for (const g of st.groups) for (const sg of g.segments)
       if (sg.share && sg.share.v != null && !sg.share.of && !sg.share.in) { sum += sg.share.v; items.push(`${esc(sg.name)} ${sg.share.v}%`); }
     const S = IND.sources[b.s];
-    return `<div class="basis"><b>成本占比口径：</b>${esc(b.t)}（${esc(S?.org || "")}，${esc(S?.date || "")}）。下列材料环节合计 <b class="num">${Math.round(sum * 10) / 10}%</b>${b.rest ? "，" + esc(b.rest) : ""}。
+    return `<div class="basis"><b>成本占比口径：</b>${esc(b.t)}（${esc(S?.org || "")}，${esc(S?.date || "")}）。下列环节合计 <b class="num">${Math.round(sum * 10) / 10}%</b>${b.rest ? "，" + esc(b.rest) : ""}。
       <span class="note">标「子项」的环节已含在别的环节里（例如零件含在关节总成里），不参与合计；设备和下游应用不计入成本。</span></div>`;
   }
   function renderChain() {

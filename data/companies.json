@@ -806,5 +806,189 @@
  "x-agility": {
   "name": "Agility",
   "market": "PRIVATE"
+ },
+ "688122": {
+  "name": "西部超导",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002149": {
+  "name": "西部材料",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600105": {
+  "name": "永鼎股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002859": {
+  "name": "洁美科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600577": {
+  "name": "精达股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "601212": {
+  "name": "白银有色",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600973": {
+  "name": "宝胜股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002318": {
+  "name": "久立特材",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688102": {
+  "name": "斯瑞新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "920576": {
+  "name": "天力复合",
+  "market": "A",
+  "ex": "BJ"
+ },
+ "601399": {
+  "name": "国机重装",
+  "market": "A",
+  "ex": "SH"
+ },
+ "601727": {
+  "name": "上海电气",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600363": {
+  "name": "ST联光",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603011": {
+  "name": "合锻智能",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600501": {
+  "name": "航天晨光",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002255": {
+  "name": "海陆重工",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603308": {
+  "name": "应流股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "000969": {
+  "name": "安泰科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688776": {
+  "name": "国光电气",
+  "market": "A",
+  "ex": "SH"
+ },
+ "000400": {
+  "name": "许继电气",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688719": {
+  "name": "爱科赛博",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603015": {
+  "name": "弘讯科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300820": {
+  "name": "英杰电气",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600353": {
+  "name": "旭光电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002735": {
+  "name": "王子新材",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "601611": {
+  "name": "中国核建",
+  "market": "A",
+  "ex": "SH"
+ },
+ "601985": {
+  "name": "中国核电",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-ffj": {
+  "name": "法拉第未来日本（FFJ）",
+  "market": "JP"
+ },
+ "x-superpower": {
+  "name": "SuperPower（古河电工旗下）",
+  "market": "US"
+ },
+ "x-sunam": {
+  "name": "SuNAM",
+  "market": "KR"
+ },
+ "x-shsc": {
+  "name": "上海超导",
+  "market": "PRIVATE"
+ },
+ "x-energy-singularity": {
+  "name": "能量奇点",
+  "market": "PRIVATE"
+ },
+ "x-cfs": {
+  "name": "Commonwealth Fusion Systems（CFS）",
+  "market": "PRIVATE"
+ },
+ "x-helion": {
+  "name": "Helion Energy",
+  "market": "PRIVATE"
+ },
+ "x-zkqn": {
+  "name": "中科清能",
+  "market": "PRIVATE"
+ },
+ "x-cnfusion": {
+  "name": "中国聚变能源有限公司",
+  "market": "PRIVATE"
+ },
+ "x-fusion-anhui": {
+  "name": "聚变新能（安徽）",
+  "market": "PRIVATE"
+ },
+ "x-startorus": {
+  "name": "星环聚能",
+  "market": "PRIVATE"
+ },
+ "002266": {
+  "name": "浙富控股",
+  "market": "A",
+  "ex": "SZ"
  }
 }
