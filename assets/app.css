@@ -148,8 +148,8 @@ table.t td{font-family:var(--mono)}
 .stg.blue{background:var(--up-bg)} .stg.blue b{color:var(--up)}
 .stg.orange{background:var(--mid-bg)} .stg.orange b{color:var(--mid)}
 .stg.teal{background:var(--down-bg)} .stg.teal b{color:var(--down)}
-.icard .row{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;margin:5px 0}
-.icard .row .lab{color:var(--mute);width:56px;flex:none}
+.icard .row{display:grid;grid-template-columns:56px 1fr;gap:10px;font-size:13px;margin:5px 0}
+.icard .row .lab{color:var(--mute)}
 .cs{margin-right:6px} .cs b{color:var(--ink)}
 .ift{display:flex;align-items:center;gap:12px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
 .ift .go{margin-left:auto;color:var(--up);font-weight:500}

@@ -205,7 +205,7 @@
       ${hitHtml}
       <p class="tag">${esc(ind.tagline)}</p>
       <div class="stgs">${stages}</div>
-      ${top ? `<div class="row"><span class="lab">成本大头</span>${top}</div>` : ""}
+      ${top ? `<div class="row"><span class="lab">成本大头</span><span>${top}</span></div>` : ""}
       <div class="row"><span class="lab">龙头</span><span>${ld || "暂未认定"}</span></div>
       <div class="ift"><span><b class="num">${st.cos}</b> 家公司（A股 <b class="num">${st.a}</b>）</span>
         ${st.unv ? `<span class="unv">${st.unv} 条说法待核实</span>` : ""}<span class="go">${hits && hits.length === 1 ? "看这家公司 →" : "查看产业链 →"}</span></div></a>`;
