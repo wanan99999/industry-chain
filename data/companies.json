@@ -1903,5 +1903,129 @@
  "x-highgreat": {
   "name": "高巨创新",
   "market": "PRIVATE"
+ },
+ "002103": {
+  "name": "广博股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002292": {
+  "name": "奥飞娱乐",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002348": {
+  "name": "高乐股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002517": {
+  "name": "恺英网络",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002624": {
+  "name": "完美世界",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002862": {
+  "name": "实丰文化",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300220": {
+  "name": "金运激光",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300459": {
+  "name": "汤姆猫",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300703": {
+  "name": "创源股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "601595": {
+  "name": "上海电影",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603444": {
+  "name": "吉比特",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603899": {
+  "name": "晨光股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-mihoyo": {
+  "name": "米哈游",
+  "market": "PRIVATE"
+ },
+ "x-tencent": {
+  "name": "腾讯控股",
+  "market": "HK"
+ },
+ "x-netease": {
+  "name": "网易",
+  "market": "HK"
+ },
+ "x-yuewen": {
+  "name": "阅文集团",
+  "market": "HK"
+ },
+ "x-bandai": {
+  "name": "万代南梦宫",
+  "market": "JP"
+ },
+ "x-sanrio": {
+  "name": "三丽鸥",
+  "market": "JP"
+ },
+ "x-toho": {
+  "name": "东宝",
+  "market": "JP"
+ },
+ "x-animate": {
+  "name": "animate",
+  "market": "PRIVATE"
+ },
+ "x-alifish": {
+  "name": "阿里鱼",
+  "market": "PRIVATE"
+ },
+ "x-yizhouren": {
+  "name": "艺洲人",
+  "market": "PRIVATE"
+ },
+ "x-kayou": {
+  "name": "卡游",
+  "market": "PRIVATE"
+ },
+ "x-bloks": {
+  "name": "布鲁可",
+  "market": "HK"
+ },
+ "x-popmart": {
+  "name": "泡泡玛特",
+  "market": "HK"
+ },
+ "x-aiman": {
+  "name": "艾漫",
+  "market": "PRIVATE"
+ },
+ "x-goodslove": {
+  "name": "GOODSLOVE",
+  "market": "PRIVATE"
+ },
+ "x-alibaba": {
+  "name": "阿里巴巴",
+  "market": "US"
  }
 }
