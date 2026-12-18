@@ -5,7 +5,8 @@
   C:/Users/cindy/AppData/Local/Programs/Python/Python312/python.exe scripts/update_quotes.py
 
 数据来源：
-- 行情/市值/PE/PB：腾讯行情 qt.gtimg.cn
+- 行情/市值/PE/PB：腾讯行情 qt.gtimg.cn；近20日涨跌：腾讯前复权日K
+加 --quote-only 只刷新行情（不跑财务）
 - 近年营收、净利润：同花顺财务摘要（akshare stock_financial_abstract_ths）
 - 券商一致预期净利润：同花顺盈利预测（akshare stock_profit_forecast_ths）
 - 主营构成：东方财富（akshare stock_zygc_em）
@@ -41,6 +42,19 @@ def tencent(codes):
             res[code] = {"price": num(f[3]), "chg": num(f[32]), "pe_ttm": num(f[39]),
                          "mcap": num(f[45]), "pb": num(f[46]), "t": f[30][:8]}
     return res
+
+
+def chg20(code, ex):
+    """近20个交易日涨跌幅（%，前复权收盘价：最新一天 vs 20 个交易日前）"""
+    sym = ex.lower() + code
+    url = f"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={sym},day,,,21,qfq"
+    j = json.loads(urllib.request.urlopen(url, timeout=15).read().decode("utf-8", "ignore"))
+    d = j["data"][sym]
+    k = d.get("qfqday") or d.get("day") or []
+    if len(k) < 21:
+        return None
+    a, b = float(k[0][2]), float(k[-1][2])
+    return round((b / a - 1) * 100, 2) if a else None
 
 
 def yi(x):
@@ -90,8 +104,11 @@ def zygc(ak, code, ex):
     return {"date": str(last)[:10], "items": sorted(items, key=lambda x: -x["share"])[:6]}
 
 
+QUOTE_ONLY = "--quote-only" in sys.argv  # 只刷新行情和近20日涨跌（不跑财务，约1分钟）
+
+
 def main():
-    import akshare as ak
+    ak = None if QUOTE_ONLY else __import__("akshare")
     comps = a_codes()
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"data": {}}
     data = old.get("data", {})
@@ -101,6 +118,13 @@ def main():
         d = data.get(code, {})
         if code in q:
             d["quote"] = q[code]
+            try:
+                d["quote"]["chg20"] = chg20(code, v["ex"])
+            except Exception as e:
+                fails.append(f"{code} {v['name']} chg20: {str(e)[:80]}")
+        if QUOTE_ONLY:
+            data[code] = d
+            continue
         for key, fn in (("fin", lambda: fin(ak, code)), ("fc", lambda: forecast(ak, code)),
                         ("zygc", lambda: zygc(ak, code, v["ex"]))):
             try:
@@ -111,7 +135,7 @@ def main():
         data[code] = d
         print(f"[{i}/{len(comps)}] {code} {v['name']}", flush=True)
     out = {"asof": datetime.date.today().isoformat(),
-           "src": {"quote": "腾讯行情", "fin": "同花顺财务摘要", "fc": "同花顺盈利预测（券商一致预期，单位亿元）", "zygc": "东方财富主营构成"},
+           "src": {"quote": "腾讯行情（近20日涨跌按前复权收盘价）", "fin": "同花顺财务摘要", "fc": "同花顺盈利预测（券商一致预期，单位亿元）", "zygc": "东方财富主营构成"},
            "data": data}
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("done", len(data), "fails", len(fails))

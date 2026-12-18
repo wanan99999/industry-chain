@@ -58,6 +58,40 @@
     return `<div class="basis"><b>${SL()}口径：</b>${esc(b.t)}（${esc(S?.org || "")}，${esc(S?.date || "")}）。下列环节合计 <b class="num">${Math.round(sum * 10) / 10}%</b>${b.rest ? "，" + esc(b.rest) : ""}。
       <span class="note">标「子项」的环节已含在别的环节里（例如零件含在关节总成里），不参与合计${b.label ? "" : "；设备和下游应用不计入成本"}。</span></div>`;
   }
+  // 产业链排版：实测每个环节卡片在不同宽度下的高度，在“总 4 列 / 总 5 列”的所有分法里
+  // 挑三段里最高那段最矮的一种（相差 3% 以内优先 4 列，卡片更宽）。窄屏走 CSS 单列。
+  function layoutChain() {
+    const chain = $(".chain"); if (!chain || innerWidth <= 1100) return;
+    const stages = [...chain.querySelectorAll(".stage")], S = stages.length;
+    const W = chain.clientWidth, inner = W - 18 * (S - 1);
+    const groups = stages.map(st => [...st.querySelectorAll(".grp")].map(g => ({hd: g.querySelector("h3").offsetHeight + 20, segs: [...g.querySelectorAll(".seg")]})));
+    const maxG = groups.map(gs => Math.max(...gs.map(g => g.segs.length)));
+    const Ts = innerWidth >= 1380 ? [4, 5] : [4], H = {};
+    for (const T of Ts) {           // 量一次该列宽下每张卡片的高度
+      const w = inner / T - 8;
+      groups.flat().forEach(g => g.segs.forEach(el => el.style.width = w + "px"));
+      H[T] = groups.map(gs => gs.map(g => g.segs.map(el => el.offsetHeight)));
+    }
+    groups.flat().forEach(g => g.segs.forEach(el => el.style.width = ""));
+    const height = (T, i, c) => H[T][i].reduce((k, hs, gi) => {
+      let h = groups[i][gi].hd;
+      for (let r = 0; r < hs.length; r += c) h += Math.max(...hs.slice(r, r + c)) + 12;
+      return k + h;
+    }, 0);
+    let best = null;
+    for (const T of Ts) {
+      const rec = (i, left, cur) => {
+        if (i === S) { if (left) return;
+          const score = Math.max(...cur.map((c, j) => height(T, j, c))) * (T === 5 ? 1.03 : 1);
+          if (!best || score < best.score) best = {score, cols: [...cur]}; return; }
+        for (let c = 1; c <= Math.min(maxG[i], left - (S - 1 - i)); c++) rec(i + 1, left - c, [...cur, c]);
+      };
+      rec(0, T, []);
+    }
+    if (!best) return;
+    chain.style.setProperty("--cols", best.cols.map(c => c + "fr").join(" "));
+    stages.forEach((st, i) => st.style.setProperty("--c", best.cols[i]));
+  }
   function renderChain() {
     return `${basisLine()}<div class="chain">${IND.chain.map(st => `<section class="stage ${st.color}">
       <div class="sh"><b>${esc(st.stage)}</b></div>
@@ -124,7 +158,7 @@
       const pre = (m.ex || "").toLowerCase();
       body = `<div class="kpis">
         <div class="kpi"><small>股价</small><b>${fmt(q.price)}</b></div>
-        <div class="kpi"><small>当日涨跌</small><b>${pc(q.chg)}</b></div>
+        <div class="kpi"><small>近20日涨跌</small><b>${pc(q.chg20)}</b></div>
         <div class="kpi"><small>总市值（亿元）</small><b>${fmt(q.mcap, 0)}</b></div>
         <div class="kpi"><small>市盈率 TTM</small><b>${q.pe_ttm != null && q.pe_ttm > 0 && q.pe_ttm < 5000 ? fmt(q.pe_ttm, 1) : "亏损/—"}</b></div>
         <div class="kpi"><small>市净率</small><b>${fmt(q.pb)}</b></div></div>
@@ -167,6 +201,7 @@
         <span><span class="lead">龙</span>龙头</span><span><span class="unv">待核</span>说法未核实</span></div></div></div>
       <div class="tabs"><button data-view="chain" class="${VIEW === "chain" ? "on" : ""}">产业链图</button><button data-view="research" class="${VIEW === "research" ? "on" : ""}">行业研究</button></div>
       <div id="view">${VIEW === "chain" ? renderChain() : renderResearch()}</div>`;
+    if (VIEW === "chain") layoutChain();
   }
 
   document.addEventListener("click", e => {
@@ -179,6 +214,7 @@
     else if (c && VIEW !== "research") { e.preventDefault(); VIEW = "research"; render(); setTimeout(() => document.getElementById("src-" + c.dataset.src)?.scrollIntoView({block: "center"}), 0); }
   });
   document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+  let rsz; addEventListener("resize", () => { clearTimeout(rsz); rsz = setTimeout(layoutChain, 150); });
   const tip = $("#tip");
   document.addEventListener("mousemove", e => {
     const el = e.target.closest?.("[data-src],[data-tipt]");
