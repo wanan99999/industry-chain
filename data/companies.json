@@ -2027,5 +2027,462 @@
  "x-alibaba": {
   "name": "阿里巴巴",
   "market": "US"
+ },
+ "688521": {
+  "name": "芯原股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688262": {
+  "name": "国芯科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688691": {
+  "name": "灿芯股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-nuclei": {
+  "name": "芯来科技",
+  "market": "PRIVATE"
+ },
+ "x-starfive": {
+  "name": "赛昉科技",
+  "market": "PRIVATE"
+ },
+ "x-arm": {
+  "name": "ARM",
+  "market": "US",
+  "code": "ARM"
+ },
+ "x-synopsys": {
+  "name": "新思科技",
+  "market": "US",
+  "code": "SNPS"
+ },
+ "x-cadence": {
+  "name": "铿腾电子",
+  "market": "US",
+  "code": "CDNS"
+ },
+ "x-rambus": {
+  "name": "Rambus",
+  "market": "US",
+  "code": "RMBS"
+ },
+ "x-m31": {
+  "name": "円星科技M31",
+  "market": "TW",
+  "code": "6643.TWO"
+ },
+ "301269": {
+  "name": "华大九天",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688206": {
+  "name": "概伦电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "301095": {
+  "name": "广立微",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-xpeedic": {
+  "name": "芯和半导体",
+  "market": "PRIVATE"
+ },
+ "x-siemens": {
+  "name": "西门子",
+  "market": "EU",
+  "code": "SIE.DE"
+ },
+ "688220": {
+  "name": "翱捷科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603160": {
+  "name": "汇顶科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002049": {
+  "name": "紫光国微",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-unisoc": {
+  "name": "紫光展锐",
+  "market": "PRIVATE"
+ },
+ "x-mtk": {
+  "name": "联发科",
+  "market": "TW",
+  "code": "2454.TW"
+ },
+ "x-qcom": {
+  "name": "高通",
+  "market": "US",
+  "code": "QCOM"
+ },
+ "x-apple": {
+  "name": "苹果",
+  "market": "US",
+  "code": "AAPL"
+ },
+ "688041": {
+  "name": "海光信息",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688047": {
+  "name": "龙芯中科",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688008": {
+  "name": "澜起科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-intel": {
+  "name": "英特尔",
+  "market": "US",
+  "code": "INTC"
+ },
+ "x-amd": {
+  "name": "AMD",
+  "market": "US",
+  "code": "AMD"
+ },
+ "x-hisilicon": {
+  "name": "海思",
+  "market": "PRIVATE"
+ },
+ "688256": {
+  "name": "寒武纪",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300474": {
+  "name": "景嘉微",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-broadcom": {
+  "name": "博通",
+  "market": "US",
+  "code": "AVGO"
+ },
+ "x-marvell": {
+  "name": "Marvell",
+  "market": "US",
+  "code": "MRVL"
+ },
+ "603986": {
+  "name": "兆易创新",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688766": {
+  "name": "普冉股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688110": {
+  "name": "东芯股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300223": {
+  "name": "北京君正",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688525": {
+  "name": "佰维存储",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-winbond": {
+  "name": "华邦电子",
+  "market": "TW",
+  "code": "2344.TW"
+ },
+ "x-mxic": {
+  "name": "旺宏电子",
+  "market": "TW",
+  "code": "2337.TW"
+ },
+ "300661": {
+  "name": "圣邦股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688536": {
+  "name": "思瑞浦",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688798": {
+  "name": "艾为电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688368": {
+  "name": "晶丰明源",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688508": {
+  "name": "芯朋微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-ti": {
+  "name": "德州仪器",
+  "market": "US",
+  "code": "TXN"
+ },
+ "x-adi": {
+  "name": "亚德诺",
+  "market": "US",
+  "code": "ADI"
+ },
+ "300782": {
+  "name": "卓胜微",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688153": {
+  "name": "唯捷创芯",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688512": {
+  "name": "慧智微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-skyworks": {
+  "name": "Skyworks",
+  "market": "US",
+  "code": "SWKS"
+ },
+ "x-qorvo": {
+  "name": "Qorvo",
+  "market": "US",
+  "code": "QRVO"
+ },
+ "603290": {
+  "name": "斯达半导",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600460": {
+  "name": "士兰微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "605111": {
+  "name": "新洁能",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-infineon": {
+  "name": "英飞凌",
+  "market": "EU",
+  "code": "IFX.DE"
+ },
+ "x-on": {
+  "name": "安森美",
+  "market": "US",
+  "code": "ON"
+ },
+ "603501": {
+  "name": "豪威集团",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688213": {
+  "name": "思特威",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688728": {
+  "name": "格科微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-sony": {
+  "name": "索尼",
+  "market": "JP",
+  "code": "6758.T"
+ },
+ "x-samsung": {
+  "name": "三星电子",
+  "market": "KR",
+  "code": "005930.KS"
+ },
+ "688107": {
+  "name": "安路科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688385": {
+  "name": "复旦微电",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-altera": {
+  "name": "Altera",
+  "market": "PRIVATE"
+ },
+ "x-microchip": {
+  "name": "微芯科技",
+  "market": "US",
+  "code": "MCHP"
+ },
+ "x-lattice": {
+  "name": "莱迪思",
+  "market": "US",
+  "code": "LSCC"
+ },
+ "300327": {
+  "name": "中颖电子",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688018": {
+  "name": "乐鑫科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-nxp": {
+  "name": "恩智浦",
+  "market": "US",
+  "code": "NXPI"
+ },
+ "x-renesas": {
+  "name": "瑞萨电子",
+  "market": "JP",
+  "code": "6723.T"
+ },
+ "603893": {
+  "name": "瑞芯微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300458": {
+  "name": "全志科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688099": {
+  "name": "晶晨股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688608": {
+  "name": "恒玄科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688981": {
+  "name": "中芯国际",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688347": {
+  "name": "华虹公司",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-tsmc": {
+  "name": "台积电",
+  "market": "TW",
+  "code": "2330.TW"
+ },
+ "600584": {
+  "name": "长电科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002156": {
+  "name": "通富微电",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002185": {
+  "name": "华天科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-ase": {
+  "name": "日月光投控",
+  "market": "TW",
+  "code": "3711.TW"
+ },
+ "x-amkor": {
+  "name": "安靠",
+  "market": "US",
+  "code": "AMKR"
+ },
+ "000063": {
+  "name": "中兴通讯",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000977": {
+  "name": "浪潮信息",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603019": {
+  "name": "中科曙光",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688036": {
+  "name": "传音控股",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-ceva": {
+  "name": "CEVA",
+  "market": "US",
+  "code": "CEVA"
+ },
+ "x-arteris": {
+  "name": "Arteris",
+  "market": "US",
+  "code": "AIP"
+ },
+ "x-img": {
+  "name": "Imagination",
+  "market": "PRIVATE"
+ },
+ "x-guc": {
+  "name": "创意电子",
+  "market": "TW",
+  "code": "3443.TW"
+ },
+ "x-faraday": {
+  "name": "智原科技",
+  "market": "TW",
+  "code": "3035.TW"
+ },
+ "x-alchip": {
+  "name": "世芯电子",
+  "market": "TW",
+  "code": "3661.TW"
+ },
+ "x-xepic": {
+  "name": "芯华章",
+  "market": "PRIVATE"
  }
 }
