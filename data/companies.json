@@ -1590,5 +1590,318 @@
   "name": "RWE",
   "market": "EU",
   "code": "RWE.DE"
+ },
+ "600580": {
+  "name": "卧龙电驱",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300411": {
+  "name": "金盾股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002708": {
+  "name": "光洋股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002023": {
+  "name": "海特高新",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-safran": {
+  "name": "赛峰",
+  "market": "EU",
+  "code": "SAF.PA"
+ },
+ "300900": {
+  "name": "广联航空",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300699": {
+  "name": "光威复材",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688295": {
+  "name": "中复神鹰",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600862": {
+  "name": "中航高科",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603085": {
+  "name": "天成自控",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300719": {
+  "name": "安达维尔",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002151": {
+  "name": "北斗星通",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300627": {
+  "name": "华测导航",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600212": {
+  "name": "绿能慧充",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688070": {
+  "name": "纵横股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-hon": {
+  "name": "霍尼韦尔",
+  "market": "US",
+  "code": "HON"
+ },
+ "002179": {
+  "name": "中航光电",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300424": {
+  "name": "航新科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "001696": {
+  "name": "宗申动力",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002214": {
+  "name": "大立科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002414": {
+  "name": "高德红外",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-ehang": {
+  "name": "亿航智能",
+  "market": "US",
+  "code": "EH"
+ },
+ "002085": {
+  "name": "万丰奥威",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-aerofugia": {
+  "name": "沃飞长空",
+  "market": "PRIVATE"
+ },
+ "x-vertaxi": {
+  "name": "御风未来",
+  "market": "PRIVATE"
+ },
+ "x-tcab": {
+  "name": "时的科技",
+  "market": "PRIVATE"
+ },
+ "x-volant": {
+  "name": "沃兰特",
+  "market": "PRIVATE"
+ },
+ "x-aeroht": {
+  "name": "小鹏汇天",
+  "market": "PRIVATE"
+ },
+ "x-joby": {
+  "name": "Joby",
+  "market": "US",
+  "code": "JOBY"
+ },
+ "x-archer": {
+  "name": "Archer",
+  "market": "US",
+  "code": "ACHR"
+ },
+ "x-wisk": {
+  "name": "Wisk",
+  "market": "PRIVATE",
+  "note": "集团旗下航空制造业务，未单独上市"
+ },
+ "x-vertical": {
+  "name": "Vertical Aerospace",
+  "market": "US",
+  "code": "EVTL"
+ },
+ "x-dji": {
+  "name": "大疆创新",
+  "market": "PRIVATE"
+ },
+ "002111": {
+  "name": "威海广泰",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002829": {
+  "name": "星网宇达",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002465": {
+  "name": "海格通信",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600038": {
+  "name": "中直股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-airbus-heli": {
+  "name": "空客直升机",
+  "market": "EU",
+  "note": "集团旗下航空制造业务，未单独上市"
+ },
+ "x-leonardo": {
+  "name": "莱奥纳多",
+  "market": "EU",
+  "code": "LDO.MI"
+ },
+ "x-bell": {
+  "name": "贝尔",
+  "market": "US",
+  "note": "集团旗下航空制造业务，未单独上市"
+ },
+ "x-sikorsky": {
+  "name": "西科斯基",
+  "market": "US",
+  "note": "集团旗下航空制造业务，未单独上市"
+ },
+ "688631": {
+  "name": "莱斯信息",
+  "market": "A",
+  "ex": "SH"
+ },
+ "000801": {
+  "name": "四川九洲",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300542": {
+  "name": "新晨科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002253": {
+  "name": "川大智胜",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688568": {
+  "name": "中科星图",
+  "market": "A",
+  "ex": "SH"
+ },
+ "301091": {
+  "name": "深城交",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688522": {
+  "name": "纳睿雷达",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600990": {
+  "name": "四创电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600562": {
+  "name": "国睿科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "000099": {
+  "name": "中信海直",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-abclease": {
+  "name": "农银金租",
+  "market": "PRIVATE"
+ },
+ "x-meituan": {
+  "name": "美团",
+  "market": "HK",
+  "code": "3690.HK"
+ },
+ "002352": {
+  "name": "顺丰控股",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-phoenix": {
+  "name": "丰翼科技",
+  "market": "PRIVATE"
+ },
+ "x-antwork": {
+  "name": "迅蚁科技",
+  "market": "PRIVATE"
+ },
+ "x-xag": {
+  "name": "极飞科技",
+  "market": "PRIVATE"
+ },
+ "x-helieast": {
+  "name": "东部通航",
+  "market": "PRIVATE"
+ },
+ "002097": {
+  "name": "山河智能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-ehangga": {
+  "name": "亿航通航",
+  "market": "PRIVATE"
+ },
+ "x-heyi": {
+  "name": "合翼航空",
+  "market": "PRIVATE"
+ },
+ "301390": {
+  "name": "经纬股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-evoit": {
+  "name": "亿维特",
+  "market": "PRIVATE"
+ },
+ "x-uac": {
+  "name": "联合飞机",
+  "market": "PRIVATE"
+ },
+ "x-zhz": {
+  "name": "中航智",
+  "market": "PRIVATE"
+ },
+ "x-highgreat": {
+  "name": "高巨创新",
+  "market": "PRIVATE"
  }
 }
