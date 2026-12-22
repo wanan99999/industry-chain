@@ -2514,5 +2514,574 @@
   "name": "聚辰股份",
   "market": "A",
   "ex": "SH"
+ },
+ "000034": {
+  "name": "神州数码",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000066": {
+  "name": "中国长城",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000636": {
+  "name": "风华高科",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000938": {
+  "name": "紫光股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000988": {
+  "name": "华工科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "001309": {
+  "name": "德明利",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "001389": {
+  "name": "广合科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002130": {
+  "name": "沃尔核材",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002138": {
+  "name": "顺络电子",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002245": {
+  "name": "蔚蓝锂芯",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002281": {
+  "name": "光迅科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002364": {
+  "name": "中恒电气",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002384": {
+  "name": "东山精密",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002463": {
+  "name": "沪电股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002475": {
+  "name": "立讯精密",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002484": {
+  "name": "江海股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002536": {
+  "name": "飞龙股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002851": {
+  "name": "麦格米特",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002916": {
+  "name": "深南电路",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002938": {
+  "name": "鹏鼎控股",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300252": {
+  "name": "金信诺",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300308": {
+  "name": "中际旭创",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300383": {
+  "name": "光环新网",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300394": {
+  "name": "天孚通信",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300408": {
+  "name": "三环集团",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300442": {
+  "name": "润泽科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300476": {
+  "name": "胜宏科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300502": {
+  "name": "新易盛",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300547": {
+  "name": "川环科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300563": {
+  "name": "神宇股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300602": {
+  "name": "飞荣达",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300738": {
+  "name": "奥飞数据",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300857": {
+  "name": "协创数据",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300870": {
+  "name": "欧陆通",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300913": {
+  "name": "兆龙互连",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301308": {
+  "name": "江波龙",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600183": {
+  "name": "生益科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "601138": {
+  "name": "工业富联",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603083": {
+  "name": "剑桥科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603186": {
+  "name": "华正新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603228": {
+  "name": "景旺电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603296": {
+  "name": "华勤技术",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603881": {
+  "name": "数据港",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688141": {
+  "name": "杰华特",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688183": {
+  "name": "生益电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688484": {
+  "name": "南芯科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688498": {
+  "name": "源杰科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688519": {
+  "name": "南亚新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688629": {
+  "name": "华丰科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688668": {
+  "name": "鼎通科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688702": {
+  "name": "盛科通信",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688801": {
+  "name": "燧原科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688825": {
+  "name": "长鑫科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "920808": {
+  "name": "曙光数创",
+  "market": "A",
+  "ex": "BJ"
+ },
+ "x-aes": {
+  "name": "AES-KY（加百裕）",
+  "market": "TW",
+  "code": "6781"
+ },
+ "x-amphenol": {
+  "name": "安费诺（Amphenol）",
+  "market": "US",
+  "code": "APH"
+ },
+ "x-amzn": {
+  "name": "亚马逊",
+  "market": "US",
+  "code": "AMZN"
+ },
+ "x-aos": {
+  "name": "万国半导体（AOS）",
+  "market": "US",
+  "code": "AOSL"
+ },
+ "x-astera": {
+  "name": "Astera Labs",
+  "market": "US",
+  "code": "ALAB"
+ },
+ "x-auras": {
+  "name": "双鸿科技（Auras）",
+  "market": "TW",
+  "code": "3324"
+ },
+ "x-avc": {
+  "name": "奇鋐科技（AVC）",
+  "market": "TW",
+  "code": "3017"
+ },
+ "x-baidu": {
+  "name": "百度集团",
+  "market": "HK",
+  "code": "9888"
+ },
+ "x-biren": {
+  "name": "壁仞科技",
+  "market": "HK",
+  "code": "06082"
+ },
+ "x-bytedance": {
+  "name": "字节跳动",
+  "market": "PRIVATE"
+ },
+ "x-coherent": {
+  "name": "Coherent",
+  "market": "US",
+  "code": "COHR"
+ },
+ "x-coolermaster": {
+  "name": "讯凯国际（Cooler Master）",
+  "market": "PRIVATE"
+ },
+ "x-credo": {
+  "name": "Credo",
+  "market": "US",
+  "code": "CRDO"
+ },
+ "x-dell": {
+  "name": "戴尔科技",
+  "market": "US",
+  "code": "DELL"
+ },
+ "x-delta": {
+  "name": "台达电子",
+  "market": "TW",
+  "code": "2308"
+ },
+ "x-doosan": {
+  "name": "斗山集团",
+  "market": "KR"
+ },
+ "x-dynapack": {
+  "name": "顺达科技",
+  "market": "TW",
+  "code": "3211"
+ },
+ "x-emc": {
+  "name": "台光电子",
+  "market": "TW",
+  "code": "2383"
+ },
+ "x-foxconn": {
+  "name": "鸿海精密",
+  "market": "TW",
+  "code": "2317"
+ },
+ "x-gce": {
+  "name": "金像电子",
+  "market": "TW",
+  "code": "2368"
+ },
+ "x-gds": {
+  "name": "万国数据",
+  "market": "US",
+  "code": "GDS"
+ },
+ "x-google": {
+  "name": "谷歌（Alphabet）",
+  "market": "US",
+  "code": "GOOGL"
+ },
+ "x-hpe": {
+  "name": "慧与科技",
+  "market": "US",
+  "code": "HPE"
+ },
+ "x-inventec": {
+  "name": "英业达",
+  "market": "TW",
+  "code": "2356"
+ },
+ "x-iteq": {
+  "name": "联茂电子",
+  "market": "TW",
+  "code": "6213"
+ },
+ "x-jentech": {
+  "name": "健策精密",
+  "market": "TW",
+  "code": "3653"
+ },
+ "x-kioxia": {
+  "name": "铠侠",
+  "market": "JP",
+  "code": "285A"
+ },
+ "x-kunlunxin": {
+  "name": "昆仑芯",
+  "market": "PRIVATE"
+ },
+ "x-lenovo": {
+  "name": "联想集团",
+  "market": "HK",
+  "code": "0992"
+ },
+ "x-liteon": {
+  "name": "光宝科技",
+  "market": "TW",
+  "code": "2301"
+ },
+ "x-lumentum": {
+  "name": "Lumentum",
+  "market": "US",
+  "code": "LITE"
+ },
+ "x-meta": {
+  "name": "Meta",
+  "market": "US",
+  "code": "META"
+ },
+ "x-micron": {
+  "name": "美光科技",
+  "market": "US",
+  "code": "MU"
+ },
+ "x-mitsui-kinzoku": {
+  "name": "三井金属",
+  "market": "JP",
+  "code": "5706"
+ },
+ "x-molex": {
+  "name": "莫仕（Molex）",
+  "market": "PRIVATE"
+ },
+ "x-mps": {
+  "name": "芯源系统（MPS）",
+  "market": "US",
+  "code": "MPWR"
+ },
+ "x-msft": {
+  "name": "微软",
+  "market": "US",
+  "code": "MSFT"
+ },
+ "x-murata": {
+  "name": "村田制作所",
+  "market": "JP",
+  "code": "6981"
+ },
+ "x-nettrix": {
+  "name": "宁畅",
+  "market": "PRIVATE"
+ },
+ "x-nittobo": {
+  "name": "日东纺",
+  "market": "JP",
+  "code": "3110"
+ },
+ "x-phytium": {
+  "name": "飞腾",
+  "market": "PRIVATE"
+ },
+ "x-quanta": {
+  "name": "广达电脑",
+  "market": "TW",
+  "code": "2382"
+ },
+ "x-sandisk": {
+  "name": "闪迪",
+  "market": "US",
+  "code": "SNDK"
+ },
+ "x-semco": {
+  "name": "三星电机",
+  "market": "KR",
+  "code": "009150"
+ },
+ "x-skhynix": {
+  "name": "SK海力士",
+  "market": "KR",
+  "code": "000660"
+ },
+ "x-smci": {
+  "name": "超微电脑",
+  "market": "US",
+  "code": "SMCI"
+ },
+ "x-stl": {
+  "name": "新盛力科技",
+  "market": "TW",
+  "code": "4931"
+ },
+ "x-taiyo": {
+  "name": "太阳诱电",
+  "market": "JP",
+  "code": "6976"
+ },
+ "x-tdk": {
+  "name": "TDK",
+  "market": "JP",
+  "code": "6762"
+ },
+ "x-te": {
+  "name": "泰科电子（TE Connectivity）",
+  "market": "US",
+  "code": "TEL"
+ },
+ "x-ttm": {
+  "name": "TTM Technologies",
+  "market": "US",
+  "code": "TTMI"
+ },
+ "x-tuc": {
+  "name": "台燿科技",
+  "market": "TW",
+  "code": "6274"
+ },
+ "x-unimicron": {
+  "name": "欣兴电子",
+  "market": "TW",
+  "code": "3037"
+ },
+ "x-vertiv": {
+  "name": "维谛技术（Vertiv）",
+  "market": "US",
+  "code": "VRT"
+ },
+ "x-vnet": {
+  "name": "世纪互联",
+  "market": "US",
+  "code": "VNET"
+ },
+ "x-wistron": {
+  "name": "纬创资通",
+  "market": "TW",
+  "code": "3231"
+ },
+ "x-wiwynn": {
+  "name": "纬颖科技",
+  "market": "TW",
+  "code": "6669"
+ },
+ "x-yageo": {
+  "name": "国巨",
+  "market": "TW",
+  "code": "2327"
+ },
+ "x-ymtc": {
+  "name": "长江存储",
+  "market": "PRIVATE"
+ },
+ "x-yunbao": {
+  "name": "云豹智能",
+  "market": "PRIVATE"
+ },
+ "x-yusur": {
+  "name": "中科驭数",
+  "market": "PRIVATE"
+ },
+ "x-zhaoxin": {
+  "name": "兆芯",
+  "market": "PRIVATE"
  }
 }

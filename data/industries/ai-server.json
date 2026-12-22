@@ -1,0 +1,3248 @@
+{
+  "id": "ai-server",
+  "name": "AI服务器",
+  "updated": "2026-12-21",
+  "status": "公开资料核实版",
+  "tagline": "AI加速芯片约占AI机柜价值的四分之三。中国在光模块、PCB和组装制造上领先，GPU、HBM和高端材料仍是卡点。",
+  "share_basis": {
+    "t": "SIA与德勤按单个AI数据中心机柜（价值150万–400万美元）估算各部件占机柜价值的比例（图16），HBM计入AI加速芯片",
+    "s": "S1",
+    "rest": "其余为系统集成与管理（不到1%）；PCB、铜缆、被动元件、光模块、代工组装等不在图16单列，不计入合计"
+  },
+  "sources": {
+    "S1": {
+      "org": "美国半导体行业协会（SIA）& 德勤",
+      "title": "Powering AI: The Semiconductor Ecosystem at the Foundation of Data Centers，第33页（含图16）",
+      "date": "2026-06",
+      "url": "https://www.semiconductors.org/wp-content/uploads/2026/06/SIA-AI-Data-Center-Report_June-2026.pdf"
+    },
+    "S2": {
+      "org": "工商时报（引IDC）",
+      "title": "中国AI芯片市场本土厂商市占率约41%（IDC 2025年数据）",
+      "date": "2026-04-03",
+      "url": "https://www.ctee.com.tw/news/20260403700138-430804"
+    },
+    "S3": {
+      "org": "英伟达",
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026",
+      "date": "2026-02-25",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026"
+    },
+    "S4": {
+      "org": "英伟达",
+      "title": "NVDA Q4 FY2026 业绩电话会文字稿，第4页",
+      "date": "2026-02-25",
+      "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/NVDA-Q4-2026-Earnings-Call-25-February-2026-5_00-PM-ET.pdf"
+    },
+    "S5": {
+      "org": "AMD",
+      "title": "AMD Reports Fourth Quarter and Full Year 2025 Financial Results",
+      "date": "2026-02-03",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1276/amd-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    "S6": {
+      "org": "博通",
+      "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2025 Financial Results",
+      "date": "2025-12-11",
+      "url": "https://www.broadcom.com/company/news/financial-releases/63716"
+    },
+    "S7": {
+      "org": "Marvell",
+      "title": "Marvell Technology, Inc. Reports Fourth Quarter and Fiscal Year 2026 Financial Results，第1页",
+      "date": "2026-03-05",
+      "url": "https://investor.marvell.com/_assets/_bc710563fb402b67d23d1ee89c2f36d9/marvell/news/2026-03-05_Marvell_Technology_Inc_Reports_Fourth_Quarter_and__1011.pdf"
+    },
+    "S8": {
+      "org": "TrendForce",
+      "title": "Global AI Server Shipments Forecast to Grow Over 28% YoY in 2026, with a Rising Share of ASIC-Based Systems",
+      "date": "2026-01-20",
+      "url": "https://www.trendforce.com/presscenter/news/20260120-12887.html"
+    },
+    "S9": {
+      "org": "经济日报（台湾）",
+      "title": "受惠云端大厂自研芯片、数据中心需求旺 联发科、世芯、创意迎丰收年",
+      "date": "2026-05-03",
+      "url": "https://udn.com/news/story/7240/9478193"
+    },
+    "S10": {
+      "org": "寒武纪（688256）",
+      "title": "2025年年度报告，第2、25、27页",
+      "date": "2026-03-12",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-13/1225007336.PDF"
+    },
+    "S11": {
+      "org": "海光信息（688041）",
+      "title": "2025年年度报告，第9、13、15、23、29页",
+      "date": "2026-04-07",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-08/1225083088.PDF"
+    },
+    "S12": {
+      "org": "摩尔线程（688795）",
+      "title": "2025年年度报告，第13、22页",
+      "date": "2026-04-26",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-27/1225197717.PDF"
+    },
+    "S13": {
+      "org": "沐曦股份（688802）",
+      "title": "2025年年度报告，第11页及主营业务分产品表",
+      "date": "2026-03-26",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-27/1225036092.PDF"
+    },
+    "S14": {
+      "org": "燧原科技（688801）",
+      "title": "首次公开发行股票科创板上市公告书，第6-7页",
+      "date": "2026-09-09",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-09-10/1225556294.PDF"
+    },
+    "S15": {
+      "org": "芯原股份（688521）",
+      "title": "2025年年度报告，第40-42页",
+      "date": "2026-03-30",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-31/1225060349.PDF"
+    },
+    "S16": {
+      "org": "界面新闻",
+      "title": "港股迎来国产GPU第一股，壁仞挂牌首日开盘涨82.14%",
+      "date": "2026-01-02",
+      "url": "https://m.jiemian.com/article/13836902.html"
+    },
+    "S17": {
+      "org": "财联社",
+      "title": "美国商务部放宽审批标准 英伟达H200芯片对华出货预计重启",
+      "date": "2026-01-14",
+      "url": "https://www.cls.cn/detail/2256999"
+    },
+    "S18": {
+      "org": "头豹研究院",
+      "title": "中国：半导体系列行业研究（2026/09），第14-15页",
+      "date": "2026-09",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202611121831664483_1.pdf"
+    },
+    "S19": {
+      "org": "开源证券",
+      "title": "半导体行业深度（2026-01-08），第30-31页",
+      "date": "2026-01-08",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202601091816866639_1.pdf"
+    },
+    "S20": {
+      "org": "国金证券",
+      "title": "行业观点：PCB价值量斜率领跑AI硬件，第3页（引摩根士丹利供应链调研/wccftech）",
+      "date": "2026-05-31",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202605311823107348_1.pdf"
+    },
+    "S21": {
+      "org": "国信证券",
+      "title": "CPU行业深度系列报告一：AI agent驱动需求增长，CPU价格有望上调，第1、15、18页",
+      "date": "2026-10-19",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202610201830699408_1.pdf"
+    },
+    "S22": {
+      "org": "东海证券",
+      "title": "海光信息（688041）：国产CPU领军企业，DCU卡位算力芯片千亿蓝海，第1、17-18、24页",
+      "date": "2025-12-23",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202512231806540216_1.pdf"
+    },
+    "S23": {
+      "org": "东吴证券",
+      "title": "计算机行业点评：Intel再度提价，国产CPU迎来历史性窗口，第1页",
+      "date": "2026-07-08",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202607081826821919_1.pdf"
+    },
+    "S24": {
+      "org": "龙芯中科（688047）",
+      "title": "2025年年度报告，第9、17页",
+      "date": "2026-04-28",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-29/1225234886.PDF"
+    },
+    "S25": {
+      "org": "盛科通信（688702）",
+      "title": "2025年年度报告，第10、16、18页",
+      "date": "2026-04-22",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-23/1225146626.PDF"
+    },
+    "S26": {
+      "org": "华安证券",
+      "title": "盛科通信（688702）：以太网芯片中坚，国产替代扬帆起航，第18-19页",
+      "date": "2026-12-07",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202612071832438210_1.pdf"
+    },
+    "S27": {
+      "org": "界面新闻",
+      "title": "云豹智能冲刺IPO：两年半收入增长超5000倍，腾讯撑起近98%收入",
+      "date": "2026-10",
+      "url": "https://m.jiemian.com/article/15139426.html"
+    },
+    "S28": {
+      "org": "投资界",
+      "title": "中科驭数完成C+轮融资，持续推进DPU芯片研发迭代",
+      "date": "2026-08-18",
+      "url": "https://news.pedaily.cn/202608/567821.shtml"
+    },
+    "S29": {
+      "org": "澜起科技",
+      "title": "澜起科技2025年年度报告（第34、40、41、42、46、52页）",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225057736.PDF"
+    },
+    "S30": {
+      "org": "长鑫科技",
+      "title": "长鑫科技首次公开发行股票并在科创板上市招股说明书（申报稿）（第3、25、33、134、137页）",
+      "date": "2025-12-30",
+      "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202512/002170_20251230_B8QS.pdf"
+    },
+    "S31": {
+      "org": "江波龙",
+      "title": "江波龙2025年年度报告（第22页）",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214128.PDF"
+    },
+    "S32": {
+      "org": "佰维存储",
+      "title": "佰维存储2025年年度报告（第35页）",
+      "date": "2026-03-20",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225020225.PDF"
+    },
+    "S33": {
+      "org": "德明利",
+      "title": "德明利2025年年度报告（第30页）",
+      "date": "2026-02-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-02-28/1224989020.PDF"
+    },
+    "S34": {
+      "org": "Korea Times（引 Counterpoint Research）",
+      "title": "Gap between SK, Samsung in HBM market share narrows to single digits",
+      "date": "2026-12-13",
+      "url": "https://koreatimes.co.kr/business/tech-science/20261213/gap-between-sk-samsung-in-hbm-market-share-narrows-to-single-digits"
+    },
+    "S35": {
+      "org": "TrendForce",
+      "title": "Global Top Five Enterprise SSD Vendors Post Over 50% QoQ Revenue Growth in 4Q25",
+      "date": "2026-03-13",
+      "url": "https://www.trendforce.com/presscenter/news/20260313-12967.html"
+    },
+    "S36": {
+      "org": "Counterpoint Research",
+      "title": "长江存储NAND比特出货量保持第三、同比增长约50%，营收排名第五",
+      "date": "2026-12-02",
+      "url": "https://counterpointresearch.com/cn/insights/ymtc-holds-no-3-in-nand-bit-shipments-up-around-50-percent-yoy-revenue-ranks-fifth"
+    },
+    "S37": {
+      "org": "聚辰股份",
+      "title": "聚辰股份2025年年度报告（第20、24页）",
+      "date": "2026-03-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-21/1225021661.PDF"
+    },
+    "S38": {
+      "org": "圣邦股份",
+      "title": "圣邦股份2025年年度报告（第26页，在研项目表）",
+      "date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045012.PDF"
+    },
+    "S39": {
+      "org": "Astera Labs（GlobeNewswire 新闻稿）",
+      "title": "Astera Labs Reports Fourth Quarter and Full Year 2025 Financial Results",
+      "date": "2026-02-10",
+      "url": "https://www.financialcontent.com/article/gnwcq-2026-2-10-astera-labs-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    "S40": {
+      "org": "杰华特",
+      "title": "杰华特2025年年度报告（第20、49页）",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064247.PDF"
+    },
+    "S41": {
+      "org": "晶丰明源",
+      "title": "晶丰明源2025年年度报告（第17页）",
+      "date": "2026-04-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225121857.PDF"
+    },
+    "S42": {
+      "org": "芯朋微",
+      "title": "芯朋微2025年年度报告（第17页）",
+      "date": "2026-03-14",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-14/1225010022.PDF"
+    },
+    "S43": {
+      "org": "南芯科技",
+      "title": "南芯科技2025年年度报告（第15、42页）",
+      "date": "2026-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225265339.PDF"
+    },
+    "S44": {
+      "org": "国金证券",
+      "title": "AIDC系列深度（五）：三次电源：AI芯片功率跃升下的价值重估（第1、18页）",
+      "date": "2026-08-25",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202608251828399428_1.pdf"
+    },
+    "S45": {
+      "org": "国信证券",
+      "title": "半导体专题：多相电源是增量蓝海市场，看好国产替代机遇（第1–2页）",
+      "date": "2025-02-05",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202502051642811445_1.pdf"
+    },
+    "S46": {
+      "org": "国金证券研究所（东方财富财富号转载）",
+      "title": "国金计算机刘高畅丨为什么PCB价值暴涨233%（计算机行业专题，报告日2026-05-23）",
+      "date": "2026-05-25",
+      "url": "https://caifuhao.eastmoney.com/news/20260525074850643616170"
+    },
+    "S47": {
+      "org": "沪电股份（002463）",
+      "title": "2025年年度报告，第10、15、20页",
+      "date": "2026-03-25",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-25/1225027832.PDF"
+    },
+    "S48": {
+      "org": "胜宏科技（300476）",
+      "title": "2025年年度报告，第13、16、20页",
+      "date": "2026-03-13",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-13/1225007455.PDF"
+    },
+    "S49": {
+      "org": "深南电路（002916）",
+      "title": "2025年年度报告，第12–13页",
+      "date": "2026-03-13",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-13/1225006760.PDF"
+    },
+    "S50": {
+      "org": "生益电子（688183）",
+      "title": "生益电子2025年年度报告，第12、15页",
+      "date": "2026-04-24",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-24/1225167248.PDF"
+    },
+    "S51": {
+      "org": "东山精密（002384）",
+      "title": "2025年年度报告，第17页",
+      "date": "2026-04-22",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-22/1225139318.PDF"
+    },
+    "S52": {
+      "org": "鹏鼎控股（002938）",
+      "title": "2025年年度报告，第10、11、20页",
+      "date": "2026-03-31",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-31/1225062281.PDF"
+    },
+    "S53": {
+      "org": "景旺电子（603228）",
+      "title": "2025年年度报告（修订后），第11、16页",
+      "date": "2026-04-23",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-23/1225145528.PDF"
+    },
+    "S54": {
+      "org": "广合科技（001389）",
+      "title": "2025年年度报告，第12页",
+      "date": "2026-03-28",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-28/1225044663.PDF"
+    },
+    "S55": {
+      "org": "财联社",
+      "title": "今年以来港股最大IPO！胜宏科技港股首日收涨50% 市值达3598亿港元",
+      "date": "2026-04-21",
+      "url": "https://www.cls.cn/detail/2351111"
+    },
+    "S56": {
+      "org": "国信证券",
+      "title": "PCB十问十答：AI算力与终端创新共振，PCB重塑高密度连接格局，第2、14、16、18页",
+      "date": "2025-11-29",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202511301791199520_1.pdf"
+    },
+    "S57": {
+      "org": "工商时报",
+      "title": "高階材料吃香 台光電榮登全球CCL龍頭 南亞、聯茂、台燿後勁強",
+      "date": "2026-08-03",
+      "url": "https://www.ctee.com.tw/news/20260803700173-430502"
+    },
+    "S58": {
+      "org": "工商时报",
+      "title": "《電零組》金像電Q1獲利寫新高 2外資齊讚",
+      "date": "2025-05-12",
+      "url": "https://www.ctee.com.tw/news/20250512700954-430201"
+    },
+    "S59": {
+      "org": "生益科技（600183）",
+      "title": "生益科技2025年年度报告，第9–10、13页",
+      "date": "2026-04-25",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-25/1225195409.PDF"
+    },
+    "S60": {
+      "org": "南亚新材（688519）",
+      "title": "2025年年度报告，第7、16–17、19页",
+      "date": "2026-03-26",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-26/1225031388.PDF"
+    },
+    "S61": {
+      "org": "华正新材（603186）",
+      "title": "2025年年度报告（修订版），第14–15页",
+      "date": "2026-04-16",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-16/1225107720.PDF"
+    },
+    "S62": {
+      "org": "沃尔核材（002130）",
+      "title": "2025年年度报告，第12–13页",
+      "date": "2026-04-01",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-01/1225067232.PDF"
+    },
+    "S63": {
+      "org": "立讯精密（002475）",
+      "title": "2025年年度报告，第13、16页",
+      "date": "2026-04-15",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-15/1225104908.PDF"
+    },
+    "S64": {
+      "org": "兆龙互连（300913）",
+      "title": "2025年年度报告，第9、18页",
+      "date": "2026-04-28",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-28/1225211482.PDF"
+    },
+    "S65": {
+      "org": "神宇股份（300563）",
+      "title": "2025年年度报告，第12页",
+      "date": "2026-04-21",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-21/1225130891.PDF"
+    },
+    "S66": {
+      "org": "华丰科技（688629）",
+      "title": "2025年年度报告，第6、20页",
+      "date": "2026-04-15",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-15/1225103081.PDF"
+    },
+    "S67": {
+      "org": "鼎通科技（688668）",
+      "title": "2025年年度报告，第12页",
+      "date": "2026-03-31",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-31/1225054475.PDF"
+    },
+    "S68": {
+      "org": "金信诺（300252）",
+      "title": "2025年年度报告，第12、17页",
+      "date": "2026-04-28",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-28/1225204731.PDF"
+    },
+    "S69": {
+      "org": "头豹研究院",
+      "title": "全球铜缆高速连行业简报，第4–5页",
+      "date": "2025-02",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202503261647823578_1.pdf"
+    },
+    "S70": {
+      "org": "山西证券",
+      "title": "高速铜连接行业深度报告：GB200引爆高速铜互连，探寻AI时代短距高密通信“最优解”，第1–2页",
+      "date": "2024-08-05",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202408051639148404_1.pdf"
+    },
+    "S71": {
+      "org": "C114通信网",
+      "title": "Credo于CIOE期间举办媒体交流会，聚焦AI互联趋势",
+      "date": "2026-09-24",
+      "url": "https://m.c114.com.cn/w16-1318464.html"
+    },
+    "S72": {
+      "org": "三环集团（300408）",
+      "title": "2025年年度报告，第10、12–13页",
+      "date": "2026-03-28",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-28/1225041594.PDF"
+    },
+    "S73": {
+      "org": "风华高科（000636）",
+      "title": "2025年年度报告，第14、19页",
+      "date": "2026-04-21",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-21/1225129320.PDF"
+    },
+    "S74": {
+      "org": "顺络电子（002138）",
+      "title": "2025年年度报告，第2、13页",
+      "date": "2026-02-28",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-02-28/1224988769.PDF"
+    },
+    "S75": {
+      "org": "江海股份（002484）",
+      "title": "2025年年度报告，第12–13页",
+      "date": "2026-04-10",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-10/1225087169.PDF"
+    },
+    "S76": {
+      "org": "东吴证券",
+      "title": "芯片侧供电升级，MLCC量价弹性先行——AI服务器电容研究系列一，第2页",
+      "date": "2026-07-29",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202607291827449716_1.pdf"
+    },
+    "S77": {
+      "org": "国信证券",
+      "title": "AI服务器架构升级驱动MLCC量价齐升：MLCC供需与核心公司盈利弹性测算，第2、12–13页",
+      "date": "2026-06-15",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202606151823562652_1.pdf"
+    },
+    "S78": {
+      "org": "头豹研究院",
+      "title": "2026年多层陶瓷电容器（MLCC）制造行业词条报告，第6页",
+      "date": "2026-09-21",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202610141830468632_1.pdf"
+    },
+    "S79": {
+      "org": "华金证券",
+      "title": "AI算力硬件迭代催生PCB行业结构性增长机遇——算力系列报告之PCB，第38–39页",
+      "date": "2025-09-30",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202510071757830349_1.pdf"
+    },
+    "S80": {
+      "org": "中航证券",
+      "title": "液冷行业深度：算力跃迁热浪起，液冷乘风正当时，第2、17、24、34、36、37、38页（PDF页码）",
+      "date": "2026-12-14",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202612171832831906_1.pdf"
+    },
+    "S81": {
+      "org": "东莞证券",
+      "title": "液冷行业深度报告：液冷需求加速释放，关注上游高价值环节，第10、20页（PDF页码）",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202603311820914794_1.pdf"
+    },
+    "S82": {
+      "org": "凯基证券（KGI）",
+      "title": "电源供应器产业：800V HVDC发展趋势—内涵价值存在上修空间，第1页（PDF页码）",
+      "date": "2025-09-26",
+      "url": "https://www.kgi.com.hk/zh-hk/-/media/files/kgishk/research-reports/tw-reports/power-supply-sector_20250926e.pdf"
+    },
+    "S83": {
+      "org": "国信证券",
+      "title": "数据中心电力设备专题：人工智能推动算力需求爆发，电力设备迎来成长新赛道，第31、36页（PDF页码）",
+      "date": "2025-02-18",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202502181643205957_1.pdf"
+    },
+    "S84": {
+      "org": "中国银河证券",
+      "title": "麦格米特（002851）首次覆盖报告：AI电源放量可期，全球化布局持续优化，第9页（PDF页码）",
+      "date": "2025-09-26",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202510091758950523_1.pdf"
+    },
+    "S85": {
+      "org": "麦格米特",
+      "title": "2025年年度报告，第14页（PDF页码）",
+      "date": "2026-04-29",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-29/1225238056.PDF"
+    },
+    "S86": {
+      "org": "欧陆通",
+      "title": "2025年年度报告，第20页（PDF页码）",
+      "date": "2026-04-22",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-22/1225135602.PDF"
+    },
+    "S87": {
+      "org": "中国长城",
+      "title": "2025年年度报告，第11、21页（PDF页码）",
+      "date": "2026-04-29",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-29/1225240982.PDF"
+    },
+    "S88": {
+      "org": "中恒电气",
+      "title": "2025年年度报告，第11页（PDF页码）",
+      "date": "2026-04-21",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-21/1225131190.PDF"
+    },
+    "S89": {
+      "org": "蔚蓝锂芯",
+      "title": "2025年年度报告，第14页（PDF页码）",
+      "date": "2026-04-14",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-14/1225099269.PDF"
+    },
+    "S90": {
+      "org": "英维克",
+      "title": "2025年年度报告，第10页（PDF页码）",
+      "date": "2026-04-21",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-21/1225131813.PDF"
+    },
+    "S91": {
+      "org": "高澜股份",
+      "title": "2025年年度报告，第25页（PDF页码）",
+      "date": "2026-04-24",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-24/1225160679.PDF"
+    },
+    "S92": {
+      "org": "申菱环境",
+      "title": "2025年年度报告，第10页（PDF页码）",
+      "date": "2026-04-27",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-27/1225181199.PDF"
+    },
+    "S93": {
+      "org": "曙光数创",
+      "title": "2025年年度报告，第17、18页（PDF页码）",
+      "date": "2026-04-14",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-14/1225104669.PDF"
+    },
+    "S94": {
+      "org": "飞荣达",
+      "title": "2025年年度报告，第15页（PDF页码）",
+      "date": "2026-04-28",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-28/1225544669.pdf"
+    },
+    "S95": {
+      "org": "川环科技",
+      "title": "2025年年度报告，第10页（PDF页码）",
+      "date": "2026-04-29",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-29/1225234831.PDF"
+    },
+    "S96": {
+      "org": "C114通信网（引LightCounting）",
+      "title": "光模块厂商全球Top10：中国包揽前2，7家入围",
+      "date": "2026-05-28",
+      "url": "https://www.c114.com.cn/ftth/5472/a1311209.html"
+    },
+    "S97": {
+      "org": "中际旭创",
+      "title": "2025年年度报告，第20、23页（PDF页码）",
+      "date": "2026-03-31",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-31/1225056459.PDF"
+    },
+    "S98": {
+      "org": "新易盛",
+      "title": "2025年年度报告，第15页（PDF页码）",
+      "date": "2026-04-24",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-24/1225172598.PDF"
+    },
+    "S99": {
+      "org": "天孚通信",
+      "title": "2025年年度报告，第19、24页（PDF页码）",
+      "date": "2026-04-08",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-08/1225082705.PDF"
+    },
+    "S100": {
+      "org": "光迅科技",
+      "title": "2025年年度报告，第12页（PDF页码）",
+      "date": "2026-04-23",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-04-23/1225148212.PDF"
+    },
+    "S101": {
+      "org": "华工科技",
+      "title": "2025年年度报告，第16页（PDF页码）",
+      "date": "2026-03-26",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-26/1225031509.PDF"
+    },
+    "S102": {
+      "org": "剑桥科技",
+      "title": "2025年年度报告，第14页（PDF页码）",
+      "date": "2026-03-31",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-31/1225053610.PDF"
+    },
+    "S103": {
+      "org": "源杰科技",
+      "title": "2025年年度报告，第18页（PDF页码）",
+      "date": "2026-03-25",
+      "url": "http://static.cninfo.com.cn/finalpage/2026-03-25/1225028582.PDF"
+    },
+    "S104": {
+      "org": "太平洋证券",
+      "title": "通信行业深度：AI算力重塑光互联，高速率光模块与CPO产业化提速，第10、12页（PDF页码）",
+      "date": "2026-07-29",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202608041827625032_1.pdf"
+    },
+    "S105": {
+      "org": "TrendForce",
+      "title": "AI Server Shipments Forecast Raised to Nearly 31% YoY in 2026 as 90% Surge in CSP CapEx Fuels Infrastructure Expansion",
+      "date": "2026-08-03",
+      "url": "https://www.trendforce.com/presscenter/news/20260803-13161.html"
+    },
+    "S106": {
+      "org": "TrendForce",
+      "title": "Strong Demand from CSPs and Sovereign Cloud to Drive Over 20% Growth in AI Server Shipments by 2026",
+      "date": "2025-10-30",
+      "url": "https://www.trendforce.com/presscenter/news/20251030-12762.html"
+    },
+    "S107": {
+      "org": "TrendForce",
+      "title": "AI Server Market Will Keep Growing Through 2025, with Related Industry Value Projected to Reach US$298 Billion",
+      "date": "2025-01-06",
+      "url": "https://www.trendforce.com/presscenter/news/20250106-12433.html"
+    },
+    "S108": {
+      "org": "IDC",
+      "title": "Worldwide Server Market finished 2025 with an all-time record of 444 billion dollars revenue（Worldwide Quarterly Server Tracker）",
+      "date": "2026-03-12",
+      "url": "https://www.idc.com/resource-center/press-releases/4q25servertracker/"
+    },
+    "S109": {
+      "org": "IDC",
+      "title": "Worldwide server market 2Q26 record $166.3 billion（Worldwide Quarterly Server Tracker）",
+      "date": "2026-09-10",
+      "url": "https://www.idc.com/?p=120193"
+    },
+    "S110": {
+      "org": "IDC",
+      "title": "IDC Market Trends: Servers（Worldwide Server Market, Q3 2026；页面更新日）",
+      "date": "2026-12-21",
+      "url": "https://www.idc.com/tech-market-trends/servers/"
+    },
+    "S111": {
+      "org": "新京报贝壳财经（引IDC），新浪财经转载",
+      "title": "机构：上半年中国加速服务器市场规模达160亿美元",
+      "date": "2025-10-09",
+      "url": "https://finance.sina.com.cn/jjxw/2025-10-09/doc-infticea9580420.shtml"
+    },
+    "S112": {
+      "org": "电子产品世界（引IDC《中国半年度加速计算市场（2025上半年）跟踪》），新浪财经转载",
+      "title": "AI服务器同比增长100%，市场环境深化本土化进程",
+      "date": "2025-10-10",
+      "url": "https://finance.sina.com.cn/tech/roll/2025-10-10/doc-inftkkxn9150557.shtml"
+    },
+    "S113": {
+      "org": "C114通信网（引IDC）",
+      "title": "IDC：GPU算力需求出现缺口，ASIC市场高速增长",
+      "date": "2025-01-03",
+      "url": "https://m.c114.com.cn/w220-1281391.html"
+    },
+    "S114": {
+      "org": "工业富联（601138）",
+      "title": "富士康工业互联网股份有限公司2025年年度报告摘要，第3、5页",
+      "date": "2026-03-11",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-11/1225004416.PDF"
+    },
+    "S115": {
+      "org": "长江证券",
+      "title": "工业富联（601138.SH）点评：AI推动云计算业务放量，开启新一轮高质量增长周期，第2-3页",
+      "date": "2026-05-15",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202605151822355383_1.pdf"
+    },
+    "S116": {
+      "org": "凤凰网科技（引CNBC）",
+      "title": "富士康董事长刘扬伟：要拿下50%AI服务器市场，产能已被预订一空",
+      "date": "2026-10-30",
+      "url": "https://tech.ifeng.com/c/8xeLql6dmHM"
+    },
+    "S117": {
+      "org": "科技新报TechNews（引美系外资通路调查）",
+      "title": "AI伺服器出貨鴻海領先廣達、緯創，外資看好2026年產業鏈獲利全面釋放",
+      "date": "2026-05-12",
+      "url": "https://finance.technews.tw/2026/05/12/foxconn-leads-quanta-and-wistron-in-ai-server-shipments/"
+    },
+    "S118": {
+      "org": "时报资讯（中时新闻网·旺得富）",
+      "title": "《電週邊》緯穎去年每股賺275.06元寫三高 擬派利165元",
+      "date": "2026-02-26",
+      "url": "https://wantrich.chinatimes.com/news/20260226900744-420101"
+    },
+    "S119": {
+      "org": "经济日报（联合新闻网）",
+      "title": "AI與ASIC雙輪驅動，它伺服器今年營收成長30%突破集團占比50%",
+      "date": "2026-06-05",
+      "url": "https://money.udn.com/money/story/5607/9546435"
+    },
+    "S120": {
+      "org": "华勤技术（603296）",
+      "title": "华勤技术股份有限公司2025年年度报告摘要，第5页",
+      "date": "2026-03-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225025928.PDF"
+    },
+    "S121": {
+      "org": "华勤技术（603296）",
+      "title": "华勤技术股份有限公司2025年年度报告，第207页",
+      "date": "2026-03-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225025934.PDF"
+    },
+    "S122": {
+      "org": "浪潮信息（000977）",
+      "title": "浪潮电子信息产业股份有限公司2025年年度报告全文，第10-12页",
+      "date": "2026-04-11",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604101821127298_1.pdf"
+    },
+    "S123": {
+      "org": "中科曙光（603019）",
+      "title": "曙光信息产业股份有限公司2025年年度报告，PDF第12、18页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821199286_1.pdf"
+    },
+    "S124": {
+      "org": "紫光股份（000938），证券之星转载公告原文",
+      "title": "紫光股份：2025年年度报告摘要",
+      "date": "2026-04-15",
+      "url": "https://stock.stockstar.com/notice/SN2026041500001072.shtml"
+    },
+    "S125": {
+      "org": "广发证券",
+      "title": "紫光股份（000938.SZ）年报点评：2025年营收恢复高增长，合同负债指标向好，第1-2页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202604161821252980_1.pdf"
+    },
+    "S126": {
+      "org": "第一财经",
+      "title": "5G红利见顶，中兴通讯靠AI续命？",
+      "date": "2026-03-08",
+      "url": "https://www.yicai.com/news/103075857.html"
+    },
+    "S127": {
+      "org": "神州数码（000034）",
+      "title": "神州数码集团股份有限公司2025年年度报告摘要，第4页",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225058635.PDF"
+    },
+    "S128": {
+      "org": "界面新闻",
+      "title": "华为徐直军：昇腾中国市场份额已超英伟达，中国芯片自主化是必然之路",
+      "date": "2026-10",
+      "url": "https://m.jiemian.com/article/15163143.html"
+    },
+    "S129": {
+      "org": "中国日报网",
+      "title": "昇腾950超节点正式上市，为世界提供新选择",
+      "date": "2026-09-20",
+      "url": "https://cn.chinadaily.com.cn/a/202609/20/WS6aaf7ecce4b09a165c78b429.html"
+    },
+    "S130": {
+      "org": "中国政府网（新华社）",
+      "title": "我国智能算力规模达2592EFLOPS",
+      "date": "2026-10-20",
+      "url": "https://www.gov.cn/lianbo/202610/content_7083833.htm"
+    },
+    "S131": {
+      "org": "西南证券",
+      "title": "润泽科技（300442）2025年年报点评：算力需求驱动AIDC扩张，盈利修复进入关键阶段，第1页",
+      "date": "2026-04-13",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202604261821593355_1.pdf"
+    },
+    "S132": {
+      "org": "光环新网（300383）",
+      "title": "北京光环新网科技股份有限公司2025年年度报告全文，第16、19页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821688278_1.pdf"
+    },
+    "S133": {
+      "org": "奥飞数据（300738）",
+      "title": "广东奥飞数据科技股份有限公司2025年年度报告全文，第14页",
+      "date": "2026-04-18",
+      "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-18/72f7dce5-793c-4e52-aa33-9d6490bb6999.PDF"
+    },
+    "S134": {
+      "org": "华泰研究",
+      "title": "数据港（603881 CH）年报点评：行业景气周期下加快智算业务布局，第1页",
+      "date": "2026-04-19",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202604201821327103_1.pdf"
+    },
+    "S135": {
+      "org": "科华数据（002335）",
+      "title": "科华数据股份有限公司2025年年度报告全文，第20页",
+      "date": "2026-04-27",
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-27/ca319cfc-8b2d-47a0-b519-d422aed39d46.PDF"
+    },
+    "S136": {
+      "org": "协创数据（300857）",
+      "title": "协创数据技术股份有限公司2025年年度报告全文，第24-25、49页",
+      "date": "2026-03-17",
+      "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-17/de00e67a-e297-4386-a93d-157b53ccea1e.PDF"
+    },
+    "S137": {
+      "org": "万国数据（GDS Holdings，港交所公告）",
+      "title": "GDS Holdings Limited Reports Fourth Quarter and Full Year 2025 Results，第4页",
+      "date": "2026-03-17",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0317/2026031701592.pdf"
+    },
+    "S138": {
+      "org": "Yahoo Finance（世纪互联业绩会摘要）",
+      "title": "VNET Group Q4 Earnings Call",
+      "date": "2026-03-16",
+      "url": "https://finance.yahoo.com/news/vnet-group-q4-earnings-call-133547028.html"
+    },
+    "S139": {
+      "org": "Meta Platforms",
+      "title": "Meta Reports Third Quarter 2026 Results",
+      "date": "2026-10-21",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    },
+    "S140": {
+      "org": "The Star（引路透社）",
+      "title": "Microsoft sees strong cash flow, lower capex",
+      "date": "2026-07-31",
+      "url": "https://www.thestar.com.my/business/business-news/2026/07/31/microsoft-sees-strong-cash-flow-lower-capex"
+    },
+    "S141": {
+      "org": "IT之家",
+      "title": "Alphabet 上调 2026 全年资本支出指引至 1950~2050 亿美元",
+      "date": "2026-07-23",
+      "url": "https://stock.10jqka.com.cn/20260723/c678382041.shtml"
+    },
+    "S142": {
+      "org": "美联社（KSAT转载）",
+      "title": "Amazon's 3Q results miss analysts' estimates but posts solid sales gains in cloud computing unit",
+      "date": "2026-10-29",
+      "url": "https://www.ksat.com/business/2026/10/29/amazons-3q-results-miss-analysts-estimates-but-posts-solid-sales-gains-in-cloud-computing-unit/"
+    },
+    "S143": {
+      "org": "财联社",
+      "title": "单季资本支出近700亿元 阿里把利润“砸”向AI基建 两大AI主业表现分化",
+      "date": "2026-08-21",
+      "url": "https://www.cls.cn/detail/2460124"
+    },
+    "S144": {
+      "org": "证券时报网（证券之星转载）",
+      "title": "腾讯，三季度资本开支暴增527%",
+      "date": "2026-11-18",
+      "url": "https://wap.stockstar.com/detail/IG2026111800037417"
+    },
+    "S145": {
+      "org": "科创板日报（财联社）",
+      "title": "字节再加码！全球AI资本开支持续上修 算力步入全链通胀",
+      "date": "2026-05-10",
+      "url": "https://www.cls.cn/detail/2367107"
+    },
+    "S146": {
+      "org": "人民网",
+      "title": "百度：第三季度总营收308亿元 AI业务收入占比连续三季过半",
+      "date": "2026-11-17",
+      "url": "https://finance.people.com.cn/n1/2026/1117/c1004-40835506.html"
+    },
+    "S147": {
+      "org": "每日经济新闻",
+      "title": "英伟达2027财年第三季度财报要点（每经网）",
+      "date": "2026-12-10",
+      "url": "https://www.mrjjxw.com/articles/2026-12-10/4674251.html"
+    },
+    "S148": {
+      "org": "环球时报（引路透社）",
+      "title": "英媒：英伟达放风春节前向中国客户交付H200芯片",
+      "date": "2025-12-23",
+      "url": "https://world.huanqiu.com/article/4PfL7Ra3teQ"
+    },
+    "S149": {
+      "org": "财联社",
+      "title": "AI需求激增！鸿海董事长：内存短缺影响有限 对下半年非常乐观",
+      "date": "2026-05-29",
+      "url": "https://www.cls.cn/detail/2385295"
+    }
+  },
+  "research": [
+    {
+      "key": "define",
+      "title": "1 行业是什么",
+      "points": [
+        {
+          "t": "AI服务器是装有GPU或定制AI芯片的服务器，现在主流按整柜交付。SIA与德勤估计一个AI机柜价值150万至400万美元，其中约95%的价值在半导体。",
+          "s": [
+            "S1"
+          ]
+        },
+        {
+          "t": "IDC统计，2026年三季度GPU服务器占全球服务器支出56.5%，整柜GPU系统占39.4%。",
+          "s": [
+            "S110"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chain",
+      "title": "2 产业链与成本结构",
+      "points": [
+        {
+          "t": "上游是芯片：AI加速芯片、CPU、内存、网络与电源芯片。中游是PCB、铜缆、电源、液冷、光模块等部件，以及代工组装和整机品牌。下游是数据中心和云厂商。",
+          "s": [
+            "S1",
+            "S46"
+          ]
+        },
+        {
+          "t": "按SIA图16，AI加速芯片约占机柜价值74%，CPU 8%，DPU 2%，DRAM 5%，固态硬盘1%，网络与互连5%，电源与散热3%。",
+          "s": [
+            "S1"
+          ]
+        },
+        {
+          "t": "国金证券引摩根士丹利：英伟达GB300 NVL72机柜BOM约399.5万美元，下一代VR200升至780.3万美元；单柜PCB从3.51万美元升到11.67万美元。",
+          "s": [
+            "S46"
+          ]
+        },
+        {
+          "t": "同一口径下GPU约占GB300 BOM的65%，VR200降至约51%，其他部件的价值占比在上升。",
+          "s": [
+            "S20"
+          ]
+        },
+        {
+          "t": "其他部件单柜价值参考，各家口径不同、不能相加：凯基估GB300单柜电源8.0–8.5万美元；头豹估NVL72单柜铜缆约11.8万美元；东吴估GB300单柜MLCC约37.4万元人民币。",
+          "s": [
+            "S82",
+            "S69",
+            "S76"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "size",
+      "title": "3 市场规模",
+      "points": [
+        {
+          "t": "IDC：2025年全球服务器市场（含通用服务器）收入4441亿美元，同比+80.4%",
+          "s": [
+            "S108"
+          ]
+        },
+        {
+          "t": "IDC（2026年12月更新）：2026年全球服务器支出预测7823亿美元（+72.5%），2027年超1.1万亿美元，2030年1.89万亿美元",
+          "s": [
+            "S110"
+          ]
+        },
+        {
+          "t": "IDC：3Q26全球服务器支出中GPU服务器占56.5%，整柜GPU系统占39.4%",
+          "s": [
+            "S110"
+          ]
+        },
+        {
+          "t": "TrendForce：2024年AI服务器相关产值约2050亿美元，2025年预计升至2980亿美元",
+          "s": [
+            "S107"
+          ]
+        },
+        {
+          "t": "TrendForce：2025年AI服务器营收增近48%，2026年再增30%以上，占服务器总产值74%",
+          "s": [
+            "S106"
+          ]
+        },
+        {
+          "t": "TrendForce：2026年全球AI服务器出货增速上修至近31%",
+          "s": [
+            "S105"
+          ]
+        },
+        {
+          "t": "IDC（2025年1月预测）：2024年中国加速服务器市场190亿美元、同比+87%，2028年超550亿美元",
+          "s": [
+            "S113"
+          ]
+        },
+        {
+          "t": "IDC：2025H1中国加速服务器市场160亿美元、同比翻倍以上，2029年将超1400亿美元",
+          "s": [
+            "S111"
+          ]
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "IDC全球服务器支出预测（亿美元，含通用服务器；2027年原文为“超过1.1万亿美元”）",
+        "x": [
+          "2026E",
+          "2027E",
+          "2030E"
+        ],
+        "y": [
+          7823,
+          11000,
+          18900
+        ],
+        "s": "S110"
+      }
+    },
+    {
+      "key": "compete",
+      "title": "4 竞争格局",
+      "points": [
+        {
+          "t": "芯片：IDC口径2025年中国AI加速卡出货中英伟达约55%，本土厂商约41%；华为昇腾出货81.2万张，占国产近一半。",
+          "s": [
+            "S2"
+          ]
+        },
+        {
+          "t": "IDC 2Q26全球服务器：ODM直销份额由60.6%降至53.9%，品牌厂份额上升",
+          "s": [
+            "S109"
+          ]
+        },
+        {
+          "t": "IDC 2Q26全球服务器品牌：超微6.1%第二、联想5.1%第三（戴尔13.4%第一）",
+          "s": [
+            "S109"
+          ]
+        },
+        {
+          "t": "IDC 2025年四季度：戴尔10.0%、超微9.5%，浪潮4.1%与联想4.0%并列第三",
+          "s": [
+            "S108"
+          ]
+        },
+        {
+          "t": "ODM：鸿海称约占全球AI服务器约40%（管理层口径）",
+          "s": [
+            "S116"
+          ]
+        },
+        {
+          "t": "ODM机柜：2026年4月GB200/GB300机柜约8,300柜，鸿海约3,700柜、份额超44%，广达约2,100柜，纬创1,300–1,400柜",
+          "s": [
+            "S117"
+          ]
+        },
+        {
+          "t": "中国加速服务器2025H1：销售额浪潮、新华三、联想前三合计近50%；台数浪潮、新华三、宁畅前三约43%",
+          "s": [
+            "S111"
+          ]
+        },
+        {
+          "t": "ASIC服务器占比上升：2026年ASIC AI服务器占出货27.8%",
+          "s": [
+            "S8"
+          ]
+        },
+        {
+          "t": "光模块：LightCounting按2025年销售额，中际旭创全球第一、新易盛第二，全球前十中国占7家。",
+          "s": [
+            "S96"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "barrier",
+      "title": "5 技术壁垒与国产化",
+      "points": [
+        {
+          "t": "最难替代的是AI加速芯片：需要先进制程、HBM和先进封装，还要有对标CUDA的软件生态。",
+          "s": [
+            "S12",
+            "S18"
+          ]
+        },
+        {
+          "t": "HBM由SK海力士、三星、美光三家包揽，2026年三季度按营收分别占44%、35%、21%（Counterpoint）。",
+          "s": [
+            "S34"
+          ]
+        },
+        {
+          "t": "中国厂商强在部件制造：光模块全球前十占7家，PCB产值占全球约57%。但200G以上EML激光器、光DSP芯片仍主要靠海外。",
+          "s": [
+            "S96",
+            "S48",
+            "S104"
+          ]
+        },
+        {
+          "t": "PCB和覆铜板的上游高端材料（石英布、低介电电子布、HVLP铜箔）由日本等海外厂商垄断。",
+          "s": [
+            "S56"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "overseas",
+      "title": "6 海外与出口管制",
+      "points": [
+        {
+          "t": "2025年12月8日特朗普宣布允许英伟达向「经批准的客户」出口H200，不含Blackwell和Rubin",
+          "s": [
+            "S148"
+          ]
+        },
+        {
+          "t": "2026年11月：英伟达称H200须经美国境内检验并缴25%关税，已宣布不再向中国出货H200，也未申请后续产品对华许可",
+          "s": [
+            "S147"
+          ]
+        },
+        {
+          "t": "英伟达本财季（截至2026年10月）中国市场Hopper产品收入24亿美元",
+          "s": [
+            "S147"
+          ]
+        },
+        {
+          "t": "H20：2025年对华出货受限（TrendForce）",
+          "s": [
+            "S106"
+          ]
+        },
+        {
+          "t": "影响：英伟达H200在华前景不明，互联网客户或预付锁定国产AI芯片服务器（广发证券判断）",
+          "s": [
+            "S125"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "drivers",
+      "title": "7 需求与风险",
+      "points": [
+        {
+          "t": "驱动：九大CSP 2026年资本开支合计将超8867亿美元，同比增约90%",
+          "s": [
+            "S105"
+          ]
+        },
+        {
+          "t": "驱动：鸿海董事长称主要云厂商今年AI投资已超7000亿美元、明年或达1万亿美元",
+          "s": [
+            "S149"
+          ]
+        },
+        {
+          "t": "驱动：主权云项目与CSP需求共同推动2026年AI服务器出货增长",
+          "s": [
+            "S106"
+          ]
+        },
+        {
+          "t": "风险（出口管制）：H20对华出货受限曾令TrendForce下调2025年AI服务器增速",
+          "s": [
+            "S106"
+          ]
+        },
+        {
+          "t": "风险（电力）：电力与机房就绪度日益决定订单何时能装机",
+          "s": [
+            "S110"
+          ]
+        },
+        {
+          "t": "风险（供给）：CPU供应紧张、内存价格2027年继续上涨",
+          "s": [
+            "S110"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "track",
+      "title": "8 如何跟踪",
+      "points": [
+        {
+          "t": "每季度看IDC全球服务器追踪（品牌份额、ODM直销占比）和TrendForce的AI服务器出货预测。",
+          "s": [
+            "S109",
+            "S105"
+          ]
+        },
+        {
+          "t": "看云厂商资本开支：九大云厂商2026年合计预计超8867亿美元；国内看阿里、腾讯每季度的资本开支。",
+          "s": [
+            "S105",
+            "S143",
+            "S144"
+          ]
+        },
+        {
+          "t": "看美国对华AI芯片出口政策：2025年12月H200获准出口，2026年11月英伟达宣布停止对华出货H200。",
+          "s": [
+            "S148",
+            "S147"
+          ]
+        },
+        {
+          "t": "国产替代看IDC中国AI加速卡出货中本土厂商的份额，2025年约41%。",
+          "s": [
+            "S2"
+          ]
+        }
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "stage": "上游",
+      "color": "blue",
+      "groups": [
+        {
+          "name": "计算与存储芯片",
+          "segments": [
+            {
+              "id": "gpu",
+              "name": "AI加速芯片（GPU/ASIC）",
+              "share": {
+                "v": 74,
+                "s": "S1",
+                "note": "图16「AI加速器」约占单个AI机柜价值74%，HBM和先进封装计在里面。"
+              },
+              "barrier": "芯片架构与先进制程、HBM+CoWoS先进封装集成，加上CUDA式软件生态，三者叠加形成高壁垒",
+              "localization": {
+                "t": "IDC：2025年中国AI加速卡出货约400万张，本土厂商份额约41%，英伟达55%（出货220万张）",
+                "s": [
+                  "S2"
+                ]
+              },
+              "gap": {
+                "t": "国产GPU硬件差距在缩小，软件生态（对标CUDA）成为竞争关键",
+                "s": [
+                  "S12"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-nv",
+                  "s": [
+                    "S3",
+                    "S2"
+                  ],
+                  "t": "GPU龙头；FY26Q4数据中心收入623亿美元；IDC口径2025年中国AI加速卡份额55%"
+                },
+                {
+                  "id": "x-amd",
+                  "s": [
+                    "S5"
+                  ],
+                  "t": "Instinct GPU第二梯队；2025Q4数据中心收入54亿美元，MI308对华收入约3.9亿美元"
+                },
+                {
+                  "id": "x-broadcom",
+                  "s": [
+                    "S6"
+                  ],
+                  "t": "定制AI加速器（ASIC）龙头；FY25Q4 AI半导体收入同比+74%"
+                },
+                {
+                  "id": "x-marvell",
+                  "s": [
+                    "S7"
+                  ],
+                  "t": "定制XPU与数据中心互联；FY2026营收81.95亿美元"
+                },
+                {
+                  "id": "x-alchip",
+                  "s": [
+                    "S9"
+                  ],
+                  "t": "台湾ASIC设计服务商，承接AWS次世代AI芯片"
+                },
+                {
+                  "id": "x-guc",
+                  "s": [
+                    "S9"
+                  ],
+                  "t": "台积电系ASIC设计服务商，美系CSP的CPU与AI推理芯片量产"
+                },
+                {
+                  "id": "x-biren",
+                  "s": [
+                    "S16"
+                  ],
+                  "t": "国产GPGPU，2026年1月港交所上市（06082.HK）"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "x-hisilicon",
+                  "s": [
+                    "S2"
+                  ],
+                  "desc": "昇腾系列AI芯片，IDC口径2025年中国出货约81.2万张，占国产近一半",
+                  "leader": "国产AI加速卡出货第一：IDC口径2025年出货81.2万张，占国产总出货近一半",
+                  "ls": [
+                    "S2"
+                  ]
+                },
+                {
+                  "id": "688256",
+                  "s": [
+                    "S10"
+                  ],
+                  "desc": "云端AI芯片及板卡；2025年营收64.97亿元，云端产品线占99%以上"
+                },
+                {
+                  "id": "688041",
+                  "s": [
+                    "S11"
+                  ],
+                  "desc": "CPU+DCU（类CUDA GPGPU）双线；2025年营收143.77亿元"
+                },
+                {
+                  "id": "688795",
+                  "s": [
+                    "S12"
+                  ],
+                  "desc": "全功能GPU；2025年营收15.06亿元，云端产品14.61亿元"
+                },
+                {
+                  "id": "688802",
+                  "s": [
+                    "S13"
+                  ],
+                  "desc": "GPGPU（MXMACA兼容CUDA）；2025年GPU产品及配件收入16.31亿元"
+                },
+                {
+                  "id": "688801",
+                  "s": [
+                    "S14"
+                  ],
+                  "desc": "云端AI芯片，2026年9月科创板上市；2025年营收9.90亿元，腾讯占83.79%"
+                },
+                {
+                  "id": "688521",
+                  "s": [
+                    "S15"
+                  ],
+                  "desc": "ASIC设计服务；2025年AI算力相关收入占64.43%，新签订单中AI算力相关超73%"
+                },
+                {
+                  "id": "x-kunlunxin",
+                  "s": [
+                    "S2"
+                  ],
+                  "desc": "百度系AI芯片，IDC口径2025年出货约11.6万张，与寒武纪并列"
+                }
+              ],
+              "dom": {
+                "level": "part",
+                "rate": {
+                  "v": "约41%",
+                  "t": "2025年中国AI加速卡（AI芯片）出货量中本土厂商份额，IDC口径（总量约400万张）",
+                  "s": [
+                    "S2"
+                  ]
+                },
+                "key": {
+                  "t": "HBM国产仍处产业化早期，先进封装与制造是供给端破局关键；寒武纪等被列入实体清单；美国对华AI芯片改为逐案审批（H200首个获准）",
+                  "s": [
+                    "S18",
+                    "S19",
+                    "S10",
+                    "S17"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "cpu",
+              "name": "服务器CPU",
+              "share": {
+                "v": 8,
+                "s": "S1",
+                "note": "图16「CPU」约占机柜价值8%。"
+              },
+              "barrier": "指令集生态与长期研发积累，x86起步早生态优势明显，国产需指令集扩展与自主创新能力",
+              "localization": {
+                "t": "IDC：2026H1中国通用服务器中Intel 43.7%、AMD 18.8%，ARM其他（主要为鲲鹏）25.0%；其他国产（如x86其他）2025年12.4%",
+                "s": [
+                  "S21"
+                ]
+              },
+              "gap": {
+                "t": "国产CPU主要集中于中国市场，全球份额尚待突破；全球服务器CPU仍以x86为主（2025年x86占87%、ARM 10%）",
+                "s": [
+                  "S22",
+                  "S21"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-intel",
+                  "s": [
+                    "S22",
+                    "S21"
+                  ],
+                  "t": "服务器CPU龙头；东海引预测2025年服务器CPU营收份额55.2%；IDC口径2026H1中国通用服务器43.7%"
+                },
+                {
+                  "id": "x-amd",
+                  "s": [
+                    "S22",
+                    "S5"
+                  ],
+                  "t": "EPYC第二；2025年服务器CPU营收份额预计36.1%，2025Q4数据中心收入创纪录"
+                },
+                {
+                  "id": "x-arm",
+                  "s": [
+                    "S21"
+                  ],
+                  "t": "ARM架构服务器CPU占比约10%，AWS、英伟达自研ARM CPU放量"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "688041",
+                  "s": [
+                    "S11"
+                  ],
+                  "desc": "x86兼容海光CPU（含DCU），2025年营收143.77亿元，信创第一梯队",
+                  "leader": "信创采购国产CPU份额60%以上，第一梯队为华为和海光；国内服务器CPU呈海光、鲲鹏领跑的“两超多强”",
+                  "ls": [
+                    "S22",
+                    "S23"
+                  ]
+                },
+                {
+                  "id": "x-hisilicon",
+                  "s": [
+                    "S21"
+                  ],
+                  "desc": "ARM架构鲲鹏服务器CPU，IDC口径2026H1中国通用服务器中ARM其他（主要为鲲鹏）占25.0%",
+                  "leader": "IDC口径2026H1中国通用服务器ARM其他（主要为鲲鹏）25.0%，国产最高",
+                  "ls": [
+                    "S21"
+                  ]
+                },
+                {
+                  "id": "688047",
+                  "s": [
+                    "S24"
+                  ],
+                  "desc": "自主LoongArch指令集，3C6000系列服务器CPU；2025年营收6.35亿元"
+                },
+                {
+                  "id": "x-phytium",
+                  "s": [
+                    "S23"
+                  ],
+                  "desc": "ARM架构国产CPU，在金融等信创场景落地"
+                },
+                {
+                  "id": "x-zhaoxin",
+                  "s": [
+                    "S22"
+                  ],
+                  "desc": "x86路线国产CPU"
+                }
+              ],
+              "dom": {
+                "level": "part",
+                "rate": {
+                  "v": "至少25%",
+                  "t": "IDC口径（国信证券整理）中国通用服务器按CPU类型：2026年上半年「ARM其他（主要为鲲鹏）」25.0%；另有「x86其他」2025年12.4%，两项年份不同未相加。",
+                  "s": [
+                    "S21"
+                  ]
+                },
+                "key": {
+                  "t": "2019年起AMD依美国出口管制停止向海光提供技术，海光处于实体清单，晶圆/IP/EDA等供应商替代困难",
+                  "s": [
+                    "S22",
+                    "S11"
+                  ]
+                },
+                "basis": "两项统计年份不同，相加约37%只用于定档，不作为国产化率。"
+              }
+            },
+            {
+              "id": "memory",
+              "name": "存储芯片（HBM/DRAM/企业级SSD）",
+              "share": {
+                "v": 6,
+                "s": "S1",
+                "note": "图16「DRAM内存」约5%、「NVMe固态硬盘」约1%；HBM已计入AI加速芯片。"
+              },
+              "barrier": "DRAM需要巨额资本开支和足够大的产能规模摊薄成本，资金和产能壁垒很高，行业集中度不断提升。",
+              "localization": {
+                "t": "长鑫科技按2025年二季度DRAM销售额全球份额约3.97%（Omdia测算）；长江存储2026年三季度NAND比特出货量份额16%、全球第三。",
+                "s": [
+                  "S30",
+                  "S36"
+                ]
+              },
+              "gap": {
+                "t": "长鑫产能规模国内第一、全球第四，但与三星、SK海力士、美光仍有差距；长江存储在高价企业级SSD领域偏弱，营收仅排第五。",
+                "s": [
+                  "S30",
+                  "S36"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-skhynix",
+                  "s": [
+                    "S34"
+                  ],
+                  "t": "HBM龙头，2026年三季度按营收占全球HBM 44%（Counterpoint）。"
+                },
+                {
+                  "id": "x-samsung",
+                  "s": [
+                    "S34",
+                    "S35"
+                  ],
+                  "t": "2026年三季度全球HBM份额35%，排第二（Counterpoint）；企业级SSD营收第一（TrendForce，2025年四季度）。"
+                },
+                {
+                  "id": "x-micron",
+                  "s": [
+                    "S34",
+                    "S35"
+                  ],
+                  "t": "2026年三季度全球HBM份额21%，排第三（Counterpoint）；2025年四季度企业级SSD营收排第三。"
+                },
+                {
+                  "id": "x-kioxia",
+                  "s": [
+                    "S35"
+                  ],
+                  "t": "日本NAND厂，2025年四季度企业级SSD营收11.6亿美元（TrendForce）。"
+                },
+                {
+                  "id": "x-sandisk",
+                  "s": [
+                    "S35"
+                  ],
+                  "t": "美国NAND厂（原西部数据闪存业务），2025年四季度企业级SSD营收4.4亿美元（TrendForce）。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "688825",
+                  "s": [
+                    "S30"
+                  ],
+                  "desc": "国产DRAM龙头，产品含DDR5、LPDDR5/5X，终端客户包括阿里云、字节跳动、腾讯等。",
+                  "leader": "国内DRAM龙头：按产能和出货量统计中国第一、全球第四（Omdia）",
+                  "ls": [
+                    "S30"
+                  ]
+                },
+                {
+                  "id": "x-ymtc",
+                  "s": [
+                    "S36"
+                  ],
+                  "desc": "国产NAND龙头（未上市），2026年三季度NAND比特出货份额16%、全球第三，营收份额13%排第五。"
+                },
+                {
+                  "id": "301308",
+                  "s": [
+                    "S31"
+                  ],
+                  "desc": "做企业级SSD和服务器内存条（RDIMM），2025年企业级存储收入17.83亿元，同比增长93.30%。"
+                },
+                {
+                  "id": "688525",
+                  "s": [
+                    "S32"
+                  ],
+                  "desc": "企业级SSD、CXL内存模组、RDIMM已导入头部OEM、AI服务器厂商和互联网厂商，批量出货。"
+                },
+                {
+                  "id": "001309",
+                  "s": [
+                    "S33"
+                  ],
+                  "desc": "企业级存储产品已进入多家云服务商和服务器厂商供应链，批量出货（年报未单列收入）。"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "glob": {
+                  "v": "长鑫3.97%",
+                  "t": "单家公司口径：长鑫科技2025年二季度约占全球DRAM销售额3.97%（Omdia）。长江存储另见上方国产化说明。",
+                  "s": [
+                    "S30"
+                  ]
+                },
+                "key": {
+                  "t": "HBM由SK海力士、三星、美光三家全部占据（2026年三季度营收份额44%/35%/21%），国内本土DRAM自给率仍低。",
+                  "s": [
+                    "S34",
+                    "S30"
+                  ]
+                },
+                "basis": "未找到AI服务器用内存的国内自给率。HBM全部由海外三家供应。"
+              }
+            }
+          ]
+        },
+        {
+          "name": "网络、互连与电源芯片",
+          "segments": [
+            {
+              "id": "nic",
+              "name": "DPU/网卡/交换芯片",
+              "share": {
+                "v": 7,
+                "s": "S1",
+                "note": "图16「网络与互连部件」约5%加「DPU」约2%。内存接口、Retimer等互连芯片也部分计在这里。"
+              },
+              "barrier": "以太网交换芯片技术、客户应用与资金壁垒高，交换容量每代翻倍，SerDes与软件生态构成门槛",
+              "localization": {
+                "t": "以太网交换芯片行业整体国产程度较低，国内参与厂商较少；国内高端玩家集中于华为、中兴、盛科",
+                "s": [
+                  "S25",
+                  "S26"
+                ]
+              },
+              "gap": {
+                "t": "博通Tomahawk 6已达102.4T并出货，盛科最高端为12.8T/25.6T",
+                "s": [
+                  "S26",
+                  "S25"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-nv",
+                  "s": [
+                    "S4"
+                  ],
+                  "t": "NVLink/InfiniBand/Spectrum-X/ConnectX/BlueField；FY26Q4网络收入110亿美元，全年超310亿美元"
+                },
+                {
+                  "id": "x-broadcom",
+                  "s": [
+                    "S25",
+                    "S26"
+                  ],
+                  "t": "商用以太网交换芯片全球龙头（Tomahawk）"
+                },
+                {
+                  "id": "x-marvell",
+                  "s": [
+                    "S25"
+                  ],
+                  "t": "商用以太网交换芯片厂商之一，数据中心交换与互联"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "688702",
+                  "s": [
+                    "S25"
+                  ],
+                  "desc": "以太网交换芯片，覆盖至25.6Tbps/800G；2025年营收11.51亿元，交换芯片8.31亿元",
+                  "leader": "国内商用以太网交换芯片领先厂商（无公开份额数据）：年报称具先发优势和市场引领地位，研报称其为华为、中兴之外稀缺的独立商用平台",
+                  "ls": [
+                    "S25",
+                    "S26"
+                  ]
+                },
+                {
+                  "id": "x-huawei",
+                  "s": [
+                    "S26"
+                  ],
+                  "desc": "自研交换芯片与UB互联，以自有设备和系统交付为主"
+                },
+                {
+                  "id": "000063",
+                  "s": [
+                    "S26"
+                  ],
+                  "desc": "自研高端网络芯片，用于自有交换机等设备"
+                },
+                {
+                  "id": "x-yunbao",
+                  "s": [
+                    "S27"
+                  ],
+                  "desc": "DPU芯片（云霄全功能DPU、风驰AI DPU），创业板IPO已问询；2025年营收3.70亿元"
+                },
+                {
+                  "id": "x-yusur",
+                  "s": [
+                    "S28"
+                  ],
+                  "desc": "DPU芯片与智能网卡，2026年完成C+轮融资"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "key": {
+                  "t": "高端交换芯片代际差距（102.4T vs 25.6T）、SerDes能力与软件生态；美国先进计算管制推高全栈自主需求",
+                  "s": [
+                    "S26"
+                  ]
+                },
+                "basis": "只找到定性说法：盛科通信年报称以太网交换芯片行业整体国产程度较低。"
+              }
+            },
+            {
+              "id": "interconnect",
+              "name": "互联芯片（内存接口/PCIe Retimer/时钟）",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "图16未单列，分散在网络与互连、内存部件里。"
+              },
+              "barrier": "属JEDEC/PCI-SIG标准产品，研发和技术门槛高，新进入者需多年研发跟上标准迭代并通过严格验证认证。",
+              "localization": {
+                "t": "澜起科技2024年内存互连芯片全球份额36.8%，排第一；PCIe Retimer份额10.9%，排第二（弗若斯特沙利文）。",
+                "s": [
+                  "S29"
+                ]
+              },
+              "gap": {
+                "t": "PCIe Retimer前两家合计96.9%，澜起作为新进入者仅10.9%，第一名（海外）份额远高于澜起；高性能时钟芯片国产化程度低。",
+                "s": [
+                  "S29"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-renesas",
+                  "s": [
+                    "S29",
+                    "S37"
+                  ],
+                  "t": "日本，原IDT内存接口业务，DDR5内存接口芯片三家主要厂商之一，也供应DDR5 SPD芯片。"
+                },
+                {
+                  "id": "x-rambus",
+                  "s": [
+                    "S29"
+                  ],
+                  "t": "美国，DDR5内存接口芯片三家主要厂商之一。"
+                },
+                {
+                  "id": "x-astera",
+                  "s": [
+                    "S39"
+                  ],
+                  "t": "美国，PCIe/CXL Retimer主要供应商，2025年营收8.525亿美元、同比增长115%。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "688008",
+                  "s": [
+                    "S29"
+                  ],
+                  "desc": "内存接口芯片、PCIe Retimer、CXL MXC、时钟芯片；2025年互连类芯片收入51.39亿元，同比增长53.4%。",
+                  "leader": "内存互连芯片全球第一：2024年份额36.8%（弗若斯特沙利文，按市场份额）",
+                  "ls": [
+                    "S29"
+                  ]
+                },
+                {
+                  "id": "688123",
+                  "s": [
+                    "S37"
+                  ],
+                  "desc": "与澜起合作的DDR5 SPD芯片，全球主要供应商为公司和瑞萨；DDR5 SPD销量和收入2025年快速增长。"
+                },
+                {
+                  "id": "300661",
+                  "s": [
+                    "S38"
+                  ],
+                  "desc": "DIMM周边产品：DDR5 SPD-Hub、DDR5 TS等已量产（年报在研项目表，未披露收入）。"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "glob": {
+                  "v": "澜起36.8%",
+                  "t": "单家公司口径：澜起科技占2024年全球内存互连芯片市场36.8%，弗若斯特沙利文；同口径PCIe Retimer 10.9%",
+                  "s": [
+                    "S29"
+                  ]
+                },
+                "key": {
+                  "t": "PCIe Retimer市场高度集中、澜起仅第二；高性能时钟芯片国产化程度低，主要份额在少数海外厂商手中。",
+                  "s": [
+                    "S29"
+                  ]
+                },
+                "basis": "只有单家公司的全球份额，没有国内自给率；澜起在内存互连芯片全球第一。"
+              }
+            },
+            {
+              "id": "power-ic",
+              "name": "模拟与电源芯片（VRM/PMIC/DrMOS/eFuse）",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "SIA称电源管理等长尾芯片约占机柜半导体价值10%，分散在各部件中，不单独计入。"
+              },
+              "barrier": "GPU功耗跃升到千瓦级而核心电压仅0.6–1.8V，末级供电要同时满足大电流、高瞬态、小空间、高效率四重约束。",
+              "localization": {
+                "t": "国内杰华特、晶丰明源、芯朋微的多相控制器和DrMOS已在服务器平台量产导入，处于国产替代初期。",
+                "s": [
+                  "S44",
+                  "S45"
+                ]
+              },
+              "gap": {
+                "t": "芯片侧由MPS、英飞凌领跑多相控制器与DrMOS，DrMOS前四大海外厂商合计约85%。",
+                "s": [
+                  "S44"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-mps",
+                  "s": [
+                    "S44"
+                  ],
+                  "t": "美国芯源系统，与英飞凌在高端多相供电和功率级产品领先。"
+                },
+                {
+                  "id": "x-infineon",
+                  "s": [
+                    "S44"
+                  ],
+                  "t": "德国英飞凌，与MPS领跑多相控制器与DrMOS市场。"
+                },
+                {
+                  "id": "x-renesas",
+                  "s": [
+                    "S45"
+                  ],
+                  "t": "日本瑞萨，多相电源主要海外供应商之一。"
+                },
+                {
+                  "id": "x-ti",
+                  "s": [
+                    "S44"
+                  ],
+                  "t": "美国德州仪器，国际模拟龙头，积极布局三次电源。"
+                },
+                {
+                  "id": "x-aos",
+                  "s": [
+                    "S45"
+                  ],
+                  "t": "美国万国半导体，多相电源主要海外供应商之一。"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "688141",
+                  "s": [
+                    "S40"
+                  ],
+                  "desc": "多相控制器、DrMOS导入主流服务器平台；90A DrMOS在行业头部客户量产。",
+                  "leader": "研报认为是国产多相控制器+DrMOS的重点厂商（无份额数据）",
+                  "ls": [
+                    "S44"
+                  ]
+                },
+                {
+                  "id": "688368",
+                  "s": [
+                    "S41"
+                  ],
+                  "desc": "数字多相控制器、DrMOS、POL、eFuse量产；2025年高性能计算电源芯片收入0.96亿元，同比增长122.26%。"
+                },
+                {
+                  "id": "688508",
+                  "s": [
+                    "S42"
+                  ],
+                  "desc": "推出多相VRM、DrMOS、eFuse等服务器电源芯片；2025年服务器应用营收同比增长超4倍。"
+                },
+                {
+                  "id": "688484",
+                  "s": [
+                    "S43"
+                  ],
+                  "desc": "面向算力芯片的多相电源管理芯片；2025年智能算力领域收入约326万元，体量很小。"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "key": {
+                  "t": "DrMOS前四大海外厂商合计约85%，多相控制器与DrMOS由MPS、英飞凌主导；国产厂商仍在客户导入和批量销售初期。",
+                  "s": [
+                    "S44",
+                    "S45"
+                  ]
+                },
+                "basis": "未找到券商或官方的国产化率统计；国内厂商处在客户导入和批量销售初期。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "中游",
+      "color": "orange",
+      "groups": [
+        {
+          "name": "板卡与连接",
+          "segments": [
+            {
+              "id": "pcb",
+              "name": "服务器PCB（高多层/高阶HDI）",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "图16未单列PCB。"
+              },
+              "barrier": "高多层、高阶HDI与高速材料加工能力，加上资本投入、客户认证与规模交付要求高",
+              "localization": {
+                "t": "中国是全球最大PCB生产国，2025年中国大陆PCB产值484.59亿美元（全球848.91亿美元，Prismark）",
+                "s": [
+                  "S48"
+                ]
+              },
+              "gap": {
+                "t": "高端覆铜板所需碳氢树脂、Low-DK二代布/石英布、HVLP铜箔等上游材料出现供应缺口，国产替代仍在推进",
+                "s": [
+                  "S56"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-unimicron",
+                  "s": [
+                    "S56"
+                  ],
+                  "t": "欣兴电子（台股3037）：GB200/GB300 Compute Tray（Bianca板）HDI供应商之一"
+                },
+                {
+                  "id": "x-ttm",
+                  "s": [
+                    "S56"
+                  ],
+                  "t": "TTM Technologies（美股TTMI）：NVSwitch Tray高多层板供应商之一"
+                },
+                {
+                  "id": "x-gce",
+                  "s": [
+                    "S58"
+                  ],
+                  "t": "金像电子（台股2368）：AI服务器板市占率提升，掌握不少ASIC服务器客户订单"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300476",
+                  "s": [
+                    "S48"
+                  ],
+                  "desc": "高多层+高阶HDI，AI算力卡、AI数据中心UBB及交换机板；Prismark全球PCB第6名",
+                  "leader": "按收入计2025年上半年AI及高性能算力PCB全球份额13.8%，排名第一（弗若斯特沙利文，引自港股招股材料）",
+                  "ls": [
+                    "S55"
+                  ]
+                },
+                {
+                  "id": "002463",
+                  "s": [
+                    "S47"
+                  ],
+                  "desc": "AI服务器/HPC、高速交换机用高多层板；2025年数据通讯领域PCB收入约146.6亿元"
+                },
+                {
+                  "id": "002916",
+                  "s": [
+                    "S49"
+                  ],
+                  "desc": "PCB业务2025年收入143.59亿元，AI服务器及配套产品订单显著增加"
+                },
+                {
+                  "id": "688183",
+                  "s": [
+                    "S50"
+                  ],
+                  "desc": "服务器产品收入占比60%以上，与多家头部AI服务器企业深度合作；Prismark全球第20"
+                },
+                {
+                  "id": "001389",
+                  "s": [
+                    "S54"
+                  ],
+                  "desc": "服务器用PCB收入占比约八成，用于AI运算服务器、交换机等"
+                },
+                {
+                  "id": "603228",
+                  "s": [
+                    "S53"
+                  ],
+                  "desc": "全球第一大汽车PCB供应商，AI服务器、光模块、交换机认证逐步转化为订单"
+                },
+                {
+                  "id": "002384",
+                  "s": [
+                    "S51"
+                  ],
+                  "desc": "全球前三大PCB供应商，布局“光模块+AI PCB”"
+                },
+                {
+                  "id": "002938",
+                  "s": [
+                    "S52"
+                  ],
+                  "desc": "全球最大PCB企业（消费电子为主），汽车/服务器用板2025年收入21.19亿元"
+                }
+              ],
+              "dom": {
+                "level": "lead",
+                "glob": {
+                  "v": "约57%",
+                  "t": "2025年中国大陆PCB产值484.59亿美元，占全球848.91亿美元约57%（Prismark地区产值口径，含在华外资、台资工厂）。",
+                  "s": [
+                    "S48"
+                  ]
+                },
+                "key": {
+                  "t": "上游高端材料（Low-DK二代布/石英布、HVLP铜箔、碳氢树脂）供应紧缺",
+                  "s": [
+                    "S56"
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ccl",
+              "name": "高速覆铜板（CCL）及上游材料",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "图16未单列覆铜板。"
+              },
+              "barrier": "低Dk/Df树脂配方、低介电电子布与HVLP铜箔配套，且须通过PCB厂与终端客户的多重认证",
+              "localization": {
+                "t": "内资南亚新材M6~M8已批量用于国内头部算力客户，M9处于导入阶段；生益科技刚性CCL全球第二",
+                "s": [
+                  "S60"
+                ]
+              },
+              "gap": {
+                "t": "第三代石英布由日东纺、AGC垄断，二代布高端仍依赖日东纺、台光电子；HVLP铜箔长期由海外垄断",
+                "s": [
+                  "S56"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-emc",
+                  "s": [
+                    "S57"
+                  ],
+                  "t": "台光电子（台股2383）：2025年全球CCL市占率16.2%，首次居全球第一（Prismark）"
+                },
+                {
+                  "id": "x-tuc",
+                  "s": [
+                    "S57"
+                  ],
+                  "t": "台燿科技（台股6274）：台系四大CCL厂之一"
+                },
+                {
+                  "id": "x-iteq",
+                  "s": [
+                    "S57"
+                  ],
+                  "t": "联茂电子（台股6213）：台系四大CCL厂之一"
+                },
+                {
+                  "id": "x-panasonic",
+                  "s": [
+                    "S60"
+                  ],
+                  "t": "松下（日股）：Megtron系列是高速基材M2~M10分级的来源"
+                },
+                {
+                  "id": "x-nittobo",
+                  "s": [
+                    "S56"
+                  ],
+                  "t": "日东纺（日股3110）：低介电二代布高端及三代石英布主要供应商"
+                },
+                {
+                  "id": "x-mitsui-kinzoku",
+                  "s": [
+                    "S56"
+                  ],
+                  "t": "三井金属（日股5706）：全球HVLP铜箔龙头"
+                },
+                {
+                  "id": "x-doosan",
+                  "s": [
+                    "S56"
+                  ],
+                  "t": "斗山集团（韩股）：海外HVLP铜箔供应商之一"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "600183",
+                  "s": [
+                    "S59"
+                  ],
+                  "desc": "刚性覆铜板全球第二，产品用于AI服务器；2025年营收284.3亿元",
+                  "leader": "Prismark统计2013–2024年刚性CCL销售额全球第二，2024年全球市占率13.7%（A股CCL第一）",
+                  "ls": [
+                    "S59"
+                  ]
+                },
+                {
+                  "id": "688519",
+                  "s": [
+                    "S60"
+                  ],
+                  "desc": "高速CCL覆盖M2~M10，M6~M8批量供国内头部算力客户；2025年营收52.3亿元"
+                },
+                {
+                  "id": "603186",
+                  "s": [
+                    "S61"
+                  ],
+                  "desc": "覆铜板产品用于服务器、数据中心；2024年全球CCL份额约2.8%，第11位"
+                },
+                {
+                  "id": "301511",
+                  "s": [
+                    "S79"
+                  ],
+                  "desc": "上游HVLP铜箔：HVLP1-2小批量供AI服务器，HVLP3通过日系CCL认证"
+                },
+                {
+                  "id": "301217",
+                  "s": [
+                    "S79"
+                  ],
+                  "desc": "上游RTF/HVLP高频高速铜箔，用于服务器、数据中心，已批量供货"
+                }
+              ],
+              "dom": {
+                "level": "part",
+                "glob": {
+                  "v": "约74.8%",
+                  "t": "2024年中国占全球CCL市场比例（Prismark，区域口径，含在华外资/台资工厂）",
+                  "s": [
+                    "S61"
+                  ]
+                },
+                "key": {
+                  "t": "三代石英布（日东纺、AGC垄断）、高端二代布、HVLP铜箔（三井金属等海外垄断）",
+                  "s": [
+                    "S56"
+                  ]
+                },
+                "basis": "74.8%是地区产值口径，含台资工厂；高速M8以上材料和石英布、HVLP铜箔仍依赖日台厂，因此只定「部分自给」。"
+              }
+            },
+            {
+              "id": "copper",
+              "name": "高速铜缆与连接器",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "图16未单列铜缆和连接器。"
+              },
+              "barrier": "高速线材需材料处理、绝缘、编织等工艺设备，高速连接器技术和专利壁垒高",
+              "localization": {
+                "t": "国产厂商处第二梯队，立讯、中航光电、沃尔核材（乐庭）、华丰、兆龙等铜缆速率向112/224G推进",
+                "s": [
+                  "S69"
+                ]
+              },
+              "gap": {
+                "t": "25Gbps以上高速连接器安费诺一家独大，GB200铜连接价值量前期主要集中于海外巨头",
+                "s": [
+                  "S70"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-amphenol",
+                  "s": [
+                    "S70"
+                  ],
+                  "t": "安费诺（美股APH）：25Gbps以上高速连接器一家独大"
+                },
+                {
+                  "id": "x-te",
+                  "s": [
+                    "S69"
+                  ],
+                  "t": "泰科电子（美股TEL）：与安费诺、莫仕同属第一梯队"
+                },
+                {
+                  "id": "x-molex",
+                  "s": [
+                    "S69"
+                  ],
+                  "t": "莫仕Molex（未上市，科氏工业旗下）：高速铜连接第一梯队"
+                },
+                {
+                  "id": "x-credo",
+                  "s": [
+                    "S71"
+                  ],
+                  "t": "Credo（美股CRDO）：有源电缆AEC及SerDes/DSP芯片厂商"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "002475",
+                  "s": [
+                    "S63"
+                  ],
+                  "desc": "224G CPC/NPC、背板连接器及Cable Cartridge线缆背板方案已在海内外AI集群商用"
+                },
+                {
+                  "id": "002130",
+                  "s": [
+                    "S62"
+                  ],
+                  "desc": "高速通信线2025年收入10.17亿元，同比+238%；224G已大批量交付",
+                  "leader": "研报称其为“高速线材领军者”（研报判断，非份额口径）",
+                  "ls": [
+                    "S70"
+                  ]
+                },
+                {
+                  "id": "688629",
+                  "s": [
+                    "S66"
+                  ],
+                  "desc": "高速背板连接器、高速线模组用于AI服务器；2025年收入25.28亿元，同比+131.5%"
+                },
+                {
+                  "id": "300913",
+                  "s": [
+                    "S64"
+                  ],
+                  "desc": "高速传输电缆可用于224G铜缆组件；专用电缆2025年收入4.83亿元，同比+210%"
+                },
+                {
+                  "id": "688668",
+                  "s": [
+                    "S67"
+                  ],
+                  "desc": "高速背板/I/O连接器组件，112G需求旺盛、224G实现量产；客户含安费诺、莫仕"
+                },
+                {
+                  "id": "300563",
+                  "s": [
+                    "S65"
+                  ],
+                  "desc": "已开发DAC 56G/112G/224G及PCIe 5.0/6.0/7.0服务器高速数据线"
+                },
+                {
+                  "id": "300252",
+                  "s": [
+                    "S68"
+                  ],
+                  "desc": "800G高速线缆组件、AEC/ACC方案，自称高速铜缆及组件市占率领先"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "key": {
+                  "t": "25Gbps以上高速连接器的技术与专利（安费诺主导）",
+                  "s": [
+                    "S70"
+                  ]
+                },
+                "basis": "未找到国产化率或中国厂商全球份额；国内厂商处在第二梯队。"
+              }
+            },
+            {
+              "id": "passive",
+              "name": "被动元件（MLCC/钽电容/电感）",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "图16把被动元件计入各部件的「被动元件与封装」，不单列。"
+              },
+              "barrier": "MLCC具备材料配方、制造工艺、专用设备、客户认证四重壁垒",
+              "localization": {
+                "t": "三环、风华等国产厂商处第三梯队，主要占中低端，正向高端渗透",
+                "s": [
+                  "S77"
+                ]
+              },
+              "gap": {
+                "t": "AI用高端MLCC供给由村田、三星电机、TDK、太阳诱电主导，三环、风华主要承接普通高容外溢",
+                "s": [
+                  "S76"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-murata",
+                  "s": [
+                    "S77"
+                  ],
+                  "t": "村田（日股6981）：2024年MLCC全球份额32%，高容市场50%–55%"
+                },
+                {
+                  "id": "x-semco",
+                  "s": [
+                    "S77"
+                  ],
+                  "t": "三星电机（韩股009150）：2024年MLCC全球份额23%"
+                },
+                {
+                  "id": "x-taiyo",
+                  "s": [
+                    "S77"
+                  ],
+                  "t": "太阳诱电（日股6976）：2024年MLCC全球份额11%"
+                },
+                {
+                  "id": "x-tdk",
+                  "s": [
+                    "S77"
+                  ],
+                  "t": "TDK（日股6762）：2024年MLCC全球份额6%"
+                },
+                {
+                  "id": "x-yageo",
+                  "s": [
+                    "S77"
+                  ],
+                  "t": "国巨（台股2327）：MLCC第二梯队，旗下KEMET为聚合物钽电容主要厂商"
+                },
+                {
+                  "id": "x-panasonic",
+                  "s": [
+                    "S76"
+                  ],
+                  "t": "松下（日股）：AI服务器聚合物钽电容、MLPC主要供应商"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300408",
+                  "s": [
+                    "S72"
+                  ],
+                  "desc": "MLCC等电子元件2025年收入33.08亿元，同比+44%"
+                },
+                {
+                  "id": "000636",
+                  "s": [
+                    "S73"
+                  ],
+                  "desc": "MLCC、电感、电阻等，产品应用含AI算力；AI算力等新兴板块销售额持续突破"
+                },
+                {
+                  "id": "002138",
+                  "s": [
+                    "S74"
+                  ],
+                  "desc": "磁性元件，已覆盖GPU/CPU/ASIC芯片端供电模组客户；2025年营收67.45亿元"
+                },
+                {
+                  "id": "002484",
+                  "s": [
+                    "S75"
+                  ],
+                  "desc": "铝电解/MLPC/超级电容，服务器电源新品获批量订单"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "rate": {
+                  "v": ">65%",
+                  "t": "2025年中国本土厂商在0402及以上尺寸通用消费级MLCC的自给率（头豹）；AI服务器用高容/高端MLCC国产化率未找到出处",
+                  "s": [
+                    "S78"
+                  ]
+                },
+                "key": {
+                  "t": "纳米级陶瓷粉体、超薄介质层叠层工艺与高良率，高端供给由日韩厂主导",
+                  "s": [
+                    "S76"
+                  ]
+                },
+                "basis": ">65%是通用消费级MLCC的自给率，不代表AI服务器用的高容量MLCC，档位暂不定。"
+              }
+            }
+          ]
+        },
+        {
+          "name": "电源、散热与光互连",
+          "segments": [
+            {
+              "id": "psu",
+              "name": "服务器电源与BBU",
+              "share": {
+                "v": 3,
+                "s": "S1",
+                "note": "图16「电源与散热部件」合计约3%，液冷散热也计在这里。"
+              },
+              "barrier": "AI电源需高功率密度、高效率、快速迭代和全球交付能力，能跟上英伟达产品节奏的厂商有限",
+              "localization": {
+                "t": "全球服务器AC/DC开关电源主要厂商以台湾企业为主（台达、光宝、明纬等）",
+                "s": [
+                  "S83"
+                ]
+              },
+              "gap": {
+                "t": "凯基估台达占AI服务器电源约60–65%，麦格米特主要供应中国本地市场",
+                "s": [
+                  "S82"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-delta",
+                  "s": [
+                    "S82"
+                  ],
+                  "t": "台股2308，AI服务器电源主导者，凯基估份额约60–65%"
+                },
+                {
+                  "id": "x-liteon",
+                  "s": [
+                    "S82"
+                  ],
+                  "t": "台股2301，第二梯队AI电源厂，已打入新美系超大云客户，4Q25起出货PSU与BBU"
+                },
+                {
+                  "id": "x-vertiv",
+                  "s": [
+                    "S82"
+                  ],
+                  "t": "美股VRT，随电源架构转向HVDC被凯基视为值得关注的新进厂商"
+                },
+                {
+                  "id": "x-dynapack",
+                  "s": [
+                    "S83"
+                  ],
+                  "t": "台股3211顺达，BBU集成/电源模块企业"
+                },
+                {
+                  "id": "x-stl",
+                  "s": [
+                    "S84"
+                  ],
+                  "t": "台股4931新盛力，BBU集成企业，已小批量采购蔚蓝锂芯BBU电芯"
+                },
+                {
+                  "id": "x-aes",
+                  "s": [
+                    "S83"
+                  ],
+                  "t": "台股6781 AES-KY（加百裕），BBU集成企业"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "002851",
+                  "s": [
+                    "S85"
+                  ],
+                  "desc": "英伟达指定的数据中心电源推荐提供商之一，参与Blackwell及Vera Rubin电源与高压直流方案设计"
+                },
+                {
+                  "id": "300870",
+                  "s": [
+                    "S86"
+                  ],
+                  "desc": "2025年数据中心电源收入20.15亿元，同比增长38.15%，是公司营收增长主因"
+                },
+                {
+                  "id": "000066",
+                  "s": [
+                    "S87"
+                  ],
+                  "desc": "子公司长城电源做服务器电源，GB200/GB300等电源柜已量产，5.5kW模块进入量产"
+                },
+                {
+                  "id": "002364",
+                  "s": [
+                    "S88"
+                  ],
+                  "desc": "数据中心HVDC/巴拿马电源先行者，2025年数据中心电源收入7.76亿元（+16%），占营收36%"
+                },
+                {
+                  "id": "002245",
+                  "s": [
+                    "S89"
+                  ],
+                  "desc": "子公司天鹏电源做BBU电芯，2025年BBU备用电源已实现出货（未披露金额）"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "key": {
+                  "t": "BBU电芯以日韩企业为主，占80%以上市场份额（EVTank口径）；高端AI电源仍由台达主导",
+                  "s": [
+                    "S84"
+                  ]
+                },
+                "basis": "未找到中国厂商在服务器电源的份额统计；凯基估台达占AI服务器电源约60–65%。"
+              }
+            },
+            {
+              "id": "cooling",
+              "name": "液冷散热（冷板/CDU/UQD/Manifold）",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "已计入「服务器电源与BBU」的电源与散热约3%，不另加。"
+              },
+              "barrier": "柜内部件需进英伟达推荐供应商名单（RVL）并由ODM采购，认证周期长；CDU、快接头毛利率最高",
+              "localization": {
+                "t": "柜内冷板、快接头、歧管仍以台系和欧美厂商为主；柜外CDU、管路与冷源多由业主直采",
+                "s": [
+                  "S80"
+                ]
+              },
+              "gap": {
+                "t": "GB300冷板模组由台系Cooler Master（约50%）、奇鋐（约36%）主导，Rubin交换机冷板模组奇鋐预计约70%",
+                "s": [
+                  "S80"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-vertiv",
+                  "s": [
+                    "S81"
+                  ],
+                  "t": "美股VRT，GB200阶段英伟达唯一认证的CDU供应商"
+                },
+                {
+                  "id": "x-avc",
+                  "s": [
+                    "S80"
+                  ],
+                  "t": "台股3017奇鋐（AVC），GB300冷板模组份额约36%，Rubin交换机冷板模组预计约70%"
+                },
+                {
+                  "id": "x-coolermaster",
+                  "s": [
+                    "S80"
+                  ],
+                  "t": "台湾未上市讯凯（Cooler Master），GB300冷板模组份额约50%"
+                },
+                {
+                  "id": "x-auras",
+                  "s": [
+                    "S80"
+                  ],
+                  "t": "台股3324双鸿，GB300冷板主要供应商之一"
+                },
+                {
+                  "id": "x-jentech",
+                  "s": [
+                    "S80"
+                  ],
+                  "t": "台股3653健策，VR起英伟达统一采购冷板的公版供应商之一"
+                },
+                {
+                  "id": "x-delta",
+                  "s": [
+                    "S82"
+                  ],
+                  "t": "台股2308台达，液对气Sidecar份额逾50%"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "002837",
+                  "s": [
+                    "S90"
+                  ],
+                  "desc": "全链条液冷（冷板/UQD/Manifold/CDU），UQD与MQD产品列入英伟达MGX生态合作伙伴",
+                  "leader": "字节、阿里、腾讯冷板液冷系统与CDU主要供应商之一（与申菱环境并列），中航证券梳理",
+                  "ls": [
+                    "S80"
+                  ]
+                },
+                {
+                  "id": "301018",
+                  "s": [
+                    "S92"
+                  ],
+                  "desc": "液冷CDU与系统；赛迪顾问：2024年中国液冷数据中心市场CDU厂商排名第一",
+                  "leader": "赛迪顾问：2024年中国液冷数据中心市场CDU厂商排名第一",
+                  "ls": [
+                    "S92"
+                  ]
+                },
+                {
+                  "id": "920808",
+                  "s": [
+                    "S93"
+                  ],
+                  "desc": "2025年冷板液冷产品收入2.99亿元（+40.01%），主要面向互联网客户"
+                },
+                {
+                  "id": "300499",
+                  "s": [
+                    "S91"
+                  ],
+                  "desc": "数据中心液冷产品含冷板、CDU等，全系列液冷CDU已规模化商用"
+                },
+                {
+                  "id": "002536",
+                  "s": [
+                    "S80"
+                  ],
+                  "desc": "CDU液冷电子泵，配套台达、施耐德、英维克等；μ/S/M平台订单超5万台、L平台近万台"
+                },
+                {
+                  "id": "002179",
+                  "s": [
+                    "S81"
+                  ],
+                  "desc": "液冷快接头/歧管/液冷板；2025年液冷解决方案及其他产品收入17.84亿元（+9.25%）"
+                },
+                {
+                  "id": "300602",
+                  "s": [
+                    "S94"
+                  ],
+                  "desc": "年报产品含服务器液冷冷板及冷却液分配单元（CDU）"
+                },
+                {
+                  "id": "300547",
+                  "s": [
+                    "S95"
+                  ],
+                  "desc": "液冷管路（橡胶管+尼龙管+接头），某液冷服务器客户已批量供货"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "key": {
+                  "t": "CDU核心循环泵（屏蔽泵）高端市场由日本帝国电机、日机装与德国Hermetic等主导，白名单液冷泵交期拉长至3–4个月",
+                  "s": [
+                    "S80"
+                  ]
+                },
+                "basis": "未找到有统计机构的液冷国产化率；曙光数创「市占率超50%」是公司自述。"
+              }
+            },
+            {
+              "id": "optical",
+              "name": "光模块与CPO",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "图16未单列光模块，属于机柜外的集群网络。"
+              },
+              "barrier": "高速光模块依赖200G以上EML/DSP等高端芯片，技术迭代快（800G→1.6T→3.2T），需持续研发投入",
+              "localization": {
+                "t": "按2025年光模块销售额，LightCounting全球Top10中7家为中国厂商，中际旭创、新易盛居前二",
+                "s": [
+                  "S96"
+                ]
+              },
+              "gap": {
+                "t": "模块组装领先，但200G及以上EML激光器仍需进口，200G以上电芯片（DSP等）供应商主要在海外",
+                "s": [
+                  "S97"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-coherent",
+                  "s": [
+                    "S96"
+                  ],
+                  "t": "美股COHR，2025年光模块销售额被新易盛反超，位列第三"
+                },
+                {
+                  "id": "x-lumentum",
+                  "s": [
+                    "S104"
+                  ],
+                  "t": "美股LITE，EML光芯片主要供应商之一"
+                },
+                {
+                  "id": "x-broadcom",
+                  "s": [
+                    "S104"
+                  ],
+                  "t": "美股AVGO，光DSP主要供应商，深耕超20年"
+                },
+                {
+                  "id": "x-marvell",
+                  "s": [
+                    "S104"
+                  ],
+                  "t": "美股MRVL，光DSP主要供应商（收购Inphi）"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300308",
+                  "s": [
+                    "S97"
+                  ],
+                  "desc": "2025年营收382.40亿元（+60.25%），高速光模块为主业",
+                  "leader": "LightCounting按2025年光模块销售额排名全球第1（2025年收入53.33亿美元）",
+                  "ls": [
+                    "S96"
+                  ]
+                },
+                {
+                  "id": "300502",
+                  "s": [
+                    "S98"
+                  ],
+                  "desc": "2025年营收248.42亿元（+187.29%），归母净利95.32亿元",
+                  "leader": "LightCounting按2025年光模块销售额排名全球第2（2025年收入35亿美元）",
+                  "ls": [
+                    "S96"
+                  ]
+                },
+                {
+                  "id": "002281",
+                  "s": [
+                    "S100"
+                  ],
+                  "desc": "Omdia：2024Q4–2025Q3光器件全球第五（份额5.9%），数通光器件全球第四"
+                },
+                {
+                  "id": "000988",
+                  "s": [
+                    "S101"
+                  ],
+                  "desc": "联接（光模块）业务2025年收入60.97亿元（+53.39%），增长主要来自AI"
+                },
+                {
+                  "id": "300394",
+                  "s": [
+                    "S99"
+                  ],
+                  "desc": "光器件与光引擎厂，1.6T光引擎已规模量产，完成CPO配套光器件研发"
+                },
+                {
+                  "id": "603083",
+                  "s": [
+                    "S102"
+                  ],
+                  "desc": "全系列硅光800G产品已批量发往海外核心客户"
+                },
+                {
+                  "id": "688498",
+                  "s": [
+                    "S103"
+                  ],
+                  "desc": "光芯片厂，2025年数据中心业务收入3.93亿元（+719.06%）"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "glob": {
+                  "v": "Top10占7家",
+                  "t": "LightCounting按2025年光模块销售额的全球Top10排名（家数，不是金额份额）",
+                  "s": [
+                    "S96"
+                  ]
+                },
+                "key": {
+                  "t": "200G及以上EML激光器仍需进口；光DSP国内仅橙科微、华为海思实现400G PAM4小批量，华为只自用",
+                  "s": [
+                    "S104",
+                    "S97"
+                  ]
+                },
+                "basis": "「Top10中占7家」是家数，不是金额份额；模块组装中国领先，但高端光芯片和DSP仍靠进口。"
+              }
+            }
+          ]
+        },
+        {
+          "name": "整机制造",
+          "segments": [
+            {
+              "id": "odm",
+              "name": "代工组装（ODM/EMS）",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "未找到代工组装占AI服务器成本的可靠出处。"
+              },
+              "barrier": "AI整柜交付靠GPU模组—主板—整柜的垂直整合与供应链整合能力，头部客户联合研发绑定深",
+              "localization": {
+                "t": "A股以工业富联（鸿海旗下）为全球AI服务器代工第一梯队，华勤技术已成为各大CSP核心供应商",
+                "s": [
+                  "S114",
+                  "S120"
+                ]
+              },
+              "gap": {
+                "t": "北美GB200/GB300整柜组装集中在鸿海、广达、纬创三家台系厂，呈「一强二领先」格局",
+                "s": [
+                  "S117"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-foxconn",
+                  "s": [
+                    "S116"
+                  ],
+                  "t": "鸿海（台股2317）：董事长称目前约占全球AI服务器约40%份额，明年望升至约45%"
+                },
+                {
+                  "id": "x-quanta",
+                  "s": [
+                    "S117"
+                  ],
+                  "t": "广达（台股2382）：2026年4月GB200/GB300机柜出货约2,100柜，排名第二，深耕北美四大CSP"
+                },
+                {
+                  "id": "x-wistron",
+                  "s": [
+                    "S117"
+                  ],
+                  "t": "纬创（台股3231）：2026年4月机柜出货1,300–1,400柜，是AI运算板（Compute Board）主要供应商"
+                },
+                {
+                  "id": "x-wiwynn",
+                  "s": [
+                    "S118"
+                  ],
+                  "t": "纬颖（台股6669）：2025年营收9506.63亿新台币、年增163.7%，AI产品占比过半"
+                },
+                {
+                  "id": "x-inventec",
+                  "s": [
+                    "S119"
+                  ],
+                  "t": "英业达（台股2356）：2026年服务器营收预计增逾30%、首度超集团营收50%，AI服务器占比仍未过半"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "601138",
+                  "s": [
+                    "S114"
+                  ],
+                  "desc": "2025年云计算业务收入6026.79亿元、同比+88.70%，云服务商AI服务器收入同比增超3倍",
+                  "leader": "母公司鸿海称约占全球AI服务器约40%份额（管理层口径，非第三方统计）；工业富联为其AI服务器主要上市平台",
+                  "ls": [
+                    "S116",
+                    "S114"
+                  ]
+                },
+                {
+                  "id": "603296",
+                  "s": [
+                    "S120",
+                    "S121"
+                  ],
+                  "desc": "AI服务器/通用服务器/交换机全栈ODM，已是各大CSP核心供应商；2025年计算及数据业务收入754.75亿元"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "key": {
+                  "t": "代工环节核心GPU等部件外购、毛利低，竞争加剧时盈利承压",
+                  "s": [
+                    "S115"
+                  ]
+                },
+                "basis": "北美整柜组装集中在鸿海、广达、纬创三家台企；工业富联是鸿海旗下的A股公司。"
+              }
+            },
+            {
+              "id": "oem",
+              "name": "整机品牌（OEM）",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "未找到整机品牌占AI服务器成本的可靠出处。"
+              },
+              "barrier": "系统级能力（整机柜/超节点、液冷、能效）和生态适配是竞争焦点，大客户集中议价强",
+              "localization": {
+                "t": "中国加速服务器市场由本土品牌主导：2025H1按销售额浪潮、新华三、联想前三合计近50%",
+                "s": [
+                  "S111"
+                ]
+              },
+              "gap": {
+                "t": "全球品牌榜由戴尔、超微领先；国产AI芯片仍受先进制程、软件生态、集群稳定性制约",
+                "s": [
+                  "S109",
+                  "S112"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-dell",
+                  "s": [
+                    "S109"
+                  ],
+                  "t": "戴尔（美股DELL）：2Q26全球服务器收入份额13.4%排名第一，AI服务器订单创纪录"
+                },
+                {
+                  "id": "x-smci",
+                  "s": [
+                    "S109"
+                  ],
+                  "t": "超微电脑（美股SMCI）：2Q26全球服务器份额6.1%，排名第二"
+                },
+                {
+                  "id": "x-lenovo",
+                  "s": [
+                    "S109",
+                    "S111"
+                  ],
+                  "t": "联想集团（港股0992）：2Q26全球服务器份额5.1%排第三；2025H1中国加速服务器销售额前三"
+                },
+                {
+                  "id": "x-hpe",
+                  "s": [
+                    "S109"
+                  ],
+                  "t": "慧与HPE（美股HPE）：2Q26全球服务器份额3.5%，排名第四"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "000977",
+                  "s": [
+                    "S122"
+                  ],
+                  "desc": "2025年服务器产品收入1546.05亿元、同比+47.69%，占营收93.82%",
+                  "leader": "IDC：2025H1中国加速服务器按销售额、按台数均列首位（浪潮、新华三、联想/宁畅），全球服务器2Q26列第五（2.4%）",
+                  "ls": [
+                    "S111",
+                    "S109"
+                  ]
+                },
+                {
+                  "id": "000938",
+                  "s": [
+                    "S124"
+                  ],
+                  "desc": "新华三提供服务器等全线ICT产品；IDC口径中国X86服务器份额12.5%，位列第三"
+                },
+                {
+                  "id": "603019",
+                  "s": [
+                    "S123"
+                  ],
+                  "desc": "2025年IT设备（高性能计算机、服务器、存储）收入125.03亿元、同比+6.81%"
+                },
+                {
+                  "id": "000063",
+                  "s": [
+                    "S126"
+                  ],
+                  "desc": "服务器及存储需求带动政企业务2025年收入372.22亿元、同比+100.5%"
+                },
+                {
+                  "id": "000034",
+                  "s": [
+                    "S127"
+                  ],
+                  "desc": "自有品牌神州鲲泰（鲲鹏/昇腾服务器）2025年收入74.4亿元、同比+62.4%"
+                },
+                {
+                  "id": "x-nettrix",
+                  "s": [
+                    "S111"
+                  ],
+                  "desc": "IDC：2025H1中国加速服务器出货台数排名前三"
+                },
+                {
+                  "id": "x-huawei",
+                  "s": [
+                    "S129",
+                    "S128"
+                  ],
+                  "desc": "昇腾950超节点（Atlas 950 SuperPoD，单超节点1024卡）2026年9月上市；称制约放量的是供货能力"
+                }
+              ],
+              "dom": {
+                "level": null,
+                "glob": {
+                  "v": "浪潮2.4%·联想5.1%",
+                  "t": "全球服务器市场（含通用）2Q26：PRC区域收入264亿美元；中国品牌仅浪潮进前五（2.4%），联想5.1%",
+                  "s": [
+                    "S109"
+                  ]
+                },
+                "key": {
+                  "t": "国产AI芯片供货能力不足，单芯片受国内工艺水平限制",
+                  "s": [
+                    "S128"
+                  ]
+                },
+                "basis": "国内加速服务器市场前三都是本土品牌（浪潮、新华三、联想，合计近50%），但没有本土品牌合计份额。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "下游",
+      "color": "teal",
+      "groups": [
+        {
+          "name": "算力部署与采购",
+          "segments": [
+            {
+              "id": "idc",
+              "name": "数据中心与算力租赁（IDC/AIDC）",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "数据中心建设不在服务器机柜成本里。"
+              },
+              "barrier": "AIDC需要超高密度机房、大规模RDMA网络、规模化液冷和重资产投入，电力与机房就绪度决定交付节奏",
+              "localization": {
+                "t": "国内服务，不涉及进口替代；我国智能算力规模截至2026年9月底达2592EFLOPS、同比+146%",
+                "s": [
+                  "S130"
+                ]
+              },
+              "gap": {
+                "t": "部分区域传统IDC供需失衡、租价下降，上架率偏低",
+                "s": [
+                  "S132"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-gds",
+                  "s": [
+                    "S137"
+                  ],
+                  "t": "万国数据（美股GDS/港股9698）：2025年末在服面积668,283平方米、利用率75.5%"
+                },
+                {
+                  "id": "x-vnet",
+                  "s": [
+                    "S138"
+                  ],
+                  "t": "世纪互联（美股VNET）：2025年交付创纪录404MW，批发在服容量889MW"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "300442",
+                  "s": [
+                    "S131"
+                  ],
+                  "desc": "2025年AIDC收入25.10亿元、同比+72.97%，占营收44.24%"
+                },
+                {
+                  "id": "300857",
+                  "s": [
+                    "S136"
+                  ],
+                  "desc": "英伟达NCP合作伙伴；2025年智能算力产品及服务收入27.61亿元、同比+1727%"
+                },
+                {
+                  "id": "603881",
+                  "s": [
+                    "S134"
+                  ],
+                  "desc": "2025年末在运营总电力容量401MW，35座数据中心"
+                },
+                {
+                  "id": "300738",
+                  "s": [
+                    "S133"
+                  ],
+                  "desc": "2025年末15个自建自营数据中心、约77,600标准机柜、运营规模约342MW"
+                },
+                {
+                  "id": "300383",
+                  "s": [
+                    "S132"
+                  ],
+                  "desc": "京津冀等地部署高性能算力硬件，算力业务规模超4,000P、年合同额超1亿元"
+                },
+                {
+                  "id": "002335",
+                  "s": [
+                    "S135"
+                  ],
+                  "desc": "2025年IDC服务收入12.84亿元、数据中心产品收入22.39亿元"
+                }
+              ],
+              "dom": {
+                "level": "na",
+                "key": {
+                  "t": "电力供应与数据中心就绪度成为装机节奏的约束（IDC全球口径）",
+                  "s": [
+                    "S110"
+                  ]
+                },
+                "basis": "国内基础设施服务，不存在进口替代问题。"
+              }
+            },
+            {
+              "id": "cloud",
+              "name": "云厂商与模型厂（采购方）",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "采购方，不计入机柜成本。"
+              },
+              "barrier": "采购方是AI服务器需求源头，九大CSP 2026年资本开支合计预计超8867亿美元，北美五家占近90%",
+              "localization": {
+                "t": "中国四大CSP 2026年资本开支合计预计同比增超80%，并加速部署国产AI方案",
+                "s": [
+                  "S105"
+                ]
+              },
+              "gap": {
+                "t": "北美五大云厂商占九大CSP资本开支近90%，中美投入体量差距大",
+                "s": [
+                  "S105"
+                ]
+              },
+              "overseas": [
+                {
+                  "id": "x-msft",
+                  "s": [
+                    "S140"
+                  ],
+                  "t": "微软（美股MSFT）：会计口径调整后预计2026自然年资本开支1750亿美元"
+                },
+                {
+                  "id": "x-google",
+                  "s": [
+                    "S141"
+                  ],
+                  "t": "谷歌Alphabet（美股GOOGL）：2026年资本开支指引上调至1950–2050亿美元，其中60%投向服务器"
+                },
+                {
+                  "id": "x-amzn",
+                  "s": [
+                    "S142"
+                  ],
+                  "t": "亚马逊（美股AMZN）：2026年资本开支约2200亿美元，2025年为1280亿美元"
+                },
+                {
+                  "id": "x-meta",
+                  "s": [
+                    "S139"
+                  ],
+                  "t": "Meta（美股META）：2026年资本开支（含融资租赁本金）指引1350–1450亿美元"
+                },
+                {
+                  "id": "x-alibaba",
+                  "s": [
+                    "S143"
+                  ],
+                  "t": "阿里巴巴（美股BABA/港股9988）：2026年4–6月季度资本开支676.78亿元；三年3800亿元计划已投1900亿元"
+                },
+                {
+                  "id": "x-tencent",
+                  "s": [
+                    "S144"
+                  ],
+                  "t": "腾讯控股（港股0700）：2026年三季度资本开支814.33亿元、同比+527%"
+                },
+                {
+                  "id": "x-baidu",
+                  "s": [
+                    "S125",
+                    "S146"
+                  ],
+                  "t": "百度（港股9888/美股BIDU）：2025年资本开支121亿元、同比+49%；2026Q3 AI云基础设施收入同比+94%"
+                }
+              ],
+              "companies": [
+                {
+                  "id": "x-bytedance",
+                  "s": [
+                    "S145"
+                  ],
+                  "desc": "据报道2026年计划资本支出超2000亿元，较初步计划上调25%（非公司公告）"
+                }
+              ],
+              "dom": {
+                "level": "na",
+                "key": {
+                  "t": "中国CSP采购英伟达高端GPU受限，转向国产AI方案",
+                  "s": [
+                    "S105"
+                  ]
+                },
+                "basis": "采购方，不存在进口替代问题；国内云厂商转向国产AI方案。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
