@@ -31,6 +31,50 @@
   }
 
   const SL = () => IND.share_basis?.label || "成本占比";
+  // ---------- 国产化程度 ----------
+  const LV = {lead: ["国产主导", 6], self: ["基本自给", 5], part: ["部分自给", 4], low: ["自给率低", 3], import: ["依赖进口", 2], na: ["不涉及进口", 1]};
+  const LV_NONE = ["暂无统计", 0];
+  const lvOf = d => LV[d?.level] || LV_NONE;
+  const lvCls = d => d?.level || "none";
+  const hasDom = () => IND.chain.some(st => st.groups.some(g => g.segments.some(s => s.dom)));
+  const lvBadge = d => `<span class="lvb lv-${lvCls(d)}">${lvOf(d)[0]}${d?.qual ? '<i title="没有份额数字，按出处的定性描述判断">定性</i>' : ""}</span>`;
+  function domLine(s) {
+    const d = s.dom; if (!d) return s.localization?.t ? `<p class="loc">国产化：${esc(s.localization.t)}</p>` : "";
+    const nums = [d.rate && `<span data-tipt="${esc(d.rate.t)}">国内自给 <b class="num">${esc(d.rate.v)}</b></span>`,
+      d.glob && d.glob.v !== "暂无统计" && `<span data-tipt="${esc(d.glob.t)}">中国占全球 <b class="num">${esc(d.glob.v)}</b></span>`].filter(Boolean).join("");
+    return `<div class="dom">${lvBadge(d)}${nums || `<span class="note">${d.level === "na" ? "本地服务" : "暂无份额数据"}</span>`}</div>`;
+  }
+  const LV_RULE = "档位规则：<b>国产主导</b>＝国内基本自给，且中国企业（或中国产量）占全球一半以上；<b>基本自给</b>＝国内80%以上由国产满足，但全球份额不到一半；<b>部分自给</b>＝国产化率30%–80%；<b>自给率低</b>＝10%–30%；<b>依赖进口</b>＝不到10%。只有全球份额、没有国内自给率的环节，全球份额过半即算国产主导。标「定性」的没有份额数字，按出处的文字描述判断；查不到可靠数字的写「暂无统计」，不硬凑。";
+  function leadVs(s) {
+    const cn = s.companies.filter(c => c.leader).map(c => esc(COMP[c.id]?.name || c.id)).slice(0, 2).join("、") || '<span class="note">未认定</span>';
+    const ov = s.overseas.map(o => esc(COMP[o.id]?.name || o.id)).slice(0, 2).join("、") || '<span class="note">—</span>';
+    return `${cn}<span class="vs">vs</span>${ov}`;
+  }
+  let DSORT = null;
+  function renderDomTable() {
+    if (!hasDom()) return "";
+    let rows = [];
+    for (const st of IND.chain) for (const g of st.groups) for (const s of g.segments) rows.push({st, s});
+    const gv = r => { const v = r.s.dom?.glob?.v || ""; const m = v.match(/[\d.]+/); return m ? parseFloat(m[0]) : -1; };
+    if (DSORT === "lv") rows.sort((a, b) => lvOf(b.s.dom)[1] - lvOf(a.s.dom)[1] || gv(b) - gv(a));
+    if (DSORT === "lvr") rows.sort((a, b) => lvOf(a.s.dom)[1] - lvOf(b.s.dom)[1]);
+    if (DSORT === "gl") rows.sort((a, b) => gv(b) - gv(a));
+    const cnt = {}; rows.forEach(r => { const k = lvOf(r.s.dom)[0]; cnt[k] = (cnt[k] || 0) + 1; });
+    const sum = [...Object.values(LV), LV_NONE].filter(x => cnt[x[0]]).map(x => {
+      const k = Object.keys(LV).find(k => LV[k] === x) || "none";
+      return `<span class="lvb lv-${k}">${x[0]}</span><b class="num">${cnt[x[0]]}</b>`;
+    }).join("");
+    const arrow = k => DSORT === k ? " ▾" : (k === "lv" && DSORT === "lvr" ? " ▴" : "");
+    return `<div class="domt"><div class="dhd"><span class="dsum">${sum}</span><span class="note">共 ${rows.length} 个环节 · 点表头排序 · 点一行跳到产业链图里的环节</span></div>
+      <div class="tw"><table><thead><tr><th>环节</th><th class="srt" data-dsort="lv">国产化程度${arrow("lv")}</th><th>国内自给</th><th class="srt" data-dsort="gl">中国占全球${arrow("gl")}</th><th>主要卡点</th><th>国内龙头 vs 海外龙头</th></tr></thead><tbody>
+      ${rows.map(({st, s}) => { const d = s.dom || {};
+        return `<tr data-goseg="${esc(s.id)}"><td><span class="sdot ${st.color}"></span>${esc(s.name)}</td><td>${lvBadge(d)}</td>
+          <td class="num">${d.rate ? `${esc(d.rate.v)}${cites(d.rate.s)}` : '<span class="note">—</span>'}</td>
+          <td class="num">${d.glob && d.glob.v !== "暂无统计" ? `${esc(d.glob.v)}${cites(d.glob.s)}` : '<span class="note">—</span>'}</td>
+          <td class="ky">${d.key ? `${esc(d.key.t)}${cites(d.key.s)}` : `<span class="note">${esc(d.basis || "暂无可靠资料")}</span>`}</td>
+          <td class="lv2">${leadVs(s)}</td></tr>`; }).join("")}
+      </tbody></table></div><p class="rule">${LV_RULE}</p></div>`;
+  }
   function segBox(seg) {
     const has = seg.share && seg.share.v != null, sub = has && (seg.share.of || seg.share.in);
     const tipt = has ? esc((seg.share.note || "") + "｜" + (IND.sources[seg.share.s]?.org || "")) : "";
@@ -40,12 +84,12 @@
       : sub ? `<span class="share" data-tipt="${inTip}${tipt}"><span class="subtag">子项</span>${SL()} <b>${seg.share.v}%</b></span>`
       : `<span class="share" data-tipt="${tipt}">${SL()} <b>${seg.share.v}%</b></span>`;
     const bar = has ? `<div class="sbar${sub ? " sub" : ""}"><i style="width:${Math.min(100, seg.share.v)}%"></i></div>` : `<div style="height:6px"></div>`;
-    const loc = seg.localization?.t ? `<p class="loc">国产化：${esc(seg.localization.t)}</p>` : "";
+    const loc = domLine(seg);
     const leaders = seg.companies.filter(c => c.leader), rest = seg.companies.filter(c => !c.leader);
     const sorted = [...leaders, ...rest.filter(c => COMP[c.id]?.market === "A"), ...rest.filter(c => COMP[c.id]?.market !== "A")];
-    return `<div class="seg"><div class="st"><h4>${esc(seg.name)}</h4>${sh}</div>${bar}${loc}
+    return `<div class="seg" id="seg-${esc(seg.id)}"><div class="st"><h4>${esc(seg.name)}</h4>${sh}</div>${bar}${loc}
       <div class="cos">${sorted.map(chip).join("")}</div>
-      <button class="more" data-seg="${esc(seg.id)}">技术壁垒 · 海外龙头 · 差距 ›</button></div>`;
+      <button class="more" data-seg="${esc(seg.id)}">${seg.dom ? "国产化 · 卡点 · 海外龙头 ›" : "技术壁垒 · 海外龙头 · 差距 ›"}</button></div>`;
   }
 
   function segName(id) { const f = findSeg(id); return f ? f.s.name : id; }
@@ -132,6 +176,11 @@
     const ld = s.companies.filter(c => c.leader);
     open(`<div class="segd"><div class="ch"><h2>${esc(s.name)}</h2><span class="code">${esc(st.stage)}</span></div>
       ${s.share && s.share.v != null ? `<p><span class="lab">${s.share.of ? "占" + esc(segName(s.share.of)) : SL()}</span><b class="num">${s.share.v}%</b> <span class="note">${s.share.in ? esc("子项，已含在" + s.share.in.map(segName).join("、") + "里，不再相加。") : ""}${esc(s.share.note || "")}</span>${cites([s.share.s])}</p>` : ""}
+      ${s.dom ? `<div class="blk domd"><h3>国产化程度 ${lvBadge(s.dom)}</h3>
+        <p><span class="lab">国内自给</span>${s.dom.rate ? `<b class="num">${esc(s.dom.rate.v)}</b> <span class="note">${esc(s.dom.rate.t)}</span>${cites(s.dom.rate.s)}` : '<span class="note">暂无统计</span>'}</p>
+        <p><span class="lab">中国占全球</span>${s.dom.glob ? `<b class="num">${esc(s.dom.glob.v)}</b> <span class="note">${esc(s.dom.glob.t)}</span>${cites(s.dom.glob.s)}` : '<span class="note">暂无统计</span>'}</p>
+        <p><span class="lab">主要卡点</span>${s.dom.key ? `${esc(s.dom.key.t)}${cites(s.dom.key.s)}` : '<span class="note">暂无可靠资料</span>'}</p>
+        ${s.dom.basis ? `<p class="note">${esc(s.dom.basis)}</p>` : ""}</div>` : ""}
       <p><span class="lab">技术壁垒</span>${esc(s.barrier || "暂无")}</p>
       <p><span class="lab">国产化</span>${esc(s.localization?.t || "暂无可靠数据")}${cites(s.localization?.s)}</p>
       <p><span class="lab">与海外差距</span>${esc(s.gap?.t || "暂无可靠数据")}${cites(s.gap?.s)}</p>
@@ -199,8 +248,8 @@
         <span><button class="co" tabindex="-1"><span class="dot" style="color:var(--up)"></span>A股</button></span>
         <span><button class="co ext" tabindex="-1"><span class="dot"></span>非A股<span class="mk">港/美/日/未上市</span></button></span>
         <span><span class="lead">龙</span>龙头</span><span><span class="unv">待核</span>说法未核实</span></div></div></div>
-      <div class="tabs"><button data-view="chain" class="${VIEW === "chain" ? "on" : ""}">产业链图</button><button data-view="research" class="${VIEW === "research" ? "on" : ""}">行业研究</button></div>
-      <div id="view">${VIEW === "chain" ? renderChain() : renderResearch()}</div>`;
+      <div class="tabs"><button data-view="chain" class="${VIEW === "chain" ? "on" : ""}">产业链图</button>${hasDom() ? `<button data-view="dom" class="${VIEW === "dom" ? "on" : ""}">国产化总览</button>` : ""}<button data-view="research" class="${VIEW === "research" ? "on" : ""}">行业研究</button></div>
+      <div id="view">${VIEW === "chain" ? renderChain() : VIEW === "dom" ? renderDomTable() : renderResearch()}</div>`;
     if (VIEW === "chain") layoutChain();
   }
 
@@ -209,7 +258,9 @@
     if (t.closest("[data-close]")) return close();
     const co = t.closest("[data-co]"); if (co && !co.hasAttribute("tabindex")) return coModal(co.dataset.co);
     const sg = t.closest("[data-seg]"); if (sg) return segModal(sg.dataset.seg);
-    const v = t.closest("[data-view]"); if (v) { VIEW = v.dataset.view; history.replaceState(null, "", "#" + IND.id + (VIEW === "research" ? "/research" : "")); render(); }
+    const ds = t.closest("[data-dsort]"); if (ds) { const k = ds.dataset.dsort; DSORT = k === "lv" ? (DSORT === "lv" ? "lvr" : DSORT === "lvr" ? null : "lv") : (DSORT === k ? null : k); const y = scrollY; render(); scrollTo(0, y); return; }
+    const gs = t.closest("[data-goseg]"); if (gs && !t.closest("[data-src]")) { VIEW = "chain"; history.replaceState(null, "", "#" + IND.id); render(); const el = document.getElementById("seg-" + gs.dataset.goseg); if (el) { el.scrollIntoView({block: "center", behavior: "smooth"}); el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); } return; }
+    const v = t.closest("[data-view]"); if (v) { VIEW = v.dataset.view; history.replaceState(null, "", "#" + IND.id + (VIEW === "chain" ? "" : "/" + VIEW)); render(); }
     const c = t.closest("[data-src]"); if (c && !$("#modal").hidden) { e.preventDefault(); }
     else if (c && VIEW !== "research") { e.preventDefault(); VIEW = "research"; render(); setTimeout(() => document.getElementById("src-" + c.dataset.src)?.scrollIntoView({block: "center"}), 0); }
   });
@@ -326,7 +377,7 @@
       document.title = "行业产业链";
       renderHome(inds); scrollTo(0, 0); return;
     }
-    VIEW = sub === "research" ? "research" : "chain";
+    VIEW = sub === "research" || sub === "dom" ? sub : "chain";
     IND = await get(`data/industries/${cur.id}.json`);
     SRC_NO = {}; let n = 1; for (const k of Object.keys(IND.sources)) if (!IND.sources[k].unverified) SRC_NO[k] = n++;
     document.title = IND.name + " · 行业产业链";

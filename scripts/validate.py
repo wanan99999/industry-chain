@@ -124,6 +124,17 @@ for item in lst:
                             W(f"{tag} {w} 成本占比没写口径 note")
                 chk(sg.get("localization", {}).get("s", []), f"{w} 国产化", need=False)
                 chk(sg.get("gap", {}).get("s", []), f"{w} 差距", need=False)
+                dm = sg.get("dom")
+                if dm is not None:  # 国产化程度（新口径，逐行业补）
+                    if dm.get("level") not in ("lead", "self", "part", "low", "import", "na", None):
+                        E(f"{tag} {w} dom.level 只能是 lead/self/part/low/import/na/null")
+                    for k in ("rate", "glob", "key"):
+                        if dm.get(k):
+                            chk(dm[k].get("s"), f"{w} 国产化·{k}", need=k != "key" or dm[k].get("t") != "基本无卡点")
+                    if dm.get("level") in ("lead", "self", "part", "low", "import") and not (dm.get("rate") or dm.get("glob")):
+                        E(f"{tag} {w} 定了国产化档位却没有国产化率或全球份额")
+                    if not dm.get("level") and not dm.get("basis"):
+                        W(f"{tag} {w} 国产化暂无统计，但没写 basis 说明")
                 for o in sg.get("overseas", []):
                     if o.get("id") not in comp:
                         E(f"{tag} {w} 海外公司 {o.get('id')} 不在 companies.json")

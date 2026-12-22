@@ -168,3 +168,31 @@ table.t td{font-family:var(--mono)}
 .basis b{color:var(--ink)} .basis .note{display:block;margin-top:2px}
 .subtag{font-size:10px;color:var(--ink2);border:1px solid #b9c1cc;border-radius:3px;padding:0 3px;margin-right:4px}
 .sbar.sub i{opacity:.35;background:repeating-linear-gradient(45deg,currentColor 0 4px,transparent 4px 7px)}
+
+/* 国产化程度 */
+.lvb{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:700;padding:1px 8px;border-radius:10px;white-space:nowrap;line-height:1.6}
+.lvb i{font-style:normal;font-weight:500;font-size:10px;opacity:.8;border-left:1px solid currentColor;padding-left:4px;margin-left:2px}
+.lv-lead{background:#1f7a4d;color:#fff} .lv-self{background:#d6efe1;color:#1f6b45} .lv-part{background:#fbe9b7;color:#8a5a00}
+.lv-low{background:#fbd5bd;color:#a3440f} .lv-import{background:#c0392b;color:#fff} .lv-na{background:#eceff3;color:#6b7686}
+.lv-none{background:transparent;color:var(--mute);border:1px dashed #c3cad4}
+.dom{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:12px;color:var(--ink2);margin:0 0 8px}
+.dom b{color:var(--ink)}
+.domt{background:#fff;border:1px solid var(--line);border-radius:10px;margin:0 0 16px;padding:0 14px}
+.domt .dhd{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 0 6px}
+.dsum{display:inline-flex;align-items:center;gap:4px 6px;flex-wrap:wrap} .dsum b{margin-right:6px;font-size:13px}
+.domt .tw{overflow-x:auto}
+.domt table{border-collapse:collapse;width:100%;font-size:13px}
+.domt th{color:var(--mute);font-weight:500;font-size:12px;text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.domt th.srt{cursor:pointer;color:var(--up)} .domt th.srt:hover{text-decoration:underline}
+.domt td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.domt td:first-child{white-space:nowrap;font-weight:500}
+.domt td.num{white-space:nowrap}
+.domt td.ky{min-width:260px;color:var(--ink2)} .domt td.lv2{min-width:170px}
+.domt tbody tr{cursor:pointer} .domt tbody tr:hover{background:#f7f9fb}
+.domt .vs{color:var(--mute);font-size:11px;margin:0 6px}
+.domt .rule{font-size:12px;color:var(--ink2);margin:10px 0 12px;line-height:1.7} .domt .rule b{color:var(--ink)}
+.sdot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:7px;vertical-align:1px}
+.sdot.blue{background:var(--up)} .sdot.orange{background:var(--mid)} .sdot.teal{background:var(--down)}
+.domd{background:#f8fafb;border-radius:8px;padding:8px 12px} .domd h3{display:flex;align-items:center;gap:8px}
+.seg.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,40%{border-color:var(--ink);box-shadow:0 0 0 3px rgba(29,36,48,.15)}100%{border-color:transparent;box-shadow:none}}
