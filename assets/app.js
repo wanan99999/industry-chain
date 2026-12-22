@@ -66,7 +66,7 @@
     }).join("");
     const arrow = k => DSORT === k ? " ▾" : (k === "lv" && DSORT === "lvr" ? " ▴" : "");
     return `<div class="domt"><div class="dhd"><span class="dsum">${sum}</span><span class="note">共 ${rows.length} 个环节 · 点表头排序 · 点一行跳到产业链图里的环节</span></div>
-      <div class="tw"><table><thead><tr><th>环节</th><th class="srt" data-dsort="lv">国产化程度${arrow("lv")}</th><th>国内自给</th><th class="srt" data-dsort="gl">中国占全球${arrow("gl")}</th><th>主要卡点</th><th>国内龙头 vs 海外龙头</th></tr></thead><tbody>
+      <div class="tw"><table><thead><tr><th>环节</th><th class="srt" data-dsort="lv">国产化程度${arrow("lv")}</th><th>国内自给</th><th class="srt" data-dsort="gl">中国占全球${arrow("gl")}</th><th>卡点 / 补充说明</th><th>国内龙头 vs 海外龙头</th></tr></thead><tbody>
       ${rows.map(({st, s}) => { const d = s.dom || {};
         return `<tr data-goseg="${esc(s.id)}"><td><span class="sdot ${st.color}"></span>${esc(s.name)}</td><td>${lvBadge(d)}</td>
           <td class="num">${d.rate ? `${esc(d.rate.v)}${cites(d.rate.s)}` : '<span class="note">—</span>'}</td>
@@ -179,7 +179,7 @@
       ${s.dom ? `<div class="blk domd"><h3>国产化程度 ${lvBadge(s.dom)}</h3>
         <p><span class="lab">国内自给</span>${s.dom.rate ? `<b class="num">${esc(s.dom.rate.v)}</b> <span class="note">${esc(s.dom.rate.t)}</span>${cites(s.dom.rate.s)}` : '<span class="note">暂无统计</span>'}</p>
         <p><span class="lab">中国占全球</span>${s.dom.glob ? `<b class="num">${esc(s.dom.glob.v)}</b> <span class="note">${esc(s.dom.glob.t)}</span>${cites(s.dom.glob.s)}` : '<span class="note">暂无统计</span>'}</p>
-        <p><span class="lab">主要卡点</span>${s.dom.key ? `${esc(s.dom.key.t)}${cites(s.dom.key.s)}` : '<span class="note">暂无可靠资料</span>'}</p>
+        <p><span class="lab">卡点 / 补充说明</span>${s.dom.key ? `${esc(s.dom.key.t)}${cites(s.dom.key.s)}` : '<span class="note">暂无可靠资料</span>'}</p>
         ${s.dom.basis ? `<p class="note">${esc(s.dom.basis)}</p>` : ""}</div>` : ""}
       <p><span class="lab">技术壁垒</span>${esc(s.barrier || "暂无")}</p>
       <p><span class="lab">国产化</span>${esc(s.localization?.t || "暂无可靠数据")}${cites(s.localization?.s)}</p>
