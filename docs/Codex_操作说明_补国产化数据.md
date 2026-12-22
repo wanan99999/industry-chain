@@ -9,12 +9,12 @@
 
 ## 要改的文件（建议按这个顺序做，做完一个就跑一次校验）
 1. `data/industries/solid-state-battery.json`（固态电池，15 个环节）
-2. `data/industries/ic-design.json`（半导体·IC 设计）
+2. `data/industries/ic-design.json`（半导体·IC 设计，17 个环节）
 3. `data/industries/humanoid-robot.json`（人形机器人，26 个环节）
 4. `data/industries/low-altitude-economy.json`（低空经济，19 个环节）
 5. `data/industries/controlled-fusion.json`（可控核聚变，13 个环节）
 6. `data/industries/ice-snow-economy.json`（冰雪经济，8 个环节）
-7. `data/industries/guzi-economy.json`（谷子经济）
+7. `data/industries/guzi-economy.json`（谷子经济，11 个环节）
 
 ## 字段格式
 每个环节（`chain → groups → segments` 里的每一项）加一个 `dom` 对象：
