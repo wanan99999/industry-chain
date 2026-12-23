@@ -3083,5 +3083,377 @@
  "x-zhaoxin": {
   "name": "兆芯",
   "market": "PRIVATE"
+ },
+ "000831": {
+  "name": "中国稀土",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600392": {
+  "name": "盛和资源",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-mpmaterials": {
+  "name": "MP Materials",
+  "market": "US"
+ },
+ "600010": {
+  "name": "包钢股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600111": {
+  "name": "北方稀土",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-lynas": {
+  "name": "Lynas Malaysia Sdn Bhd",
+  "market": "PRIVATE"
+ },
+ "600259": {
+  "name": "中稀有色",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600206": {
+  "name": "有研新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300748": {
+  "name": "金力永磁",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603072": {
+  "name": "天和磁材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300224": {
+  "name": "正海磁材",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600366": {
+  "name": "宁波韵升",
+  "market": "A",
+  "ex": "SH"
+ },
+ "000795": {
+  "name": "英洛华",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "601609": {
+  "name": "金田股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688077": {
+  "name": "大地熊",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002645": {
+  "name": "华宏科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002057": {
+  "name": "中钢天源",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-shinetsu": {
+  "name": "信越化学",
+  "market": "JP"
+ },
+ "x-proterial": {
+  "name": "Proterial（原日立金属）",
+  "market": "PRIVATE"
+ },
+ "x-vac": {
+  "name": "VAC",
+  "market": "EU"
+ },
+ "x-neoperf": {
+  "name": "NPM Narva OÜ（Neo）",
+  "market": "PRIVATE"
+ },
+ "300127": {
+  "name": "银河磁体",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301141": {
+  "name": "中科磁业",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "920807": {
+  "name": "奔朗新材",
+  "market": "A",
+  "ex": "BJ"
+ },
+ "688280": {
+  "name": "精进电动",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688162": {
+  "name": "巨一科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300484": {
+  "name": "蓝海华腾",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "920505": {
+  "name": "九菱科技",
+  "market": "A",
+  "ex": "BJ"
+ },
+ "600549": {
+  "name": "厦门钨业",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002202": {
+  "name": "金风科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002025": {
+  "name": "航天电器",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600416": {
+  "name": "湘电股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002730": {
+  "name": "电光科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301323": {
+  "name": "新莱福",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300418": {
+  "name": "昆仑万维",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-kuaishou": {
+  "name": "快手",
+  "market": "HK"
+ },
+ "300413": {
+  "name": "芒果超媒",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300624": {
+  "name": "万兴科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002558": {
+  "name": "巨人网络",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-openai": {
+  "name": "OpenAI",
+  "market": "PRIVATE"
+ },
+ "000681": {
+  "name": "视觉中国",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603721": {
+  "name": "中广天择",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300182": {
+  "name": "捷成股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300133": {
+  "name": "华策影视",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300113": {
+  "name": "顺网科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600986": {
+  "name": "浙文互联",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-runway": {
+  "name": "Runway",
+  "market": "PRIVATE"
+ },
+ "300781": {
+  "name": "因赛集团",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002400": {
+  "name": "省广集团",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300063": {
+  "name": "天龙集团",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301171": {
+  "name": "易点天下",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600556": {
+  "name": "天下秀",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300071": {
+  "name": "福石控股",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-adobe": {
+  "name": "Adobe",
+  "market": "US"
+ },
+ "002803": {
+  "name": "吉宏股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-midjourney": {
+  "name": "Midjourney",
+  "market": "PRIVATE"
+ },
+ "002354": {
+  "name": "天娱数科",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002995": {
+  "name": "天地在线",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002555": {
+  "name": "三七互娱",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002602": {
+  "name": "世纪华通",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002174": {
+  "name": "游族网络",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300494": {
+  "name": "盛天网络",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300364": {
+  "name": "中文在线",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300058": {
+  "name": "蓝色光标",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002131": {
+  "name": "利欧股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002027": {
+  "name": "分众传媒",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300785": {
+  "name": "值得买",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002315": {
+  "name": "焦点科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600415": {
+  "name": "小商品城",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600228": {
+  "name": "返利科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300592": {
+  "name": "华凯易佰",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688365": {
+  "name": "光云科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300792": {
+  "name": "壹网壹创",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "003010": {
+  "name": "若羽臣",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002291": {
+  "name": "遥望科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-weimob": {
+  "name": "微盟集团",
+  "market": "HK"
+ },
+ "x-youzan": {
+  "name": "中国有赞",
+  "market": "HK"
  }
 }

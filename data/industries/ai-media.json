@@ -1,0 +1,1788 @@
+{
+  "id": "ai-media",
+  "name": "AI传媒",
+  "updated": "2026-12-21",
+  "status": "公开资料核实版",
+  "tagline": "从版权授权到视频生成、投放和交易，按已经披露的产品与业务区分工具商和使用方。",
+  "sources": {
+    "S1": {
+      "org": "快手",
+      "title": "2025年第四季度及全年业绩",
+      "date": "2026-03-25",
+      "url": "https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-fourth-quarter-and-full-year-2025/"
+    },
+    "S2": {
+      "org": "快手",
+      "title": "2026年第一季度业绩",
+      "date": "2026-05-27",
+      "url": "https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-first-quarter-2026-unaudited"
+    },
+    "S3": {
+      "org": "快手",
+      "title": "2026年第二季度及中期业绩",
+      "date": "2026-08-19",
+      "url": "https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-second-quarter-and-interim-2026"
+    },
+    "S4": {
+      "org": "新京报",
+      "title": "可灵约70%的收入来自海外市场",
+      "date": "2026-05-14",
+      "url": "https://m.bjnews.com.cn/detail/1778729514129102.html"
+    },
+    "S5": {
+      "org": "每日经济新闻",
+      "title": "透视可灵AI经营数据",
+      "date": "2026-08-25",
+      "url": "https://www.nbd.com.cn/articles/2026-08-25/4555736.html"
+    },
+    "S6": {
+      "org": "字节跳动Seed",
+      "title": "Seedance2.0正式发布",
+      "date": "2026-02-12",
+      "url": "https://seed.bytedance.com/zh/blog/official-launch-of-seedance-2-0?view_from=content_recommend"
+    },
+    "S7": {
+      "org": "中广天择",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225119803.PDF#page=4"
+    },
+    "S8": {
+      "org": "腾讯控股",
+      "title": "2025年年度报告",
+      "date": "2026-04-09",
+      "url": "https://static.www.tencent.com/uploads/2026/04/09/5c38a9ec3c5695da42c1534d63e4be0b.pdf#page=6"
+    },
+    "S9": {
+      "org": "阿里巴巴",
+      "title": "截至2026年6月底季度业绩",
+      "date": "2026-08-20",
+      "url": "https://data.alibabagroup.com/ecms-files/1532295521/5cccb1ec-b191-40c3-b1f9-c4a66514598c/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E9%9B%86%E5%9B%A2%E5%85%AC%E5%B8%832026%E5%B9%B46%E6%9C%88%E4%BB%BD%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9.pdf#page=2"
+    },
+    "S10": {
+      "org": "网易",
+      "title": "2023年年度报告·智能NPC",
+      "date": "2024-04-25",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042503348_c.pdf#page=169"
+    },
+    "S11": {
+      "org": "微盟集团",
+      "title": "2025年年度报告",
+      "date": "2026-04-17",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041701548_c.pdf#page=8"
+    },
+    "S12": {
+      "org": "中国有赞",
+      "title": "2024年年度报告",
+      "date": "2025-04-30",
+      "url": "https://www.hkexnews.hk/listedco/listconews/gem/2025/0430/2025043000189.pdf#page=15"
+    },
+    "S13": {
+      "org": "阅文集团",
+      "title": "2025年年度报告",
+      "date": "2026-04-23",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042300390.pdf#page=11"
+    },
+    "S14": {
+      "org": "亚马逊",
+      "title": "2025年第三季度业绩",
+      "date": "2025-10-30",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+    },
+    "S15": {
+      "org": "OpenAI",
+      "title": "Sora2发布及后续停用说明",
+      "date": "2025-09-30",
+      "url": "https://openai.com/index/sora-2/?swcfpc=1"
+    },
+    "S16": {
+      "org": "Google",
+      "title": "Flow与Veo影视制作工具",
+      "date": "2025-05-20",
+      "url": "https://blog.google/innovation-and-ai/products/google-flow-veo-ai-filmmaking-tool/"
+    },
+    "S17": {
+      "org": "Runway",
+      "title": "教育课程资料·Gen-4",
+      "date": "2025-12",
+      "url": "https://runwayml.com/assets/runway-education-curriculum-packet-dec-2025.pdf#page=2"
+    },
+    "S18": {
+      "org": "TechCrunch",
+      "title": "Midjourney推出V7图像模型",
+      "date": "2025-04-03",
+      "url": "https://techcrunch.com/2025/04/03/midjourney-releases-its-first-new-ai-image-model-in-nearly-a-year/?_bhlid=26bb2e59f6efca3a93266af495869a54c9ea438c&trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    "S19": {
+      "org": "Adobe",
+      "title": "Firefly视频模型与编辑工具",
+      "date": "2025-02-12",
+      "url": "https://blog.adobe.com/en/publish/2025/02/12/meet-firefly-video-model-ai-powered-creation-with-unparalleled-creative-control?trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    "S20": {
+      "org": "返利科技",
+      "title": "2025年年度报告摘要",
+      "date": "2026-04-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225119904.PDF#page=3"
+    },
+    "S21": {
+      "org": "昆仑万维",
+      "title": "2025年年度报告",
+      "date": "2026-04-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225169723.PDF"
+    },
+    "S22": {
+      "org": "芒果超媒",
+      "title": "2025年年度报告",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178669.PDF"
+    },
+    "S23": {
+      "org": "万兴科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225211130.PDF"
+    },
+    "S24": {
+      "org": "巨人网络",
+      "title": "2025年年度报告",
+      "date": "2026-04-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225190389.PDF"
+    },
+    "S25": {
+      "org": "视觉中国",
+      "title": "2025年年度报告",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063093.PDF"
+    },
+    "S26": {
+      "org": "华策影视",
+      "title": "2025年年度报告",
+      "date": "2026-04-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225153343.PDF"
+    },
+    "S27": {
+      "org": "捷成股份",
+      "title": "2025年年度报告",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225193370.PDF"
+    },
+    "S28": {
+      "org": "顺网科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-22",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225140350.PDF"
+    },
+    "S29": {
+      "org": "浙文互联",
+      "title": "2025年年度报告",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064065.PDF"
+    },
+    "S30": {
+      "org": "因赛集团",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225248564.PDF"
+    },
+    "S31": {
+      "org": "天龙集团",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225230824.PDF"
+    },
+    "S32": {
+      "org": "易点天下",
+      "title": "2025年年度报告",
+      "date": "2026-03-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-25/1225029140.PDF"
+    },
+    "S33": {
+      "org": "省广集团",
+      "title": "2025年年度报告",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225052681.PDF"
+    },
+    "S34": {
+      "org": "天下秀",
+      "title": "2025年年度报告",
+      "date": "2026-04-10",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225090890.PDF"
+    },
+    "S35": {
+      "org": "福石控股",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242787.PDF"
+    },
+    "S36": {
+      "org": "吉宏股份",
+      "title": "2025年年度报告",
+      "date": "2026-04-01",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-01/1225066431.PDF"
+    },
+    "S37": {
+      "org": "天娱数科",
+      "title": "2025年年度报告",
+      "date": "2026-04-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225128616.PDF"
+    },
+    "S38": {
+      "org": "天地在线",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225240374.PDF"
+    },
+    "S39": {
+      "org": "三七互娱",
+      "title": "2025年年度报告",
+      "date": "2026-04-17",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225109788.PDF"
+    },
+    "S40": {
+      "org": "世纪华通",
+      "title": "2025年年度报告",
+      "date": "2026-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225261915.PDF"
+    },
+    "S41": {
+      "org": "完美世界",
+      "title": "2025年年度报告",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225207318.PDF"
+    },
+    "S42": {
+      "org": "游族网络",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225235207.PDF"
+    },
+    "S43": {
+      "org": "吉比特",
+      "title": "2025年年度报告",
+      "date": "2026-03-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225034641.PDF"
+    },
+    "S44": {
+      "org": "汤姆猫",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225242510.PDF"
+    },
+    "S45": {
+      "org": "恺英网络",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225225838.PDF"
+    },
+    "S46": {
+      "org": "盛天网络",
+      "title": "2025年年度报告",
+      "date": "2026-04-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225167347.PDF"
+    },
+    "S47": {
+      "org": "中文在线",
+      "title": "2025年年度报告",
+      "date": "2026-04-23",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225157276.PDF"
+    },
+    "S48": {
+      "org": "蓝色光标",
+      "title": "2025年年度报告",
+      "date": "2026-04-16",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-16/1225107656.PDF"
+    },
+    "S49": {
+      "org": "分众传媒",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225251512.PDF"
+    },
+    "S50": {
+      "org": "利欧股份",
+      "title": "2025年年度报告",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225229135.PDF"
+    },
+    "S51": {
+      "org": "值得买",
+      "title": "2025年年度报告",
+      "date": "2026-04-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225162409.PDF"
+    },
+    "S52": {
+      "org": "焦点科技",
+      "title": "2025年年度报告",
+      "date": "2026-03-20",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225018374.PDF"
+    },
+    "S53": {
+      "org": "小商品城",
+      "title": "2025年年度报告",
+      "date": "2026-04-09",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225085392.PDF"
+    },
+    "S54": {
+      "org": "华凯易佰",
+      "title": "2025年年度报告",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225175764.PDF"
+    },
+    "S55": {
+      "org": "光云科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225193734.PDF"
+    },
+    "S56": {
+      "org": "壹网壹创",
+      "title": "2025年年度报告",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225058027.PDF"
+    },
+    "S57": {
+      "org": "若羽臣",
+      "title": "2025年年度报告",
+      "date": "2026-03-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-25/1225028260.PDF"
+    },
+    "S58": {
+      "org": "遥望科技",
+      "title": "2025年年度报告",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225203852.PDF"
+    }
+  },
+  "research": [
+    {
+      "key": "define",
+      "title": "1 行业是什么",
+      "points": [
+        {
+          "t": "AI传媒覆盖从素材生成、编辑到内容发行的过程。万兴向创作者提供工具，中文在线同时制作和运营内容。",
+          "s": [
+            "S23",
+            "S47"
+          ]
+        },
+        {
+          "t": "游戏里的AI可以用于自动化测试，也可以驱动游戏角色。两者对应研发效率和玩家体验两种不同的评价指标。",
+          "s": [
+            "S40",
+            "S10"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chain",
+      "title": "2 产业链与占比",
+      "points": [
+        {
+          "t": "上游将版权素材整理为训练数据，并提供模型推理与影视渲染所需的算力。",
+          "s": [
+            "S25",
+            "S7",
+            "S28"
+          ]
+        },
+        {
+          "t": "中游制作广告素材，下游决定向谁展示。同一笔营销预算会流经多个环节，用平台交易额和服务收入相加会重复计算。",
+          "s": [
+            "S32",
+            "S8",
+            "S48"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "size",
+      "title": "3 市场规模",
+      "points": [
+        {
+          "t": "返利科技年报摘要引用的全国数据显示，截至2025年12月生成式人工智能用户规模为6.02亿人。该数包括传媒以外的用途。",
+          "s": [
+            "S20"
+          ]
+        },
+        {
+          "t": "可灵2026年一、二季度收入分别超过6.5亿元和8.5亿元。图示为公告中的门槛数，不能据此精算环比，也不能外推全行业规模。",
+          "s": [
+            "S2",
+            "S3"
+          ]
+        }
+      ],
+      "chart": {
+        "title": "可灵季度收入超过的门槛值（亿元，非精确收入）",
+        "type": "bar",
+        "s": "S5",
+        "x": [
+          "2026年一季度",
+          "2026年二季度"
+        ],
+        "y": [
+          6.5,
+          8.5
+        ]
+      }
+    },
+    {
+      "key": "compete",
+      "title": "4 竞争格局",
+      "points": [
+        {
+          "t": "昆仑万维在2025年报中称SkyReels-V4在ArtificialAnalysis多项评测中排名全球第一。这里仅采用公司对该版本的表述。",
+          "s": [
+            "S21"
+          ]
+        },
+        {
+          "t": "可灵以企业接口和创作者服务拓展海外市场。字节跳动把Seedance2.0接入即梦，允许创作者用多类参考素材控制画面。",
+          "s": [
+            "S4",
+            "S6"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "barrier",
+      "title": "5 技术壁垒与国产化",
+      "points": [
+        {
+          "t": "数据库要区分可播放、可用于训练和可授权第三方的内容。自有剧本与镜头资料可用于内部模型，但对外授权仍需单独核验。",
+          "s": [
+            "S7",
+            "S26"
+          ]
+        },
+        {
+          "t": "万兴披露的是调用次数，可灵披露了海外收入在自身收入中的比重。两个指标都无法换算成国产工具的全球份额。",
+          "s": [
+            "S23",
+            "S4"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "overseas",
+      "title": "6 海外布局与差距",
+      "points": [
+        {
+          "t": "Google将Veo接入Flow，Runway以Gen-4支持角色一致性。OpenAI曾以Sora2生成同步音效，原发布页已注明产品停用。",
+          "s": [
+            "S16",
+            "S17",
+            "S15"
+          ]
+        },
+        {
+          "t": "Midjourney的V7聚焦图片。Adobe把视频生成接入Premiere。比较万兴等国内产品时，宜逐项测试素材可控性、返工次数和编辑兼容性。",
+          "s": [
+            "S18",
+            "S19",
+            "S23"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "drivers",
+      "title": "7 需求与风险",
+      "points": [
+        {
+          "t": "同一IP能衍生多语种网文、漫剧和短剧。翻译量和上架量扩大后，还要看读者付费是否覆盖制作和推广成本。",
+          "s": [
+            "S13",
+            "S47"
+          ]
+        },
+        {
+          "t": "购物助手更接近下单环节，但高购买意愿的用户也可能更常使用助手，不能把两组购买率的差值都归功于AI。",
+          "s": [
+            "S14",
+            "S9"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "track",
+      "title": "8 跟踪指标",
+      "points": [
+        {
+          "t": "视频工具跟踪单季确认收入、付费用户及海外收入结构。年化收入运行率另记，避免当作已确认年收入。",
+          "s": [
+            "S3",
+            "S2",
+            "S4"
+          ]
+        },
+        {
+          "t": "影视跟踪上线作品与平台流水，广告跟踪智能投放覆盖和客户续费。传统内容与AI内容合并披露时保留原口径。",
+          "s": [
+            "S26",
+            "S21",
+            "S8"
+          ]
+        }
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "stage": "上游",
+      "color": "blue",
+      "groups": [
+        {
+          "name": "模型与数据",
+          "segments": [
+            {
+              "id": "model",
+              "name": "通用与多模态模型",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "跨镜头人物一致性与声画同步需要分任务测试。",
+              "localization": {
+                "t": "昆仑万维年报称SkyReels-V4在ArtificialAnalysis多项评测居全球首位。",
+                "s": [
+                  "S21",
+                  "S6",
+                  "S16",
+                  "S15",
+                  "S8"
+                ]
+              },
+              "gap": {
+                "t": "Google把Veo接入Flow，OpenAI曾推出同步对白的Sora2。评测排名无法说明剪辑工作流的差距。",
+                "s": [
+                  "S21",
+                  "S6",
+                  "S16",
+                  "S15",
+                  "S8"
+                ]
+              },
+              "dom": {
+                "level": null,
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "年报未在该段披露完整榜单和分项成绩，模型排名只作特定版本表现参考。",
+                  "s": [
+                    "S21",
+                    "S6",
+                    "S16",
+                    "S15",
+                    "S8"
+                  ]
+                },
+                "basis": "暂无统计，缺少通用与多模态模型的同口径自给率或全球产量份额。",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "300418",
+                  "s": [
+                    "S21"
+                  ],
+                  "desc": "自研视频模型SkyReels-V4和音乐模型MurekaV8，覆盖视听内容生成。"
+                },
+                {
+                  "id": "x-kuaishou",
+                  "s": [
+                    "S1"
+                  ],
+                  "desc": "可灵是快手披露的多模态视频生成模型。"
+                },
+                {
+                  "id": "x-bytedance",
+                  "s": [
+                    "S6"
+                  ],
+                  "desc": "Seedance2.0支持文字、图片、音频和视频四类输入。"
+                },
+                {
+                  "id": "x-tencent",
+                  "s": [
+                    "S8"
+                  ],
+                  "desc": "发展混元语言模型并推出元宝等AI产品。"
+                },
+                {
+                  "id": "300413",
+                  "s": [
+                    "S22"
+                  ],
+                  "desc": "芒果大模型基于自有视听语料，服务节目内容生产。"
+                },
+                {
+                  "id": "300624",
+                  "s": [
+                    "S23"
+                  ],
+                  "desc": "发布万兴天幕2.0，提供音视频生成能力。"
+                },
+                {
+                  "id": "002558",
+                  "s": [
+                    "S24"
+                  ],
+                  "desc": "千影系列从有声游戏视频生成扩展至音乐。"
+                }
+              ],
+              "overseas": [
+                {
+                  "id": "x-openai",
+                  "s": [
+                    "S15"
+                  ],
+                  "t": "Sora2曾支持同步对话和音效，官方页面注明产品自2026年4月26日起停止提供。"
+                },
+                {
+                  "id": "x-google",
+                  "s": [
+                    "S16"
+                  ],
+                  "t": "Google推出以Veo为核心的Flow影视制作工具。"
+                }
+              ]
+            },
+            {
+              "id": "corpus",
+              "name": "视频与图片语料版权库",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "版权链条、训练授权范围与元数据质量影响语料能否交付。",
+              "localization": {
+                "t": "视觉中国披露超过7亿条可用于模型训练的多模态内容。",
+                "s": [
+                  "S7",
+                  "S25",
+                  "S26"
+                ]
+              },
+              "gap": {
+                "t": "海外使用还需逐项确认地域与授权用途，素材数量不能代表可出售的海外权利。",
+                "s": [
+                  "S7",
+                  "S25",
+                  "S26"
+                ]
+              },
+              "dom": {
+                "level": null,
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "中广天择披露40万小时4K视频与200万小时高保真音频，时长与素材条数不能相加。",
+                  "s": [
+                    "S7",
+                    "S25",
+                    "S26"
+                  ]
+                },
+                "basis": "暂无统计，缺少视频与图片语料版权库的同口径自给率或全球产量份额。",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "000681",
+                  "s": [
+                    "S25"
+                  ],
+                  "desc": "提供可用于AI模型训练的图片、音视频和3D模型等合规数据。"
+                },
+                {
+                  "id": "603721",
+                  "s": [
+                    "S7"
+                  ],
+                  "desc": "运营中国V链，建设音视频算法训练库并已与多家模型公司合作。"
+                },
+                {
+                  "id": "300182",
+                  "s": [
+                    "S27"
+                  ],
+                  "desc": "以向量数据库连接立画、灵犀和ChatPV等自研创作平台。"
+                },
+                {
+                  "id": "300133",
+                  "s": [
+                    "S26"
+                  ],
+                  "desc": "保留剧本、人物和镜头等自研训练语料，已制作AI毛毡动态漫。"
+                }
+              ],
+              "overseas": []
+            },
+            {
+              "id": "compute",
+              "name": "算力租赁与影视渲染",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "资源调度要匹配实时推理和离线渲染的不同负载。",
+              "localization": {
+                "t": "顺网提供影视渲染资源，华策已开展算力服务。",
+                "s": [
+                  "S28",
+                  "S26",
+                  "S29"
+                ]
+              },
+              "gap": {
+                "t": "尚无统一的境内外每分钟成片算力费用对比。",
+                "s": [
+                  "S28",
+                  "S26",
+                  "S29"
+                ]
+              },
+              "dom": {
+                "level": null,
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "华策影视2025年末披露智算规模8000P，规模无法换算为传媒专用算力或实际利用率。",
+                  "s": [
+                    "S28",
+                    "S26",
+                    "S29"
+                  ]
+                },
+                "basis": "暂无统计，缺少算力租赁与影视渲染的同口径自给率或全球产量份额。",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "300113",
+                  "s": [
+                    "S28"
+                  ],
+                  "desc": "自研多模态智能体引擎，算力平台支持模型推理和影视渲染。"
+                },
+                {
+                  "id": "300133",
+                  "s": [
+                    "S26"
+                  ],
+                  "desc": "结合AI影视制作开展算力服务，2025年算力业务收入约1.26亿元。"
+                },
+                {
+                  "id": "600986",
+                  "s": [
+                    "S29"
+                  ],
+                  "desc": "提供算力交付、租赁及调度，自研好奇系列营销工具已进入商业化阶段。"
+                }
+              ],
+              "overseas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "中游",
+      "color": "orange",
+      "groups": [
+        {
+          "name": "AIGC工具与平台",
+          "segments": [
+            {
+              "id": "video",
+              "name": "视频生成工具",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "生成结果需在动作、人物、声音和镜头间保持连续。",
+              "localization": {
+                "t": "据新京报2026年5月报道，可灵约70%收入来自海外，已为3万家企业提供接口服务。",
+                "s": [
+                  "S3",
+                  "S4",
+                  "S6",
+                  "S17"
+                ]
+              },
+              "gap": {
+                "t": "Runway强调参考图的角色一致性，即梦支持多模态参考，缺少统一的成片返工率比较。",
+                "s": [
+                  "S3",
+                  "S4",
+                  "S6",
+                  "S17"
+                ]
+              },
+              "dom": {
+                "level": null,
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "海外收入占可灵自身收入的比例无法作为中国占全球的份额。",
+                  "s": [
+                    "S3",
+                    "S4",
+                    "S6",
+                    "S17"
+                  ]
+                },
+                "basis": "暂无统计，缺少视频生成工具的同口径自给率或全球产量份额。",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "x-kuaishou",
+                  "s": [
+                    "S3"
+                  ],
+                  "desc": "2026年第二季度可灵收入超过8.5亿元，同比增长超过200%。"
+                },
+                {
+                  "id": "x-bytedance",
+                  "s": [
+                    "S6"
+                  ],
+                  "desc": "即梦AI上线Seedance2.0，可用图片、视频与音频参考生成视频。"
+                },
+                {
+                  "id": "300418",
+                  "s": [
+                    "S21"
+                  ],
+                  "desc": "天工产品体系覆盖视频生成模型与创作应用。"
+                },
+                {
+                  "id": "300624",
+                  "s": [
+                    "S23"
+                  ],
+                  "desc": "天幕提供移动端应用、网页创作广场和接口服务。"
+                },
+                {
+                  "id": "300182",
+                  "s": [
+                    "S27"
+                  ],
+                  "desc": "通过立画等平台把素材检索、参考调用与内容生成串联起来。"
+                }
+              ],
+              "overseas": [
+                {
+                  "id": "x-runway",
+                  "s": [
+                    "S17"
+                  ],
+                  "t": "Gen-4提供图生视频和角色一致性控制。"
+                },
+                {
+                  "id": "x-google",
+                  "s": [
+                    "S16"
+                  ],
+                  "t": "Flow结合Veo等生成模型用于镜头创作。"
+                }
+              ]
+            },
+            {
+              "id": "creative",
+              "name": "营销素材生成",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "素材需要适应不同语言、产品约束和渠道规格。",
+              "localization": {
+                "t": "国内产品覆盖策略、文案、视频与广告本地化。",
+                "s": [
+                  "S30",
+                  "S31",
+                  "S32",
+                  "S19"
+                ]
+              },
+              "gap": {
+                "t": "Adobe将生成能力接入专业编辑软件，国内营销工具强调多渠道投放前的批量制作。",
+                "s": [
+                  "S30",
+                  "S31",
+                  "S32",
+                  "S19"
+                ]
+              },
+              "dom": {
+                "level": null,
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "广告素材产量要与实际采用率及投放效果分开记录。",
+                  "s": [
+                    "S30",
+                    "S31",
+                    "S32",
+                    "S19"
+                  ]
+                },
+                "basis": "暂无统计，缺少营销素材生成的同口径自给率或全球产量份额。",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "300781",
+                  "s": [
+                    "S30"
+                  ],
+                  "desc": "因赛AI覆盖策略创意及内容生产，已为腾讯游戏等客户提供营销服务。"
+                },
+                {
+                  "id": "002400",
+                  "s": [
+                    "S33"
+                  ],
+                  "desc": "灵犀AI结合开源大模型与自研算法，面向集团营销工作。"
+                },
+                {
+                  "id": "300063",
+                  "s": [
+                    "S31"
+                  ],
+                  "desc": "天龙AIGC引擎用于自动化内容生产，服务多个汽车品牌。"
+                },
+                {
+                  "id": "301171",
+                  "s": [
+                    "S32"
+                  ],
+                  "desc": "KreadoAI批量生成多语种视频和本地化创意素材。"
+                },
+                {
+                  "id": "600556",
+                  "s": [
+                    "S34"
+                  ],
+                  "desc": "以灵感岛为创作者提供大模型辅助内容创作工具。"
+                },
+                {
+                  "id": "600986",
+                  "s": [
+                    "S29"
+                  ],
+                  "desc": "推出好奇系列营销AIGC工具，已进入商业化阶段。"
+                },
+                {
+                  "id": "300071",
+                  "s": [
+                    "S35"
+                  ],
+                  "desc": "推出整合多模态创作工具和AI策略引擎的营销方案。"
+                }
+              ],
+              "overseas": [
+                {
+                  "id": "x-adobe",
+                  "s": [
+                    "S19"
+                  ],
+                  "t": "Firefly视频能力与Premiere等软件衔接。"
+                }
+              ]
+            },
+            {
+              "id": "edit",
+              "name": "AI剪辑与创作软件",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "生成、时间线编辑和多语言口型适配需要在同一项目中协作。",
+              "localization": {
+                "t": "万兴科技2025年AI服务器调用量超过13亿次，同比增长超过140%。",
+                "s": [
+                  "S23",
+                  "S27",
+                  "S19"
+                ]
+              },
+              "gap": {
+                "t": "Adobe把生成能力嵌入Premiere，比较软件竞争力还需看专业流程兼容和用户留存。",
+                "s": [
+                  "S23",
+                  "S27",
+                  "S19"
+                ]
+              },
+              "dom": {
+                "level": null,
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "调用量可以包含同一用户的多次重试，不能代替付费用户数。",
+                  "s": [
+                    "S23",
+                    "S27",
+                    "S19"
+                  ]
+                },
+                "basis": "暂无统计，缺少AI剪辑与创作软件的同口径自给率或全球产量份额。",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "300624",
+                  "s": [
+                    "S23"
+                  ],
+                  "desc": "提供喵影和天幕创作工具，覆盖视频编辑和音视频生成。"
+                },
+                {
+                  "id": "300182",
+                  "s": [
+                    "S27"
+                  ],
+                  "desc": "完成AI智能翻译项目，可处理多语言口型与面部动作适配。"
+                },
+                {
+                  "id": "002803",
+                  "s": [
+                    "S36"
+                  ],
+                  "desc": "AI视频理解项目已结案，支持素材打标和关键帧提取。"
+                },
+                {
+                  "id": "300413",
+                  "s": [
+                    "S22"
+                  ],
+                  "desc": "推进AIGC创作平台，用于视听内容制作。"
+                }
+              ],
+              "overseas": [
+                {
+                  "id": "x-adobe",
+                  "s": [
+                    "S19"
+                  ],
+                  "t": "在网页端和Premiere中提供生成式视频工具。"
+                },
+                {
+                  "id": "x-midjourney",
+                  "s": [
+                    "S18"
+                  ],
+                  "t": "V7为图像生成模型，用于静态视觉创作对照。"
+                }
+              ]
+            },
+            {
+              "id": "avatar",
+              "name": "数字人与虚拟主播",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "数字形象需要稳定的角色表达和多语种视频输出。",
+              "localization": {
+                "t": "国内已形成数字人创作工具和虚拟IP营销两类业务。",
+                "s": [
+                  "S32",
+                  "S37",
+                  "S38"
+                ]
+              },
+              "gap": {
+                "t": "缺少可比的海外虚拟主播付费与续约数据。",
+                "s": [
+                  "S32",
+                  "S37",
+                  "S38"
+                ]
+              },
+              "dom": {
+                "level": null,
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "天娱数科披露的AI生成视频覆盖多类业务，不能全部计为数字人订单。",
+                  "s": [
+                    "S32",
+                    "S37",
+                    "S38"
+                  ]
+                },
+                "basis": "暂无统计，缺少数字人与虚拟主播的同口径自给率或全球产量份额。",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "301171",
+                  "s": [
+                    "S32"
+                  ],
+                  "desc": "KreadoAI可制作数字人视频，并生成不同语言版本。"
+                },
+                {
+                  "id": "002354",
+                  "s": [
+                    "S37"
+                  ],
+                  "desc": "打造以天妤为代表的AI数字人IP矩阵，用于品牌营销。"
+                },
+                {
+                  "id": "002995",
+                  "s": [
+                    "S38"
+                  ],
+                  "desc": "提供数字人及XR直播服务，并试运行智构大模型应用中台。"
+                }
+              ],
+              "overseas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "下游",
+      "color": "teal",
+      "groups": [
+        {
+          "name": "应用场景",
+          "segments": [
+            {
+              "id": "games",
+              "name": "AI游戏研发与发行",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "美术资产要适配引擎，智能角色还需符合剧情设定。",
+              "localization": {
+                "t": "国内厂商的工具已进入美术、测试、发行与交互环节。",
+                "s": [
+                  "S39",
+                  "S40",
+                  "S10"
+                ]
+              },
+              "gap": {
+                "t": "各家公司项目规模不同，不宜用单一环节提效比较整款游戏成本。",
+                "s": [
+                  "S39",
+                  "S40",
+                  "S10"
+                ]
+              },
+              "dom": {
+                "level": "na",
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "工具使用、玩家交互与游戏收入分开记录，云端运行不代表采用AI。",
+                  "s": [
+                    "S39",
+                    "S40",
+                    "S10"
+                  ]
+                },
+                "basis": "本地内容服务，不涉及进口替代",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "002555",
+                  "s": [
+                    "S39"
+                  ],
+                  "desc": "自研游戏垂类小七大模型，年报披露已通过生成式人工智能服务备案。"
+                },
+                {
+                  "id": "002558",
+                  "s": [
+                    "S24"
+                  ],
+                  "desc": "千影模型支持有声游戏视频生成，并扩展到音乐生成。"
+                },
+                {
+                  "id": "002602",
+                  "s": [
+                    "S40"
+                  ],
+                  "desc": "盛趣游戏推出AI自动化测试平台和AInsight等研发工具。"
+                },
+                {
+                  "id": "002624",
+                  "s": [
+                    "S41"
+                  ],
+                  "desc": "自研大模型智能体平台，集成记忆与工具调用，服务游戏生产。"
+                },
+                {
+                  "id": "002174",
+                  "s": [
+                    "S42"
+                  ],
+                  "desc": "开发AI发行工具，覆盖版本发布、平台接入与推广。"
+                },
+                {
+                  "id": "603444",
+                  "s": [
+                    "S43"
+                  ],
+                  "desc": "在美术制作全流程定制应用AIGC，具备模型训练能力。"
+                },
+                {
+                  "id": "x-netease",
+                  "s": [
+                    "S10"
+                  ],
+                  "desc": "以深度学习构建智能非玩家角色，可参与游戏活动。"
+                },
+                {
+                  "id": "x-tencent",
+                  "s": [
+                    "S8"
+                  ],
+                  "desc": "年报披露已在游戏内容生产及玩家交互中部署AI，另披露混元模型。"
+                }
+              ],
+              "overseas": []
+            },
+            {
+              "id": "companion",
+              "name": "IP陪伴与互动娱乐",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "情绪识别和长期记忆影响互动连贯性。",
+              "localization": {
+                "t": "国内已有角色陪伴硬件和音乐社交产品。",
+                "s": [
+                  "S44",
+                  "S45",
+                  "S46"
+                ]
+              },
+              "gap": {
+                "t": "对比海外产品需分别看硬件销量和软件留存。",
+                "s": [
+                  "S44",
+                  "S45",
+                  "S46"
+                ]
+              },
+              "dom": {
+                "level": "na",
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "IP衍生硬件收入不能直接计入游戏内付费。",
+                  "s": [
+                    "S44",
+                    "S45",
+                    "S46"
+                  ]
+                },
+                "basis": "本地内容服务，不涉及进口替代",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "300459",
+                  "s": [
+                    "S44"
+                  ],
+                  "desc": "已推出汤姆猫AI机器人、汤姆猫随身AI等陪伴产品。"
+                },
+                {
+                  "id": "002517",
+                  "s": [
+                    "S45"
+                  ],
+                  "desc": "年报介绍的EVE融合Vibe情感对话与Echo记忆模型。"
+                },
+                {
+                  "id": "300494",
+                  "s": [
+                    "S46"
+                  ],
+                  "desc": "给麦依托自研VRACEAI平台开展音乐社交互动。"
+                }
+              ],
+              "overseas": []
+            },
+            {
+              "id": "film",
+              "name": "AI影视、短剧与漫剧",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "连续剧情对镜头衔接、人物一致性与版权审核要求高。",
+              "localization": {
+                "t": "国内公司已将生成技术用于真人剧视觉元素和漫剧制作。",
+                "s": [
+                  "S47",
+                  "S26",
+                  "S21"
+                ]
+              },
+              "gap": {
+                "t": "海外短剧平台常将传统与AI内容合并披露，单独回收率难核算。",
+                "s": [
+                  "S47",
+                  "S26",
+                  "S21"
+                ]
+              },
+              "dom": {
+                "level": "na",
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "昆仑万维披露的短剧与AI短剧合计流水不能视为AI短剧收入。",
+                  "s": [
+                    "S47",
+                    "S26",
+                    "S21"
+                  ]
+                },
+                "basis": "本地内容服务，不涉及进口替代",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "300133",
+                  "s": [
+                    "S26"
+                  ],
+                  "desc": "《太平年》用AI生成视觉元素，并制作毛毡动态漫《太平年小剧场》。"
+                },
+                {
+                  "id": "300364",
+                  "s": [
+                    "S47"
+                  ],
+                  "desc": "依靠自研工具制作多部AI仿真剧与漫剧。"
+                },
+                {
+                  "id": "300418",
+                  "s": [
+                    "S21"
+                  ],
+                  "desc": "运营短剧与AI短剧平台，年报将两者流水合并披露。"
+                },
+                {
+                  "id": "300413",
+                  "s": [
+                    "S22"
+                  ],
+                  "desc": "以芒果大模型支持AIGC创新内容中心的视听内容制作。"
+                },
+                {
+                  "id": "x-kuaishou",
+                  "s": [
+                    "S3"
+                  ],
+                  "desc": "可灵用于影视创作，相关作品入围电影节AIGC单元。"
+                }
+              ],
+              "overseas": []
+            },
+            {
+              "id": "ads",
+              "name": "智能投放与精准营销",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "需要把素材、受众与成交回传对应起来。",
+              "localization": {
+                "t": "腾讯有AIM+智能投放产品，蓝色光标采用BlueAI。",
+                "s": [
+                  "S8",
+                  "S48",
+                  "S49"
+                ]
+              },
+              "gap": {
+                "t": "跨平台归因窗口不同，广告收入增速不能直接衡量模型能力。",
+                "s": [
+                  "S8",
+                  "S48",
+                  "S49"
+                ]
+              },
+              "dom": {
+                "level": "na",
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "智能投放产品覆盖的广告流水与工具收费属于不同收入层次。",
+                  "s": [
+                    "S8",
+                    "S48",
+                    "S49"
+                  ]
+                },
+                "basis": "本地内容服务，不涉及进口替代",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "x-tencent",
+                  "s": [
+                    "S8"
+                  ],
+                  "desc": "推出腾讯广告AIM+智能投放产品矩阵，升级广告基础模型。"
+                },
+                {
+                  "id": "300058",
+                  "s": [
+                    "S48"
+                  ],
+                  "desc": "BlueAI在国内与出海营销中用于创意、广告投放和数据洞察。"
+                },
+                {
+                  "id": "002131",
+                  "s": [
+                    "S50"
+                  ],
+                  "desc": "盘古引擎用于程序化广告投放与素材管理，支持跨账户优化。"
+                },
+                {
+                  "id": "002027",
+                  "s": [
+                    "S49"
+                  ],
+                  "desc": "推出营销垂类智能体众小智，年报披露已进入全员使用阶段。"
+                },
+                {
+                  "id": "300781",
+                  "s": [
+                    "S30"
+                  ],
+                  "desc": "用因赛AI为客户提供智能营销服务，覆盖创意和效果优化。"
+                },
+                {
+                  "id": "002354",
+                  "s": [
+                    "S37"
+                  ],
+                  "desc": "开展数字人营销，2025年AI生成视频超过12.5万支。"
+                }
+              ],
+              "overseas": []
+            },
+            {
+              "id": "platform",
+              "name": "AI电商平台与导购",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "商品匹配与推荐理由需要及时反映价格及库存。",
+              "localization": {
+                "t": "淘宝千问和张大妈已进入购物决策环节。",
+                "s": [
+                  "S9",
+                  "S14",
+                  "S51"
+                ]
+              },
+              "gap": {
+                "t": "亚马逊披露Rufus用户购买行为，不能排除高意愿用户主动使用助手的影响。",
+                "s": [
+                  "S9",
+                  "S14",
+                  "S51"
+                ]
+              },
+              "dom": {
+                "level": "na",
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "使用助手与成交相关，评估增量成交还需设置可比对照组。",
+                  "s": [
+                    "S9",
+                    "S14",
+                    "S51"
+                  ]
+                },
+                "basis": "本地内容服务，不涉及进口替代",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "x-alibaba",
+                  "s": [
+                    "S9"
+                  ],
+                  "desc": "淘宝内置千问AI购物助手，覆盖从种草到售后等环节。"
+                },
+                {
+                  "id": "300785",
+                  "s": [
+                    "S51"
+                  ],
+                  "desc": "将小值升级为张大妈，2025年9月上线独立购物管家应用。"
+                },
+                {
+                  "id": "002315",
+                  "s": [
+                    "S52"
+                  ],
+                  "desc": "面向外贸卖家推出AI麦可，为买家提供SourcingAI。"
+                },
+                {
+                  "id": "600415",
+                  "s": [
+                    "S53"
+                  ],
+                  "desc": "迭代世界义乌商贸大模型，年报披露AI应用增至32项。"
+                },
+                {
+                  "id": "600228",
+                  "s": [
+                    "S20"
+                  ],
+                  "desc": "自研AI工具与智能体，自动生产多语种导购内容。"
+                }
+              ],
+              "overseas": [
+                {
+                  "id": "x-amzn",
+                  "s": [
+                    "S14"
+                  ],
+                  "t": "在购物场景推出Rufus智能助手，披露用户购物行为。"
+                }
+              ]
+            },
+            {
+              "id": "cross",
+              "name": "跨境卖家与素材本地化",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "同一商品需要适配多语种、渠道和地区规则。",
+              "localization": {
+                "t": "卖家自研工具用于素材生产、客服和采购。",
+                "s": [
+                  "S54",
+                  "S36"
+                ]
+              },
+              "gap": {
+                "t": "市场和品类结构不同，单看素材数量无法比较海外获客成本。",
+                "s": [
+                  "S54",
+                  "S36"
+                ]
+              },
+              "dom": {
+                "level": "na",
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "业务工具降低单项工作量后仍需跟踪广告费用与退货。",
+                  "s": [
+                    "S54",
+                    "S36"
+                  ]
+                },
+                "basis": "本地内容服务，不涉及进口替代",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "300592",
+                  "s": [
+                    "S54"
+                  ],
+                  "desc": "基于易智万象大模型和智能体实现视觉内容生成、客服与采购应用。"
+                },
+                {
+                  "id": "002803",
+                  "s": [
+                    "S36"
+                  ],
+                  "desc": "开发AI视频内容理解模型，用于素材打标、检索和智能剪辑推荐。"
+                }
+              ],
+              "overseas": []
+            },
+            {
+              "id": "saas",
+              "name": "电商SaaS与店铺运营",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "客服智能体需要接入商品库、订单与售后流程。",
+              "localization": {
+                "t": "商家工具已覆盖客服、营销和店铺管理。",
+                "s": [
+                  "S55",
+                  "S11",
+                  "S12"
+                ]
+              },
+              "gap": {
+                "t": "海外可比数据要区分按店付费和按任务收费。",
+                "s": [
+                  "S55",
+                  "S11",
+                  "S12"
+                ]
+              },
+              "dom": {
+                "level": "na",
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "有赞披露的是智能体和助手执行任务量，单个商家可以触发多次。",
+                  "s": [
+                    "S55",
+                    "S11",
+                    "S12"
+                  ]
+                },
+                "basis": "本地内容服务，不涉及进口替代",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "688365",
+                  "s": [
+                    "S55"
+                  ],
+                  "desc": "快麦小智以大模型与智能体提供跨平台客服服务。"
+                },
+                {
+                  "id": "300792",
+                  "s": [
+                    "S56"
+                  ],
+                  "desc": "运营、客服、设计及投放等多个AI智能体已商用。"
+                },
+                {
+                  "id": "003010",
+                  "s": [
+                    "S57"
+                  ],
+                  "desc": "搭建多模态AIGC中枢，以智能体支持品牌运营。"
+                },
+                {
+                  "id": "002291",
+                  "s": [
+                    "S58"
+                  ],
+                  "desc": "将遥望云升级为遥望云AI，支持直播电商管理和团队协同。"
+                },
+                {
+                  "id": "x-weimob",
+                  "s": [
+                    "S11"
+                  ],
+                  "desc": "微盟WAI通过智能体覆盖内容生成、经营决策及店铺交易管理。"
+                },
+                {
+                  "id": "x-youzan",
+                  "s": [
+                    "S12"
+                  ],
+                  "desc": "2024年报披露有赞智能体与助手每天为商家执行近10万次任务。"
+                }
+              ],
+              "overseas": []
+            },
+            {
+              "id": "publishing",
+              "name": "AI出版与网络文学",
+              "share": {
+                "v": null,
+                "s": null,
+                "note": "暂无可靠数据，环节收入有交叉。"
+              },
+              "barrier": "长篇叙事要保持人物设定、专名与译文前后一致。",
+              "localization": {
+                "t": "国内平台已提供小说辅助写作和出海翻译。",
+                "s": [
+                  "S13",
+                  "S47"
+                ]
+              },
+              "gap": {
+                "t": "海外平台译作累计数不能直接衡量当地付费读者数量。",
+                "s": [
+                  "S13",
+                  "S47"
+                ]
+              },
+              "dom": {
+                "level": "na",
+                "rate": null,
+                "glob": null,
+                "key": {
+                  "t": "截至2025年底，WebNovel上线的AI翻译作品超过1.7万部，属于累计在架口径。",
+                  "s": [
+                    "S13",
+                    "S47"
+                  ]
+                },
+                "basis": "本地内容服务，不涉及进口替代",
+                "qual": false
+              },
+              "companies": [
+                {
+                  "id": "300364",
+                  "s": [
+                    "S47"
+                  ],
+                  "desc": "自研逍遥AI创作平台，辅助小说和剧本写作。"
+                },
+                {
+                  "id": "x-yuewen",
+                  "s": [
+                    "S13"
+                  ],
+                  "desc": "通过AI翻译向WebNovel提供多语种网文，2025年底超过1.7万部。"
+                }
+              ],
+              "overseas": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
