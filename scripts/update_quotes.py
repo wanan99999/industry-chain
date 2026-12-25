@@ -47,6 +47,13 @@ def tencent(codes):
 def chg20(code, ex):
     """近20个交易日涨跌幅（%，前复权收盘价：最新一天 vs 20 个交易日前）"""
     sym = ex.lower() + code
+    if ex == "BJ":  # 腾讯日K对北交所只返回1天，改用新浪前复权日K
+        import akshare
+        end = datetime.date.today()
+        df = akshare.stock_zh_a_daily(symbol=sym, start_date=(end - datetime.timedelta(days=60)).strftime("%Y%m%d"),
+                                      end_date=end.strftime("%Y%m%d"), adjust="qfq")
+        c = [float(x) for x in df["close"].tolist()[-21:]]
+        return round((c[-1] / c[0] - 1) * 100, 2) if len(c) == 21 and c[0] else None
     url = f"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={sym},day,,,21,qfq"
     j = json.loads(urllib.request.urlopen(url, timeout=15).read().decode("utf-8", "ignore"))
     d = j["data"][sym]
