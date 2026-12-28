@@ -3787,5 +3787,87 @@
   "name": "中国联通",
   "market": "A",
   "ex": "SH"
+ },
+ "000725": {
+  "name": "京东方A",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002387": {
+  "name": "维信诺",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688378": {
+  "name": "奥来德",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600552": {
+  "name": "凯盛科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300088": {
+  "name": "长信科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600114": {
+  "name": "东睦股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688210": {
+  "name": "统联精密",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300328": {
+  "name": "宜安科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603327": {
+  "name": "福蓉科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688333": {
+  "name": "铂力特",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300709": {
+  "name": "精研科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300806": {
+  "name": "斯迪克",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002600": {
+  "name": "领益智造",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-xiaomi": {
+  "name": "小米集团",
+  "market": "HK",
+  "code": "1810.HK"
+ },
+ "x-oppo": {
+  "name": "OPPO",
+  "market": "PRIVATE"
+ },
+ "x-honor": {
+  "name": "荣耀",
+  "market": "PRIVATE"
+ },
+ "x-vivo": {
+  "name": "vivo",
+  "market": "PRIVATE"
  }
 }
