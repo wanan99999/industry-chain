@@ -6,6 +6,7 @@ $py = "C:\Users\cindy\AppData\Local\Programs\Python\Python312\python.exe"
 $env:PYTHONUTF8 = "1"
 $log = "scripts\weekly.log"
 "=== $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') start" | Out-File $log -Append -Encoding utf8
+git pull --rebase *>> $log   # Kimi/Codex may have published new industries
 & $py "scripts\update_quotes.py" *>> $log
 if ($LASTEXITCODE -ne 0) { "update_quotes failed, exit $LASTEXITCODE" | Out-File $log -Append -Encoding utf8; exit 1 }
 git add data/quotes.json *>> $log

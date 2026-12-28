@@ -6,7 +6,7 @@
 
 数据来源：
 - 行情/市值/PE/PB：腾讯行情 qt.gtimg.cn；近20日涨跌：腾讯前复权日K
-加 --quote-only 只刷新行情（不跑财务）
+加 --quote-only 只刷新行情（不跑财务）；加 --new 只补还没有数据的新增 A 股
 - 近年营收、净利润：同花顺财务摘要（akshare stock_financial_abstract_ths）
 - 券商一致预期净利润：同花顺盈利预测（akshare stock_profit_forecast_ths）
 - 主营构成：东方财富（akshare stock_zygc_em）
@@ -112,6 +112,7 @@ def zygc(ak, code, ex):
 
 
 QUOTE_ONLY = "--quote-only" in sys.argv  # 只刷新行情和近20日涨跌（不跑财务，约1分钟）
+NEW_ONLY = "--new" in sys.argv  # 只补 quotes.json 里还没有的 A 股（新增行业发布时用，几分钟）
 
 
 def main():
@@ -119,6 +120,9 @@ def main():
     comps = a_codes()
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"data": {}}
     data = old.get("data", {})
+    if NEW_ONLY:
+        comps = {k: v for k, v in comps.items() if not data.get(k, {}).get("fin")}
+        print("只补新增 A 股：", len(comps), "家", flush=True)
     q = tencent([(c, v["ex"]) for c, v in comps.items()])
     fails = []
     for i, (code, v) in enumerate(comps.items(), 1):
@@ -141,8 +145,8 @@ def main():
             time.sleep(0.4)
         data[code] = d
         print(f"[{i}/{len(comps)}] {code} {v['name']}", flush=True)
-    out = {"asof": datetime.date.today().isoformat(),
-           "src": {"quote": "腾讯行情（近20日涨跌按前复权收盘价）", "fin": "同花顺财务摘要", "fc": "同花顺盈利预测（券商一致预期，单位亿元）", "zygc": "东方财富主营构成"},
+    out = {"asof": old.get("asof") if NEW_ONLY and old.get("asof") else datetime.date.today().isoformat(),
+           "src": {"quote": "腾讯行情（近20日涨跌按前复权收盘价；北交所用新浪日K）", "fin": "同花顺财务摘要", "fc": "同花顺盈利预测（券商一致预期，单位亿元）", "zygc": "东方财富主营构成"},
            "data": data}
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("done", len(data), "fails", len(fails))
