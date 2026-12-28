@@ -42,5 +42,9 @@
   {
     "id": "ai-media",
     "name": "AI传媒"
+  },
+  {
+    "id": "robotaxi",
+    "name": "无人驾驶出租车"
   }
 ]

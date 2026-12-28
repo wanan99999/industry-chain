@@ -3455,5 +3455,134 @@
  "x-youzan": {
   "name": "中国有赞",
   "market": "HK"
+ },
+ "002036": {
+  "name": "联创电子",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002405": {
+  "name": "四维图新",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002579": {
+  "name": "中京电子",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002920": {
+  "name": "德赛西威",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300177": {
+  "name": "中海达",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300585": {
+  "name": "奥联电子",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300790": {
+  "name": "宇瞳光学",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "301488": {
+  "name": "豪恩汽电",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600650": {
+  "name": "锦江在线",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603197": {
+  "name": "保隆科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603596": {
+  "name": "伯特利",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603788": {
+  "name": "宁波高发",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688326": {
+  "name": "经纬恒润",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-caocao": {
+  "name": "曹操出行",
+  "market": "HK"
+ },
+ "x-didi": {
+  "name": "滴滴自动驾驶",
+  "market": "PRIVATE"
+ },
+ "x-hesai": {
+  "name": "禾赛科技",
+  "market": "US"
+ },
+ "x-horizon": {
+  "name": "地平线机器人",
+  "market": "HK"
+ },
+ "x-lyft": {
+  "name": "Lyft",
+  "market": "US"
+ },
+ "x-mobileye": {
+  "name": "Mobileye",
+  "market": "US"
+ },
+ "x-nexteer": {
+  "name": "耐世特",
+  "market": "HK"
+ },
+ "x-ouster": {
+  "name": "Ouster",
+  "market": "US"
+ },
+ "x-pony": {
+  "name": "小马智行",
+  "market": "US"
+ },
+ "x-robosense": {
+  "name": "速腾聚创",
+  "market": "HK"
+ },
+ "x-ruqi": {
+  "name": "如祺出行",
+  "market": "HK"
+ },
+ "x-uber": {
+  "name": "Uber",
+  "market": "US"
+ },
+ "x-waymo": {
+  "name": "Waymo",
+  "market": "PRIVATE"
+ },
+ "x-weride": {
+  "name": "文远知行",
+  "market": "US"
+ },
+ "x-zf": {
+  "name": "采埃孚",
+  "market": "PRIVATE"
+ },
+ "x-zoox": {
+  "name": "Zoox",
+  "market": "PRIVATE"
  }
 }
