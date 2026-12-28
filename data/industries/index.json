@@ -46,5 +46,9 @@
   {
     "id": "robotaxi",
     "name": "无人驾驶出租车"
+  },
+  {
+    "id": "artificial-intelligence",
+    "name": "人工智能"
   }
 ]
