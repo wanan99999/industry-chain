@@ -3869,5 +3869,542 @@
  "x-vivo": {
   "name": "vivo",
   "market": "PRIVATE"
+ },
+ "x-ferrotec": {
+  "name": "Ferrotec",
+  "market": "JP"
+ },
+ "x-uct": {
+  "name": "超科林（UCT）",
+  "market": "US"
+ },
+ "x-jingding": {
+  "name": "京鼎精密",
+  "market": "TW"
+ },
+ "688409": {
+  "name": "富创精密",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688605": {
+  "name": "先锋精科",
+  "market": "A",
+  "ex": "SH"
+ },
+ "003043": {
+  "name": "华亚智能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300666": {
+  "name": "江丰电子",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-edwards": {
+  "name": "爱德华（Edwards）",
+  "market": "EU"
+ },
+ "x-ebara": {
+  "name": "荏原（Ebara）",
+  "market": "JP"
+ },
+ "x-vat": {
+  "name": "VAT（真空阀门）",
+  "market": "EU"
+ },
+ "x-horiba": {
+  "name": "堀场（HORIBA）",
+  "market": "JP"
+ },
+ "688596": {
+  "name": "正帆科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300260": {
+  "name": "新莱应材",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002158": {
+  "name": "汉钟精机",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-zhongkeyi": {
+  "name": "中科仪",
+  "market": "PRIVATE"
+ },
+ "x-mks": {
+  "name": "MKS仪器",
+  "market": "US"
+ },
+ "x-ae": {
+  "name": "先进能源（Advanced Energy）",
+  "market": "US"
+ },
+ "x-daihen": {
+  "name": "DAIHEN",
+  "market": "JP"
+ },
+ "x-huettinger": {
+  "name": "霍廷格（Hüttinger）",
+  "market": "EU"
+ },
+ "688785": {
+  "name": "恒运昌",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688103": {
+  "name": "国力电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-shenzhou-semi": {
+  "name": "神州半导体",
+  "market": "PRIVATE"
+ },
+ "x-toto": {
+  "name": "TOTO（东陶）",
+  "market": "JP"
+ },
+ "x-ngk": {
+  "name": "NGK（日本碍子）",
+  "market": "JP"
+ },
+ "x-shinko": {
+  "name": "新光电气（SHINKO）",
+  "market": "JP"
+ },
+ "301611": {
+  "name": "珂玛科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "003031": {
+  "name": "中瓷电子",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-huazhuo": {
+  "name": "华卓精科",
+  "market": "PRIVATE"
+ },
+ "x-momentive": {
+  "name": "迈图（Momentive）",
+  "market": "US"
+ },
+ "x-heraeus": {
+  "name": "贺利氏（Heraeus）",
+  "market": "EU"
+ },
+ "x-tosoh": {
+  "name": "东曹（Tosoh）",
+  "market": "JP"
+ },
+ "300395": {
+  "name": "菲利华",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "920179": {
+  "name": "凯德石英",
+  "market": "A",
+  "ex": "BJ"
+ },
+ "603688": {
+  "name": "石英股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-asml": {
+  "name": "ASML（阿斯麦）",
+  "market": "EU"
+ },
+ "x-nikon": {
+  "name": "尼康（Nikon）",
+  "market": "JP"
+ },
+ "x-canon": {
+  "name": "佳能（Canon）",
+  "market": "JP"
+ },
+ "x-smee": {
+  "name": "上海微电子",
+  "market": "PRIVATE"
+ },
+ "688502": {
+  "name": "茂莱光学",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002222": {
+  "name": "福晶科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-lam": {
+  "name": "泛林集团（Lam Research）",
+  "market": "US"
+ },
+ "x-amat": {
+  "name": "应用材料（AMAT）",
+  "market": "US"
+ },
+ "x-tel": {
+  "name": "东京电子（TEL）",
+  "market": "JP"
+ },
+ "002371": {
+  "name": "北方华创",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688012": {
+  "name": "中微公司",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688729": {
+  "name": "屹唐股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688072": {
+  "name": "拓荆科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688147": {
+  "name": "微导纳米",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-screen": {
+  "name": "迪恩士（SCREEN）",
+  "market": "JP"
+ },
+ "688082": {
+  "name": "盛美上海",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688037": {
+  "name": "芯源微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603690": {
+  "name": "至纯科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-axcelis": {
+  "name": "Axcelis（亚舍立）",
+  "market": "US"
+ },
+ "600641": {
+  "name": "先导基电",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688120": {
+  "name": "华海清科",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-zhongkexin": {
+  "name": "烁科中科信",
+  "market": "PRIVATE"
+ },
+ "x-hitachi": {
+  "name": "日立（Hitachi）",
+  "market": "JP"
+ },
+ "x-kla": {
+  "name": "KLA（科磊）",
+  "market": "US"
+ },
+ "x-hitachi-ht": {
+  "name": "日立高新（Hitachi High-Tech）",
+  "market": "JP"
+ },
+ "688361": {
+  "name": "中科飞测",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300567": {
+  "name": "精测电子",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-psk": {
+  "name": "PSK（韩国）",
+  "market": "KR"
+ },
+ "x-advantest": {
+  "name": "爱德万（Advantest）",
+  "market": "JP"
+ },
+ "x-teradyne": {
+  "name": "泰瑞达（Teradyne）",
+  "market": "US"
+ },
+ "688200": {
+  "name": "华峰测控",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300604": {
+  "name": "长川科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688627": {
+  "name": "精智达",
+  "market": "A",
+  "ex": "SH"
+ },
+ "301369": {
+  "name": "联动科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-accretech": {
+  "name": "东京精密（ACCRETECH）",
+  "market": "JP"
+ },
+ "x-cohu": {
+  "name": "Cohu",
+  "market": "US"
+ },
+ "603061": {
+  "name": "金海通",
+  "market": "A",
+  "ex": "SH"
+ },
+ "301629": {
+  "name": "矽电股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-disco": {
+  "name": "迪思科（DISCO）",
+  "market": "JP"
+ },
+ "x-asmpt": {
+  "name": "ASMPT",
+  "market": "HK"
+ },
+ "x-evg": {
+  "name": "EVG（EV Group）",
+  "market": "EU"
+ },
+ "300480": {
+  "name": "光力科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-sumco": {
+  "name": "SUMCO",
+  "market": "JP"
+ },
+ "x-gwc": {
+  "name": "环球晶圆",
+  "market": "TW"
+ },
+ "688126": {
+  "name": "沪硅产业",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002129": {
+  "name": "TCL中环",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "605358": {
+  "name": "立昂微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688783": {
+  "name": "西安奕材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-jsr": {
+  "name": "JSR",
+  "market": "JP"
+ },
+ "x-tok": {
+  "name": "东京应化（TOK）",
+  "market": "JP"
+ },
+ "x-sumitomo-chem": {
+  "name": "住友化学",
+  "market": "JP"
+ },
+ "x-dupont": {
+  "name": "杜邦（DuPont）",
+  "market": "US"
+ },
+ "603650": {
+  "name": "彤程新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300346": {
+  "name": "南大光电",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300655": {
+  "name": "晶瑞电材",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300054": {
+  "name": "鼎龙股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300236": {
+  "name": "上海新阳",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-xuzhou-bokang": {
+  "name": "徐州博康",
+  "market": "PRIVATE"
+ },
+ "688199": {
+  "name": "久日新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-linde": {
+  "name": "林德（Linde）",
+  "market": "EU"
+ },
+ "x-airliquide": {
+  "name": "液化空气（Air Liquide）",
+  "market": "EU"
+ },
+ "x-tns": {
+  "name": "大阳日酸",
+  "market": "JP"
+ },
+ "x-airproducts": {
+  "name": "空气化工（Air Products）",
+  "market": "US"
+ },
+ "688146": {
+  "name": "中船特气",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688268": {
+  "name": "华特气体",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688106": {
+  "name": "金宏气体",
+  "market": "A",
+  "ex": "SH"
+ },
+ "600378": {
+  "name": "昊华科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002409": {
+  "name": "雅克科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-stella": {
+  "name": "Stella Chemifa",
+  "market": "JP"
+ },
+ "x-morita": {
+  "name": "森田化学",
+  "market": "JP"
+ },
+ "x-kanto": {
+  "name": "关东化学",
+  "market": "JP"
+ },
+ "688545": {
+  "name": "兴福电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603078": {
+  "name": "江化微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688549": {
+  "name": "中巨芯",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-solstice": {
+  "name": "Solstice",
+  "market": "US"
+ },
+ "x-entegris": {
+  "name": "Entegris",
+  "market": "US"
+ },
+ "x-fujifilm": {
+  "name": "富士胶片（Fujifilm）",
+  "market": "JP"
+ },
+ "x-fujimi": {
+  "name": "Fujimi（富士美）",
+  "market": "JP"
+ },
+ "688019": {
+  "name": "安集科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-photronics": {
+  "name": "Photronics（福尼克斯）",
+  "market": "US"
+ },
+ "x-hoya": {
+  "name": "HOYA",
+  "market": "JP"
+ },
+ "x-toppan": {
+  "name": "凸版（Toppan）",
+  "market": "JP"
+ },
+ "688138": {
+  "name": "清溢光电",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688401": {
+  "name": "路维光电",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688721": {
+  "name": "龙图光罩",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-merck": {
+  "name": "默克（Merck）",
+  "market": "EU"
  }
 }
