@@ -4686,5 +4686,10 @@
  "x-century-space": {
   "name": "世纪空间",
   "market": "PRIVATE"
+ },
+ "301005": {
+  "name": "超捷股份",
+  "market": "A",
+  "ex": "SZ"
  }
 }
