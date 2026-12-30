@@ -4682,5 +4682,9 @@
  "x-planet-labs": {
   "name": "Planet Labs",
   "market": "US"
+ },
+ "x-century-space": {
+  "name": "世纪空间",
+  "market": "PRIVATE"
  }
 }
