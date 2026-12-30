@@ -4406,5 +4406,281 @@
  "x-merck": {
   "name": "默克（Merck）",
   "market": "EU"
+ },
+ "x-cgws": {
+  "name": "长光卫星",
+  "market": "PRIVATE"
+ },
+ "x-spacety": {
+  "name": "天仪研究院",
+  "market": "PRIVATE"
+ },
+ "x-spacex": {
+  "name": "SpaceX",
+  "market": "PRIVATE"
+ },
+ "x-blue-origin": {
+  "name": "Blue Origin（蓝色起源）",
+  "market": "PRIVATE"
+ },
+ "605123": {
+  "name": "派克新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-jiuzhou": {
+  "name": "九州云箭",
+  "market": "PRIVATE"
+ },
+ "x-rocket-lab": {
+  "name": "Rocket Lab（火箭实验室）",
+  "market": "US"
+ },
+ "300777": {
+  "name": "中简科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600456": {
+  "name": "宝钛股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-jiutian-xingge": {
+  "name": "九天行歌",
+  "market": "PRIVATE"
+ },
+ "x-aisida": {
+  "name": "爱思达航天",
+  "market": "PRIVATE"
+ },
+ "x-relativity": {
+  "name": "Relativity Space（相对论空间）",
+  "market": "PRIVATE"
+ },
+ "688433": {
+  "name": "华曙高科",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688456": {
+  "name": "有研粉材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-eplus3d": {
+  "name": "易加增材",
+  "market": "PRIVATE"
+ },
+ "x-feierkang": {
+  "name": "飞而康",
+  "market": "PRIVATE"
+ },
+ "600879": {
+  "name": "航天电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "301517": {
+  "name": "陕西华达",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688539": {
+  "name": "高华科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-hangyu-servo": {
+  "name": "航宇伺服",
+  "market": "PRIVATE"
+ },
+ "688818": {
+  "name": "电科蓝天",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300342": {
+  "name": "天银机电",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "605598": {
+  "name": "上海港湾",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300593": {
+  "name": "新雷能",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002171": {
+  "name": "楚江新材",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300102": {
+  "name": "乾照光电",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300775": {
+  "name": "三角防务",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-starlink": {
+  "name": "Starlink（星链）",
+  "market": "PRIVATE"
+ },
+ "x-ast-spacemobile": {
+  "name": "AST SpaceMobile",
+  "market": "US"
+ },
+ "300762": {
+  "name": "上海瀚讯",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688523": {
+  "name": "航天环宇",
+  "market": "A",
+  "ex": "SH"
+ },
+ "001270": {
+  "name": "铖昌科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688375": {
+  "name": "国博电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "301050": {
+  "name": "雷电微力",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-maxar": {
+  "name": "Maxar（麦克萨）",
+  "market": "PRIVATE"
+ },
+ "002413": {
+  "name": "雷科防务",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "x-bae-systems": {
+  "name": "BAE Systems（贝宜系统）",
+  "market": "EU"
+ },
+ "000733": {
+  "name": "振华科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603267": {
+  "name": "鸿远电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300053": {
+  "name": "航宇微",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688709": {
+  "name": "成都华微",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-lockheed-martin": {
+  "name": "洛克希德·马丁",
+  "market": "US"
+ },
+ "x-gesi-info": {
+  "name": "格思信息",
+  "market": "PRIVATE"
+ },
+ "x-geespace": {
+  "name": "时空道宇",
+  "market": "PRIVATE"
+ },
+ "x-gesi-space": {
+  "name": "格思航天",
+  "market": "PRIVATE"
+ },
+ "x-yinhe-space": {
+  "name": "银河航天",
+  "market": "PRIVATE"
+ },
+ "x-landspace": {
+  "name": "蓝箭航天",
+  "market": "PRIVATE"
+ },
+ "x-tianbing": {
+  "name": "天兵科技",
+  "market": "PRIVATE"
+ },
+ "x-galactic-energy": {
+  "name": "星河动力",
+  "market": "PRIVATE"
+ },
+ "x-cas-space": {
+  "name": "中科宇航",
+  "market": "PRIVATE"
+ },
+ "x-orienspace": {
+  "name": "东方空间",
+  "market": "PRIVATE"
+ },
+ "x-ispace": {
+  "name": "星际荣耀",
+  "market": "PRIVATE"
+ },
+ "x-eutelsat-oneweb": {
+  "name": "Eutelsat OneWeb",
+  "market": "EU"
+ },
+ "x-satnet": {
+  "name": "中国星网",
+  "market": "PRIVATE"
+ },
+ "x-yuanxin": {
+  "name": "垣信卫星",
+  "market": "PRIVATE"
+ },
+ "688311": {
+  "name": "盟升电子",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688418": {
+  "name": "震有科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-iridium": {
+  "name": "铱星（Iridium）",
+  "market": "US"
+ },
+ "x-trimble": {
+  "name": "天宝（Trimble）",
+  "market": "US"
+ },
+ "x-hexagon": {
+  "name": "海克斯康（Hexagon）",
+  "market": "EU"
+ },
+ "688592": {
+  "name": "司南导航",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-planet-labs": {
+  "name": "Planet Labs",
+  "market": "US"
  }
 }

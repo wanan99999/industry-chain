@@ -62,5 +62,9 @@
   {
     "id": "semi-equipment",
     "name": "半导体设备与材料"
+  },
+  {
+    "id": "commercial-space",
+    "name": "商业航天"
   }
 ]
