@@ -4953,5 +4953,10 @@
   "name": "Ciena",
   "market": "US",
   "code": "CIEN"
+ },
+ "x-sensetime": {
+  "name": "商汤",
+  "market": "HK",
+  "code": "0020"
  }
 }

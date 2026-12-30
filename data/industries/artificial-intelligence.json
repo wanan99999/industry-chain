@@ -1,7 +1,7 @@
 {
   "id": "artificial-intelligence",
   "name": "人工智能",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "status": "公开资料核实版",
   "tagline": "算力供给、模型能力与客户付费采用不同指标。应用层按已披露产品与商业场景筛选。",
   "share_basis": {
@@ -13,327 +13,603 @@
   "sources": {
     "S1": {
       "org": "斯坦福HAI",
-      "title": "2026年AI指数报告",
+      "title": "2026年AI指数报告·第17页",
       "date": "2026-04",
       "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf#page=17"
     },
     "S2": {
-      "org": "燧原科技问询回复（引IDC）",
-      "title": "中国AI加速卡出货",
-      "date": "2026-04-16",
-      "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202604/002175_20260416_GUC4.pdf#page=19"
+      "org": "海天瑞声",
+      "title": "海天瑞声2025年年度报告·第53页",
+      "date": "2026-04-24",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604231821510662_1.pdf#page=53"
     },
     "S3": {
-      "org": "斯坦福HAI与DigiChina",
-      "title": "中国开放权重模型生态",
-      "date": "2025-12",
-      "url": "https://hai.stanford.edu/assets/files/hai-digichina-issue-brief-beyond-deepseek-chinas-diverse-open-weight-ai-ecosystem-policy-implications.pdf#page=3"
-    },
-    "S4": {
-      "org": "IDC",
-      "title": "全球服务器收入",
-      "date": "2026-09-10",
-      "url": "https://www.idc.com/?p=120193"
-    },
-    "S5": {
-      "org": "新浪财经（引IDC）",
-      "title": "中国加速服务器市场",
-      "date": "2025-10-09",
-      "url": "https://finance.sina.com.cn/jjxw/2025-10-09/doc-infticea9580420.shtml"
-    },
-    "S6": {
-      "org": "新浪科技（引IDC）",
-      "title": "AI服务器本土化挑战",
-      "date": "2025-10-10",
-      "url": "https://finance.sina.com.cn/tech/roll/2025-10-10/doc-inftkkxn9150557.shtml"
-    },
-    "S7": {
-      "org": "快手",
-      "title": "2026年中期业绩",
-      "date": "2026-08-19",
-      "url": "https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-second-quarter-and-interim-2026"
-    },
-    "S8": {
-      "org": "新京报（引快手）",
-      "title": "可灵海外收入占比",
-      "date": "2026-05-14",
-      "url": "https://m.bjnews.com.cn/detail/1778729514129102.html"
-    },
-    "S9": {
-      "org": "字节跳动Seed",
-      "title": "Seedance2.0发布",
-      "date": "2026-02-12",
-      "url": "https://seed.bytedance.com/zh/blog/official-launch-of-seedance-2-0?view_from=content_recommend"
-    },
-    "S10": {
-      "org": "Runway",
-      "title": "视频课程资料",
-      "date": "2025-12",
-      "url": "https://runwayml.com/assets/runway-education-curriculum-packet-dec-2025.pdf#page=2"
-    },
-    "S11": {
       "org": "北京市科委（引人民邮电报）",
-      "title": "文心与飞桨",
+      "title": "文心大模型4.0 Turbo与飞桨框架3.0发布",
       "date": "2024-07-04",
       "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202407/t20240704_3821942.html"
     },
-    "S12": {
-      "org": "上海闵行区政府",
-      "title": "上海昇思生态中心",
-      "date": "2024-08-31",
-      "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_kw_ywxx_kjcx/content/d0e97c9b-0a37-4b74-bbec-d5817ff671a2.htm"
-    },
-    "S13": {
-      "org": "百度",
-      "title": "投资者演示材料·千帆平台",
-      "date": "2026-05",
-      "url": "https://ir.baidu.com/static-files/1e05da69-6988-4365-aee0-e45f23d71b48#page=4"
-    },
-    "S14": {
+    "S4": {
       "org": "Google",
       "title": "TensorFlow开源公告",
       "date": "2015-11-09",
       "url": "https://blog.google/innovation-and-ai/products/tensorflow-smarter-machine-learning-for/"
     },
-    "S15": {
-      "org": "微软",
-      "title": "Build开发者大会",
-      "date": "2025-05-20",
-      "url": "https://news.microsoft.com/th-th/2025/05/20/microsoft-build-2025-the-age-of-ai-agents-and-building-the-open-agentic-web-en/"
+    "S5": {
+      "org": "燧原科技问询回复（引IDC）",
+      "title": "中国AI加速卡出货规模与国产占比·第8页",
+      "date": "2026-04-16",
+      "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202604/002175_20260416_GUC4.pdf#page=8"
     },
-    "S16": {
-      "org": "Natilus",
-      "title": "与Palantir合作部署制造业AI系统",
-      "date": "2025-04-30",
-      "url": "https://www.prnewswire.com/news-releases/natilus-and-palantir-announce-strategic-partnership-to-accelerate-production-of-sustainable-commercial-aircraft-302441974.html"
+    "S6": {
+      "org": "新京报贝壳财经（新浪财经转载，引IDC）",
+      "title": "上半年中国加速服务器市场规模达160亿美元",
+      "date": "2025-10-09",
+      "url": "https://finance.sina.com.cn/jjxw/2025-10-09/doc-infticea9580420.shtml"
     },
-    "S17": {
-      "org": "AWS",
-      "title": "Bedrock智能体平台及正式可用更新",
-      "date": "2025-07-16",
-      "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-bedrock-agentcore-securely-deploy-and-operate-ai-agents-at-any-scale/"
+    "S7": {
+      "org": "汇川技术",
+      "title": "汇川技术2025年年度报告·第28页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821630141_1.pdf#page=28"
     },
-    "S18": {
-      "org": "Google",
-      "title": "知识图谱发布",
-      "date": "2012-05-16",
-      "url": "https://blog.google/products-and-platforms/products/search/introducing-knowledge-graph-things-not/"
+    "S8": {
+      "org": "中国平安",
+      "title": "中国平安2025年年度报告·第39页",
+      "date": "2026-03-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603261820776830_1.pdf#page=39"
     },
-    "S19": {
+    "S9": {
+      "org": "斯坦福HAI",
+      "title": "2026年AI指数报告（核心要点：中美模型能力差距）·第10页",
+      "date": "2026-04",
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf#page=10"
+    },
+    "S10": {
+      "org": "斯坦福HAI与DigiChina",
+      "title": "中国开放权重模型生态简报·第3页",
+      "date": "2025-12",
+      "url": "https://hai.stanford.edu/assets/files/hai-digichina-issue-brief-beyond-deepseek-chinas-diverse-open-weight-ai-ecosystem-policy-implications.pdf#page=3"
+    },
+    "S11": {
+      "org": "电子产品世界（新浪财经转载，引IDC）",
+      "title": "AI服务器本土化进程与市场增长",
+      "date": "2025-10-10",
+      "url": "https://finance.sina.com.cn/tech/roll/2025-10-10/doc-inftkkxn9150557.shtml"
+    },
+    "S12": {
+      "org": "上海闵行区政府",
+      "title": "上海昇思生态创新中心启动运营（MindSpore生态）",
+      "date": "2024-08-31",
+      "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_kw_ywxx_kjcx/content/d0e97c9b-0a37-4b74-bbec-d5817ff671a2.htm"
+    },
+    "S13": {
       "org": "Linux基金会",
-      "title": "PyTorch项目治理公告",
+      "title": "Meta将PyTorch移交Linux基金会治理公告",
       "date": "2022-09-12",
       "url": "https://www.linuxfoundation.org/press/press-release/meta-transitions-pytorch-to-the-linux-foundation"
     },
-    "S20": {
+    "S14": {
       "org": "OpenAI",
-      "title": "GPT-5发布",
+      "title": "GPT-5发布（Introducing GPT-5）",
       "date": "2025-08-07",
       "url": "https://openai.com/index/introducing-gpt-5/?pubDate=20250807"
     },
-    "S21": {
+    "S15": {
       "org": "Anthropic",
-      "title": "ClaudeOpus4.5发布",
+      "title": "Claude Opus 4.5发布",
       "date": "2025-11-24",
       "url": "https://www.anthropic.com/news/claude-opus-4-5?_bhlid=9e8e9de6acf49ce089f3d9e3f30c390bc2073da0"
     },
-    "S22": {
+    "S16": {
       "org": "Google",
-      "title": "Gemini3发布",
+      "title": "Gemini 3发布（Google官方博客）",
       "date": "2025-11-18",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3/?refer=similarlabs_ai-coding_gemini-review"
     },
+    "S17": {
+      "org": "微软",
+      "title": "Microsoft Build 2025：Azure AI Foundry智能体平台",
+      "date": "2025-05-20",
+      "url": "https://news.microsoft.com/th-th/2025/05/20/microsoft-build-2025-the-age-of-ai-agents-and-building-the-open-agentic-web-en/"
+    },
+    "S18": {
+      "org": "AWS",
+      "title": "Introducing Amazon Bedrock AgentCore: Securely deploy and operate AI agents at any scale (preview)",
+      "date": "2025-07-16",
+      "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-bedrock-agentcore-securely-deploy-and-operate-ai-agents-at-any-scale/"
+    },
+    "S19": {
+      "org": "PR Newswire（Natilus与Palantir）",
+      "title": "Natilus与Palantir合作在航空制造部署AI",
+      "date": "2025-04-30",
+      "url": "https://www.prnewswire.com/news-releases/natilus-and-palantir-announce-strategic-partnership-to-accelerate-production-of-sustainable-commercial-aircraft-302441974.html"
+    },
+    "S20": {
+      "org": "嘉和美康",
+      "title": "嘉和美康2025年年度报告·第24页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821706240_1.pdf#page=24"
+    },
+    "S21": {
+      "org": "卫宁健康",
+      "title": "卫宁健康2025年年度报告·第25页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821194483_1.pdf#page=25"
+    },
+    "S22": {
+      "org": "中国经济网（引快手2026年中期业绩）",
+      "title": "快手Q2总收入355亿元：可灵AI二季度收入超8.5亿元",
+      "date": "2026-08-19",
+      "url": "http://tech.ce.cn/xx/202608/t20260819_3156981.shtml"
+    },
     "S23": {
-      "org": "百度集团",
-      "title": "2026年第三季度业绩",
-      "date": "2026-11-16",
-      "url": "https://ir.baidu.com/node/14996/pdf#page=2"
+      "org": "新京报贝壳财经（引快手）",
+      "title": "快手可灵约70%的收入来自海外市场",
+      "date": "2026-05-14",
+      "url": "https://m.bjnews.com.cn/detail/1778729514129102.html"
     },
     "S24": {
-      "org": "寒武纪",
-      "title": "2025年年度报告",
-      "date": "2026-03-13",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-13/1225007336.PDF"
+      "org": "IDC",
+      "title": "Worldwide Server Market Revenue Hits Record $166.3 Billion in 2Q26",
+      "date": "2026-09-10",
+      "url": "https://www.idc.com/?p=120193"
     },
     "S25": {
-      "org": "海光信息",
-      "title": "2025年年度报告",
-      "date": "2026-04-08",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225083088.PDF"
+      "org": "恒生电子",
+      "title": "恒生电子2025年年度报告·第9页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820811767_1.pdf#page=9"
     },
     "S26": {
-      "org": "浪潮信息",
-      "title": "2025年年度报告",
-      "date": "2026-04-11",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225096638.PDF"
+      "org": "燧原科技问询回复（引IDC）",
+      "title": "英伟达与燧原AI加速卡出货份额·第19页",
+      "date": "2026-04-16",
+      "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202604/002175_20260416_GUC4.pdf#page=19"
     },
     "S27": {
-      "org": "中科曙光",
-      "title": "2025年年度报告",
-      "date": "2026-04-15",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104539.PDF"
+      "org": "寒武纪",
+      "title": "寒武纪2025年年度报告·第27页",
+      "date": "2026-03-13",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603121820526132_1.pdf#page=27"
     },
     "S28": {
-      "org": "中国移动",
-      "title": "2025年年度报告",
-      "date": "2026-03-27",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225036280.PDF"
+      "org": "海光信息",
+      "title": "海光信息2025年年度报告·第32页",
+      "date": "2026-04-08",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604071821047983_1.pdf#page=32"
     },
     "S29": {
-      "org": "中国电信",
-      "title": "2025年年度报告",
-      "date": "2026-03-25",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-25/1225027302.PDF"
+      "org": "海光信息",
+      "title": "海光信息2025年年度报告·第13页",
+      "date": "2026-04-08",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604071821047983_1.pdf#page=13"
     },
     "S30": {
-      "org": "海天瑞声",
-      "title": "2025年年度报告",
-      "date": "2026-04-24",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225168273.PDF"
+      "org": "燧原科技问询回复（引IDC）",
+      "title": "AI加速卡厂商竞争格局（华为海思国产出货最大）·第17页",
+      "date": "2026-04-16",
+      "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202604/002175_20260416_GUC4.pdf#page=17"
     },
     "S31": {
-      "org": "视觉中国",
-      "title": "2025年年度报告",
-      "date": "2026-03-31",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063093.PDF"
+      "org": "摩尔线程",
+      "title": "摩尔线程2025年年度报告·第36页",
+      "date": "2026-04-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604261821587780_1.pdf#page=36"
     },
     "S32": {
-      "org": "拓尔思",
-      "title": "2025年年度报告",
-      "date": "2026-04-15",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103279.PDF"
+      "org": "沐曦股份",
+      "title": "沐曦股份2025年年度报告·第38页",
+      "date": "2026-03-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603261820773027_1.pdf#page=38"
     },
     "S33": {
-      "org": "科大讯飞",
-      "title": "2025年年度报告",
-      "date": "2026-04-29",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233581.PDF"
+      "org": "浪潮信息",
+      "title": "浪潮信息2025年年度报告·第139页",
+      "date": "2026-04-11",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604101821127298_1.pdf#page=139"
     },
     "S34": {
-      "org": "海康威视",
-      "title": "2025年年度报告",
-      "date": "2026-04-18",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225123062.PDF"
+      "org": "浪潮信息",
+      "title": "浪潮信息2025年年度报告·第10页",
+      "date": "2026-04-11",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604101821127298_1.pdf#page=10"
     },
     "S35": {
-      "org": "大华股份",
-      "title": "2025年年度报告",
-      "date": "2026-04-18",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225122378.PDF"
+      "org": "中科曙光",
+      "title": "中科曙光2025年年度报告·第18页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821199286_1.pdf#page=18"
     },
     "S36": {
-      "org": "云从科技",
-      "title": "2025年年度报告",
-      "date": "2026-04-23",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225149854.PDF"
+      "org": "中科曙光",
+      "title": "中科曙光2025年年度报告·第16页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821199286_1.pdf#page=16"
     },
     "S37": {
-      "org": "星环科技",
-      "title": "2025年年度报告",
-      "date": "2026-03-25",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-25/1225028771.PDF"
+      "org": "紫光股份",
+      "title": "紫光股份2025年年度报告·第16页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821193996_1.pdf#page=16"
     },
     "S38": {
-      "org": "远光软件",
-      "title": "2025年年度报告",
-      "date": "2026-04-25",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225191793.PDF"
+      "org": "紫光股份",
+      "title": "紫光股份2025年年度报告·第14页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821193996_1.pdf#page=14"
     },
     "S39": {
-      "org": "国投智能",
-      "title": "2025年年度报告",
-      "date": "2026-04-18",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225120062.PDF"
+      "org": "上海证券报",
+      "title": "阿里巴巴AI商业化全面加速 云收入增速创22个季度新高",
+      "date": "2026-08-21",
+      "url": "https://paper.cnstock.com/html/2026-08/21/content_2257597.htm"
     },
     "S40": {
-      "org": "值得买",
-      "title": "2025年年度报告",
-      "date": "2026-04-24",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225162409.PDF"
+      "org": "中国移动",
+      "title": "中国移动2025年年度报告·第13页",
+      "date": "2026-03-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603261820773212_1.pdf#page=13"
     },
     "S41": {
-      "org": "焦点科技",
-      "title": "2025年年度报告",
-      "date": "2026-03-20",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225018374.PDF"
+      "org": "中国电信",
+      "title": "中国电信2025年年度报告·第14页",
+      "date": "2026-03-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603241820721508_1.pdf#page=14"
     },
     "S42": {
-      "org": "光云科技",
-      "title": "2025年年度报告",
-      "date": "2026-04-25",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225193734.PDF"
+      "org": "IDC",
+      "title": "大模型赋能传统AI，开启市场增长新空间（中国AI软件市场半年度追踪，26H1）",
+      "date": "2026-11-12",
+      "url": "https://www.idc.com/resource-center/blog/%e5%a4%a7%e6%a8%a1%e5%9e%8b%e8%b5%8b%e8%83%bd%e4%bc%a0%e7%bb%9fai%ef%bc%8c%e5%bc%80%e5%90%af%e5%b8%82%e5%9c%ba%e5%a2%9e%e9%95%bf%e6%96%b0%e7%a9%ba%e9%97%b4/"
     },
     "S43": {
-      "org": "联影医疗",
-      "title": "2025年年度报告",
-      "date": "2026-04-29",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225233728.PDF"
+      "org": "C114通信网（引IDC）",
+      "title": "IDC中国公有云IaaS份额：阿里27.9%居首、天翼云12.1%第二、移动云10.1%第三",
+      "date": "2026-05-08",
+      "url": "https://m.c114.com.cn/w5339-1309894.html"
     },
     "S44": {
-      "org": "嘉和美康",
-      "title": "2025年年度报告",
-      "date": "2026-04-29",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225250283.PDF"
+      "org": "人民网（引百度2026年第三季度财报）",
+      "title": "百度：第三季度总营收308亿元 AI业务收入占比连续三季过半",
+      "date": "2026-11-17",
+      "url": "https://finance.people.com.cn/n1/2026/1117/c1004-40835506.html"
     },
     "S45": {
-      "org": "卫宁健康",
-      "title": "2025年年度报告",
+      "org": "拓尔思",
+      "title": "拓尔思2025年年度报告·第22页",
       "date": "2026-04-15",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225102782.PDF"
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821196280_1.pdf#page=22"
     },
     "S46": {
-      "org": "同花顺",
-      "title": "2025年年度报告",
-      "date": "2026-03-10",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225002186.PDF"
+      "org": "海天瑞声",
+      "title": "海天瑞声2025年年度报告·第14页",
+      "date": "2026-04-24",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604231821510662_1.pdf#page=14"
     },
     "S47": {
-      "org": "中国平安",
-      "title": "2025年年度报告",
-      "date": "2026-03-27",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225038263.PDF"
+      "org": "视觉中国",
+      "title": "视觉中国2025年年度报告·第21页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820877398_1.pdf#page=21"
     },
     "S48": {
-      "org": "恒生电子",
-      "title": "2025年年度报告",
-      "date": "2026-03-28",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225046858.PDF"
+      "org": "视觉中国",
+      "title": "视觉中国2025年年度报告·第12页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820877398_1.pdf#page=12"
     },
     "S49": {
-      "org": "完美世界",
-      "title": "2025年年度报告",
-      "date": "2026-04-28",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225207318.PDF"
+      "org": "拓尔思",
+      "title": "拓尔思2025年年度报告·第33页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821196280_1.pdf#page=33"
     },
     "S50": {
-      "org": "中控技术",
-      "title": "2025年年度报告",
-      "date": "2026-04-21",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131222.PDF"
+      "org": "视觉中国",
+      "title": "视觉中国2025年年度报告·第10页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820877398_1.pdf#page=10"
     },
     "S51": {
-      "org": "汇川技术",
-      "title": "2025年年度报告",
-      "date": "2026-04-28",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208488.PDF"
+      "org": "拓尔思",
+      "title": "拓尔思2025年年度报告·第14页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821196280_1.pdf#page=14"
     },
     "S52": {
-      "org": "国电南瑞",
-      "title": "2025年年度报告",
-      "date": "2026-04-30",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225257886.PDF"
+      "org": "科大讯飞",
+      "title": "科大讯飞2025年年度报告·第30页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821687442_1.pdf#page=30"
     },
     "S53": {
-      "org": "千方科技",
-      "title": "2025年年度报告",
-      "date": "2026-04-18",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225121431.PDF"
+      "org": "科大讯飞",
+      "title": "科大讯飞2025年年度报告·第36页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821687442_1.pdf#page=36"
     },
     "S54": {
+      "org": "科大讯飞",
+      "title": "科大讯飞2025年年度报告·第34页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821687442_1.pdf#page=34"
+    },
+    "S55": {
+      "org": "腾讯云开发者社区（腾讯优图研究员）",
+      "title": "深度学习必备！解读腾讯优图首个开源项目ncnn",
+      "date": "2017-08-29",
+      "url": "https://cloud.tencent.cn/developer/article/1005805"
+    },
+    "S56": {
+      "org": "海康威视",
+      "title": "海康威视2025年年度报告·第12页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821307240_1.pdf#page=12"
+    },
+    "S57": {
+      "org": "大华股份",
+      "title": "大华股份2025年年度报告·第83页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821306505_1.pdf#page=83"
+    },
+    "S58": {
+      "org": "国际金融报（中国经济网转载）",
+      "title": "商汤2025年全年业绩与视觉AI收入分析（七年亏超500亿……）",
+      "date": "2026-03-27",
+      "url": "http://finance1.ce.cn/stock/gsgdbd/202603/t20260327_2861635.shtml"
+    },
+    "S59": {
+      "org": "海康威视",
+      "title": "海康威视2025年年度报告·第9页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821307240_1.pdf#page=9"
+    },
+    "S60": {
+      "org": "大华股份",
+      "title": "大华股份2025年年度报告·第12页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821306505_1.pdf#page=12"
+    },
+    "S61": {
+      "org": "云从科技",
+      "title": "云从科技2025年年度报告·第166页",
+      "date": "2026-04-23",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821456107_1.pdf#page=166"
+    },
+    "S62": {
+      "org": "云从科技",
+      "title": "云从科技2025年年度报告·第21页",
+      "date": "2026-04-23",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821456107_1.pdf#page=21"
+    },
+    "S63": {
+      "org": "科大讯飞",
+      "title": "科大讯飞2025年年度报告·第25页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821687442_1.pdf#page=25"
+    },
+    "S64": {
+      "org": "云从科技",
+      "title": "云从科技2025年年度报告·第13页",
+      "date": "2026-04-23",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821456107_1.pdf#page=13"
+    },
+    "S65": {
+      "org": "云从科技",
+      "title": "云从科技2025年年度报告·第42页",
+      "date": "2026-04-23",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821456107_1.pdf#page=42"
+    },
+    "S66": {
+      "org": "科大讯飞",
+      "title": "科大讯飞2025年年度报告·第21页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821687442_1.pdf#page=21"
+    },
+    "S67": {
+      "org": "星环科技",
+      "title": "星环科技2025年年度报告·第20页",
+      "date": "2026-03-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603241820726598_1.pdf#page=20"
+    },
+    "S68": {
+      "org": "远光软件",
+      "title": "远光软件2025年年度报告·第14页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821565654_1.pdf#page=14"
+    },
+    "S69": {
+      "org": "Google",
+      "title": "Introducing the Knowledge Graph: things, not strings",
+      "date": "2012-05-16",
+      "url": "https://blog.google/products-and-platforms/products/search/introducing-knowledge-graph-things-not/"
+    },
+    "S70": {
+      "org": "星环科技",
+      "title": "星环科技2025年年度报告·第55页",
+      "date": "2026-03-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603241820726598_1.pdf#page=55"
+    },
+    "S71": {
+      "org": "远光软件",
+      "title": "远光软件2025年年度报告·第29页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821565654_1.pdf#page=29"
+    },
+    "S72": {
+      "org": "国投智能",
+      "title": "国投智能2025年年度报告·第33页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821304416_1.pdf#page=33"
+    },
+    "S73": {
+      "org": "国投智能",
+      "title": "国投智能2025年年度报告·第39页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821304416_1.pdf#page=39"
+    },
+    "S74": {
+      "org": "国投智能",
+      "title": "国投智能2025年年度报告·第13页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821304416_1.pdf#page=13"
+    },
+    "S75": {
+      "org": "商业周刊中文版（网易转载，引Omdia、IDC）",
+      "title": "海康威视高级副总裁黄方红谈合规与全球视频监控市占率",
+      "date": "2026-12-09",
+      "url": "https://www.163.com/dy/article/LDNUBV6U05198DBD.html"
+    },
+    "S76": {
+      "org": "值得买",
+      "title": "值得买2025年年度报告·第24页",
+      "date": "2026-04-24",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604231821506805_1.pdf#page=24"
+    },
+    "S77": {
+      "org": "焦点科技",
+      "title": "焦点科技2025年年度报告·第15页",
+      "date": "2026-03-20",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603191820650285_1.pdf#page=15"
+    },
+    "S78": {
+      "org": "光云科技",
+      "title": "光云科技2025年年度报告·第24页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821565552_1.pdf#page=24"
+    },
+    "S79": {
+      "org": "焦点科技",
+      "title": "焦点科技2025年年度报告·第18页",
+      "date": "2026-03-20",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603191820650285_1.pdf#page=18"
+    },
+    "S80": {
+      "org": "光云科技",
+      "title": "光云科技2025年年度报告·第10页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821565552_1.pdf#page=10"
+    },
+    "S81": {
+      "org": "联影医疗",
+      "title": "联影医疗2025年年度报告·第64页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821682768_1.pdf#page=64"
+    },
+    "S82": {
+      "org": "嘉和美康",
+      "title": "嘉和美康2025年年度报告·第7页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821706240_1.pdf#page=7"
+    },
+    "S83": {
+      "org": "卫宁健康",
+      "title": "卫宁健康2025年年度报告·第17页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821194483_1.pdf#page=17"
+    },
+    "S84": {
+      "org": "同花顺",
+      "title": "同花顺2025年年度报告·第15页",
+      "date": "2026-03-10",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603091820421621_1.pdf#page=15"
+    },
+    "S85": {
+      "org": "同花顺",
+      "title": "同花顺2025年年度报告·第9页",
+      "date": "2026-03-10",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603091820421621_1.pdf#page=9"
+    },
+    "S86": {
+      "org": "恒生电子",
+      "title": "恒生电子2025年年度报告·第14页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820811767_1.pdf#page=14"
+    },
+    "S87": {
+      "org": "Runway",
+      "title": "Runway教学课程资料（2025年12月版核心工具清单）·第2页",
+      "date": "2025-12",
+      "url": "https://runwayml.com/assets/runway-education-curriculum-packet-dec-2025.pdf#page=2"
+    },
+    "S88": {
+      "org": "字节跳动Seed",
+      "title": "Seedance 2.0官方发布并上线即梦AI、豆包",
+      "date": "2026-02-12",
+      "url": "https://seed.bytedance.com/zh/blog/official-launch-of-seedance-2-0?view_from=content_recommend"
+    },
+    "S89": {
+      "org": "完美世界",
+      "title": "完美世界2025年年度报告·第20页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821629021_1.pdf#page=20"
+    },
+    "S90": {
+      "org": "完美世界",
+      "title": "完美世界2025年年度报告·第19页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821629021_1.pdf#page=19"
+    },
+    "S91": {
+      "org": "视觉中国",
+      "title": "视觉中国2025年年度报告·第19页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820877398_1.pdf#page=19"
+    },
+    "S92": {
+      "org": "中控技术",
+      "title": "中控技术2025年年度报告·第29页",
+      "date": "2026-04-21",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604201821349328_1.pdf#page=29"
+    },
+    "S93": {
+      "org": "海康威视",
+      "title": "海康威视2025年年度报告·第66页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821307240_1.pdf#page=66"
+    },
+    "S94": {
+      "org": "汇川技术",
+      "title": "汇川技术2025年年度报告·第29页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821630141_1.pdf#page=29"
+    },
+    "S95": {
+      "org": "国电南瑞",
+      "title": "国电南瑞2025年年度报告·第23页",
+      "date": "2026-04-30",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604291821752997_1.pdf#page=23"
+    },
+    "S96": {
+      "org": "中控技术",
+      "title": "中控技术2025年年度报告·第26页",
+      "date": "2026-04-21",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604201821349328_1.pdf#page=26"
+    },
+    "S97": {
+      "org": "远光软件",
+      "title": "远光软件2025年年度报告·第25页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821565654_1.pdf#page=25"
+    },
+    "S98": {
+      "org": "千方科技",
+      "title": "千方科技2025年年度报告·第11页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821305420_1.pdf#page=11"
+    },
+    "S99": {
       "org": "佳都科技",
-      "title": "2025年年度报告",
+      "title": "佳都科技2025年年度报告·第19页",
       "date": "2026-04-10",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091051.PDF"
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604091821100154_1.pdf#page=19"
+    },
+    "S100": {
+      "org": "千方科技",
+      "title": "千方科技2025年年度报告·第33页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821305420_1.pdf#page=33"
     }
   },
   "research": [
@@ -345,14 +621,14 @@
           "t": "人工智能产业既包括训练所需的数据和算力，也包括把模型嵌入业务的软件。按能交付的产品和服务划分。",
           "s": [
             "S1",
-            "S30"
+            "S2"
           ]
         },
         {
           "t": "机器学习与深度学习是多个产品共用的方法，归入框架和模型研究，避免重复列公司。",
           "s": [
-            "S11",
-            "S14"
+            "S3",
+            "S4"
           ]
         }
       ]
@@ -364,15 +640,15 @@
         {
           "t": "芯片销售进入整机成本，云厂商采购服务器后又销售推理服务。三类收入直接相加会重复统计。",
           "s": [
-            "S2",
-            "S5"
+            "S5",
+            "S6"
           ]
         },
         {
           "t": "企业自用智能体和对外收费产品分开列示。内部使用次数不作为市场规模分母。",
           "s": [
-            "S51",
-            "S47"
+            "S7",
+            "S8"
           ]
         }
       ]
@@ -384,11 +660,11 @@
         {
           "t": "IDC数据显示，2025年上半年中国加速服务器市场约160亿美元，属于基础设施子市场。",
           "s": [
-            "S5"
+            "S6"
           ]
         },
         {
-          "t": "斯坦福AI指数统计2025年美国、中国、韩国分别发布50、30、5个重要模型。数量反映供给，不代表销售额。",
+          "t": "斯坦福AI指数统计2025年美国、中国、韩国分别发布59、35、8个重要AI模型（按作者机构国别归属，Epoch AI数据集）。数量反映供给，不代表销售额。",
           "s": [
             "S1"
           ]
@@ -396,16 +672,16 @@
       ],
       "chart": {
         "type": "bar",
-        "title": "2025年重要AI模型发布数量（个，斯坦福AI指数）",
+        "title": "2025年重要AI模型发布数量（个，按作者机构国别，斯坦福AI指数）",
         "x": [
           "美国",
           "中国",
           "韩国"
         ],
         "y": [
-          50,
-          30,
-          5
+          59,
+          35,
+          8
         ],
         "s": "S1"
       }
@@ -417,13 +693,13 @@
         {
           "t": "斯坦福报告指出，2025年2月DeepSeek-R1一度追平美国领先模型。到2026年3月，报告采用的评测中Anthropic领先约2.7%，结论限于当期评测。",
           "s": [
-            "S1"
+            "S9"
           ]
         },
         {
           "t": "2024年8月至2025年8月，HuggingFace下载中中国开放模型开发者占17.1%，美国占15.8%。下载量含重复下载。",
           "s": [
-            "S3"
+            "S10"
           ]
         }
       ]
@@ -435,17 +711,17 @@
         {
           "t": "2025年中国AI加速卡约400万张，本土厂商出货占约41%。训练与推理的软硬件适配要求不同，不能由出货量推出算力自给率。",
           "s": [
-            "S2",
-            "S6"
+            "S5",
+            "S11"
           ]
         },
         {
           "t": "飞桨、昇思、PyTorch与TensorFlow均有可查的产品或项目记录。缺少同一分母的国内使用份额，未按开发者注册量定档。",
           "s": [
-            "S11",
+            "S3",
             "S12",
-            "S19",
-            "S14"
+            "S13",
+            "S4"
           ]
         }
       ]
@@ -457,17 +733,17 @@
         {
           "t": "OpenAI、Anthropic与Google分别发布GPT-5、ClaudeOpus4.5和Gemini3。产品发布记录用于核实能力方向，不据此排列当前名次。",
           "s": [
-            "S20",
-            "S21",
-            "S22"
+            "S14",
+            "S15",
+            "S16"
           ]
         },
         {
           "t": "微软和AWS提供智能体开发及部署平台，Palantir与Natilus把AI系统接入工程制造。平台与行业交付分别评价。",
           "s": [
-            "S15",
             "S17",
-            "S16"
+            "S18",
+            "S19"
           ]
         }
       ]
@@ -479,15 +755,15 @@
         {
           "t": "在电子病历中接入助手可以把生成和质控放在同一流程，效果仍取决于临床审核与系统接入。",
           "s": [
-            "S44",
-            "S45"
+            "S20",
+            "S21"
           ]
         },
         {
           "t": "可灵的海外收入结构说明视频工具已有跨境付费需求。应同时跟踪推理成本、用户续费及素材授权。",
           "s": [
-            "S7",
-            "S8"
+            "S22",
+            "S23"
           ]
         }
       ]
@@ -499,16 +775,16 @@
         {
           "t": "硬件分别记录中国加速服务器销售额和全球全部服务器收入，跟踪同比时保持产品范围一致。",
           "s": [
-            "S4",
-            "S5"
+            "S24",
+            "S6"
           ]
         },
         {
           "t": "应用端分别记录内部采用、外部付费客户、调用量和续费。平安AI坐席的服务次数包括外呼和应答。",
           "s": [
-            "S47",
-            "S51",
-            "S48"
+            "S8",
+            "S7",
+            "S25"
           ]
         }
       ]
@@ -529,17 +805,14 @@
               "localization": {
                 "t": "IDC统计2025年中国AI加速卡约400万张，本土约41%。",
                 "s": [
-                  "S2",
-                  "S6",
-                  "S24"
+                  "S5"
                 ]
               },
               "gap": {
                 "t": "国际供应商在训练端仍有优势，国产方案在推理场景已有规模应用。",
                 "s": [
-                  "S2",
-                  "S6",
-                  "S24"
+                  "S26",
+                  "S11"
                 ]
               },
               "share": {
@@ -549,46 +822,71 @@
               },
               "dom": {
                 "level": "part",
-                "basis": "按出货量统计，不能换算为算力占比。",
-                "key": {
-                  "t": "出货张数未按单卡性能加权，不能直接折算为训练算力。",
-                  "s": [
-                    "S2",
-                    "S6",
-                    "S24"
-                  ]
-                },
                 "rate": {
                   "v": "约41%",
-                  "t": "2025年中国AI加速卡出货量中本土厂商份额，IDC口径。",
+                  "t": "2025年中国AI加速卡整体出货约400万张中本土厂商合计出货占比（IDC，转引自燧原科技问询回复第8页）。",
                   "s": [
-                    "S2"
+                    "S5"
+                  ]
+                },
+                "basis": "按2025年出货量统计本土合计份额约41%，落在30%–80%区间故定部分自给；出货张数未按单卡算力加权，不能换算为训练算力占比。",
+                "key": {
+                  "t": "2025年英伟达在中国AI加速卡出货约220万张、份额约55%（IDC），国产约41%为出货张数口径。",
+                  "s": [
+                    "S5",
+                    "S26"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "688256",
+                  "desc": "2025年云端产品线收入64.77亿元（同比+455.34%），毛利率55.22%。",
                   "s": [
-                    "S24"
-                  ],
-                  "desc": "云端智能芯片及板卡面向数据中心的人工智能计算。"
+                    "S27"
+                  ]
                 },
                 {
                   "id": "688041",
+                  "desc": "高端处理器收入143.62亿元；海光DCU基于GPGPU架构用于大模型训练及推理。",
                   "s": [
-                    "S25"
+                    "S28",
+                    "S29"
+                  ]
+                },
+                {
+                  "id": "x-hisilicon",
+                  "desc": "华为海思为2025年中国出货量最大的国产AI加速卡厂商（IDC，DSA架构出货领先）。",
+                  "s": [
+                    "S30"
                   ],
-                  "desc": "海光DCU采用通用图形计算架构，用于模型训练与推理。"
+                  "leader": "2025年中国AI加速卡出货量最大的国产厂商（IDC口径，DSA架构，转引自燧原问询回复第17页）。",
+                  "ls": [
+                    "S30"
+                  ]
+                },
+                {
+                  "id": "688795",
+                  "desc": "2025年云端产品收入14.61亿元（同比+250.30%），为公司第一大产品板块。",
+                  "s": [
+                    "S31"
+                  ]
+                },
+                {
+                  "id": "688802",
+                  "desc": "2025年GPU产品及配件收入16.31亿元（同比+132.74%）。",
+                  "s": [
+                    "S32"
+                  ]
                 }
               ],
               "overseas": [
                 {
                   "id": "x-nv",
+                  "t": "2025年英伟达以约220万张出货量占中国AI加速卡市场约55%份额（IDC）。",
                   "s": [
-                    "S2"
-                  ],
-                  "t": "国际加速卡供应商，产品参与中国训练和推理市场。"
+                    "S26"
+                  ]
                 }
               ]
             },
@@ -599,17 +897,15 @@
               "localization": {
                 "t": "2025年上半年中国加速服务器销售额前三为浪潮、新华三、联想，合计近50%。",
                 "s": [
-                  "S5",
-                  "S4",
                   "S6"
                 ]
               },
               "gap": {
                 "t": "全球服务器收入榜覆盖通用产品，国内加速集群仍需验证大规模稳定性。",
                 "s": [
-                  "S5",
-                  "S4",
-                  "S6"
+                  "S24",
+                  "S6",
+                  "S11"
                 ]
               },
               "share": {
@@ -619,53 +915,63 @@
               },
               "dom": {
                 "level": null,
-                "basis": "缺少全部本土品牌合计值，未据单个品牌划档。",
-                "key": {
-                  "t": "品牌收入份额无法说明服务器内部芯片来源。",
+                "basis": "查过IDC中国加速服务器跟踪（2025H1销售额前三浪潮、新华三、联想合计近50%，出货台数前三浪潮、新华三、宁畅合计约43%）及IDC 2026Q2全球服务器报告：均未给出全市场本土品牌合计份额，且国产整机内AI芯片来源不同，不能按单个品牌份额划自给档位，保持null。",
+                "glob": {
+                  "v": "浪潮2.4%·联想5.1%",
+                  "t": "2026Q2全球全部服务器（含通用服务器）按销售收入份额：浪潮（IEIT Systems）2.4%列第5、联想5.1%列第3（IDC），非AI服务器专项份额；数值口径与AI服务器行业一致。",
                   "s": [
-                    "S5",
-                    "S4",
-                    "S6"
+                    "S24"
                   ]
                 },
-                "glob": {
-                  "v": "浪潮2.4% · 联想5.1%",
-                  "t": "2026年二季度全球全部服务器收入份额，单个品牌口径。",
+                "key": {
+                  "t": "2025H1中国加速服务器销售额前三（浪潮、新华三、联想）合计近50%，按出货台数前三（浪潮、新华三、宁畅）合计约43%（IDC），原文均只写位居前三。",
                   "s": [
-                    "S4"
+                    "S6"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "000977",
+                  "desc": "2025年服务器产品收入1546.05亿元；发布元脑SD200超节点和HC1000超扩展AI服务器。",
                   "s": [
-                    "S26"
-                  ],
-                  "desc": "发布元脑SD200超节点和HC1000超扩展AI服务器。"
+                    "S33",
+                    "S34"
+                  ]
                 },
                 {
                   "id": "603019",
+                  "desc": "2025年IT设备收入125.03亿元；推出ScaleX640超节点及万卡级AI超集群。",
                   "s": [
-                    "S27"
-                  ],
-                  "desc": "提供scaleX640超节点和基于超节点的万卡集群系统。"
+                    "S35",
+                    "S36"
+                  ]
+                },
+                {
+                  "id": "000938",
+                  "desc": "ICT基础设施与服务收入768.47亿元；中国X86服务器份额12.5%居第三，新华三加速服务器销售额居前三。",
+                  "s": [
+                    "S37",
+                    "S38",
+                    "S6"
+                  ]
                 },
                 {
                   "id": "x-lenovo",
+                  "desc": "2Q26全球服务器收入84.11亿美元、份额5.1%列第三（IDC）；2025H1中国加速服务器销售额居前三。",
                   "s": [
-                    "S5"
-                  ],
-                  "desc": "联想按2025年上半年中国加速服务器销售额位列前三。"
+                    "S24",
+                    "S6"
+                  ]
                 }
               ],
               "overseas": [
                 {
                   "id": "x-dell",
+                  "t": "IDC统计2026Q2戴尔全球服务器收入份额13.4%排名第一（含通用服务器）。",
                   "s": [
-                    "S4"
-                  ],
-                  "t": "IDC统计2026年第二季度戴尔位列全球服务器收入榜首。"
+                    "S24"
+                  ]
                 }
               ]
             },
@@ -676,19 +982,16 @@
               "localization": {
                 "t": "国内云商已提供模型、算力和行业服务。",
                 "s": [
-                  "S13",
-                  "S28",
-                  "S29",
-                  "S17"
+                  "S39",
+                  "S40",
+                  "S41"
                 ]
               },
               "gap": {
                 "t": "AWS通过Bedrock提供智能体运行服务，定价单位难以统一。",
                 "s": [
-                  "S13",
-                  "S28",
-                  "S29",
-                  "S17"
+                  "S18",
+                  "S42"
                 ]
               },
               "share": {
@@ -698,47 +1001,61 @@
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得智能云服务同口径的国内自给或全球份额。",
+                "basis": "查过IDC中国公有云IaaS跟踪（2025H2前五阿里27.9%、天翼云12.1%、移动云10.1%、华为9.5%、腾讯8.0%）及Omdia中国AI云份额（阿里云38.1%第一）：IaaS前五虽均为中国厂商但含非AI存储网络收入，剩余32.4%厂商归属合计未披露，与AI云/PaaS口径不同，无同口径本土自给率合计，保持null。",
                 "key": {
-                  "t": "云收入包含存储、网络及其他服务，不能整项计入模型销售额。",
+                  "t": "IDC统计2025H2中国公有云IaaS前五均为中国厂商：阿里27.9%、天翼云12.1%、移动云10.1%、华为9.5%、腾讯8.0%，合计67.6%。",
                   "s": [
-                    "S13",
-                    "S28",
-                    "S29",
-                    "S17"
+                    "S43"
                   ]
                 }
               },
               "companies": [
                 {
-                  "id": "x-baidu",
+                  "id": "x-alibaba",
+                  "desc": "阿里云外部商业化收入同比增长45%，AI相关产品季度收入123.76亿元（2027财年Q1）。",
                   "s": [
-                    "S13"
+                    "S39"
                   ],
-                  "desc": "百度智能云提供AI基础设施及千帆模型服务。"
+                  "leader": "中国AI云市场份额38.1%、位列第一（Omdia《中国AI云市场份额2025》）。",
+                  "ls": [
+                    "S39"
+                  ]
+                },
+                {
+                  "id": "x-baidu",
+                  "desc": "2026Q3百度AI云基础设施收入82亿元（同比+94%），GPU云收入同比增长191%。",
+                  "s": [
+                    "S44"
+                  ],
+                  "leader": "中国AI应用公有云服务市场份额32.5%、位居第一（IDC《中国AI软件市场半年度追踪，26H1》）。",
+                  "ls": [
+                    "S42"
+                  ]
                 },
                 {
                   "id": "600941",
+                  "desc": "2025年算力服务收入898亿元（同比+11.1%）；移动云在IDC中国公有云IaaS份额10.1%列第三。",
                   "s": [
-                    "S28"
-                  ],
-                  "desc": "运营移动云和九天模型体系，推出行业智能体。"
+                    "S40",
+                    "S43"
+                  ]
                 },
                 {
                   "id": "601728",
+                  "desc": "2025年天翼云收入1,207亿元；公有云IaaS份额12.1%居国内第二（IDC口径）。",
                   "s": [
-                    "S29"
-                  ],
-                  "desc": "天翼云结合星辰系列模型提供多模态服务。"
+                    "S41",
+                    "S43"
+                  ]
                 }
               ],
               "overseas": [
                 {
                   "id": "x-amzn",
+                  "t": "AWS通过Bedrock AgentCore平台提供AI智能体部署及运行工具。",
                   "s": [
-                    "S17"
-                  ],
-                  "t": "AWS通过Bedrock智能体平台提供部署及运行工具。"
+                    "S18"
+                  ]
                 }
               ]
             }
@@ -754,15 +1071,14 @@
               "localization": {
                 "t": "国内可提供语音和图像标注。",
                 "s": [
-                  "S30",
-                  "S31"
+                  "S2",
+                  "S45"
                 ]
               },
               "gap": {
                 "t": "跨语种的质量评估需匹配任务难度。",
                 "s": [
-                  "S30",
-                  "S31"
+                  "S46"
                 ]
               },
               "share": {
@@ -772,29 +1088,38 @@
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得数据采集与标注同口径的国内自给或全球份额。",
+                "basis": "查过海天瑞声、视觉中国、拓尔思2025年报及IDC中国AI软件追踪：仅有企业级训练数据与标注服务收入及客户数，未见数据采集标注行业同口径国内自给率或全球份额统计，保持null。",
                 "key": {
-                  "t": "音频切分、时间戳、音字一致性均影响训练样本质量。",
+                  "t": "海天瑞声2025年智能语音数据收入1.50亿元（同比-8.66%）、视觉数据收入1.48亿元（同比+217.66%），不同模态增速差异大。",
                   "s": [
-                    "S30",
-                    "S31"
+                    "S2"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "688787",
+                  "desc": "智能语音数据收入1.50亿元（毛利率75.46%），客户含阿里巴巴、微软等累计超1,200家。",
                   "s": [
-                    "S30"
-                  ],
-                  "desc": "生产语音训练数据，覆盖音频切分、特征标注和质量检验。"
+                    "S2",
+                    "S46"
+                  ]
                 },
                 {
                   "id": "000681",
+                  "desc": "视觉内容与服务收入7.77亿元；以AI辅助素材智能标注转化为结构化多维数据。",
                   "s": [
-                    "S31"
-                  ],
-                  "desc": "向模型训练提供带专家标注的多模态数据集。"
+                    "S47",
+                    "S48"
+                  ]
+                },
+                {
+                  "id": "300229",
+                  "desc": "持续加大数据标注服务投入，数据服务OpenAPI已在北京、上海等数据交易所挂牌；AI软件收入2.63亿元。",
+                  "s": [
+                    "S45",
+                    "S49"
+                  ]
                 }
               ],
               "overseas": []
@@ -806,17 +1131,16 @@
               "localization": {
                 "t": "国内有视觉语料、行业知识和定制训练数据。",
                 "s": [
-                  "S30",
-                  "S31",
-                  "S32"
+                  "S50",
+                  "S2",
+                  "S51"
                 ]
               },
               "gap": {
                 "t": "版权范围与可用地区影响跨境复用。",
                 "s": [
-                  "S30",
-                  "S31",
-                  "S32"
+                  "S50",
+                  "S46"
                 ]
               },
               "share": {
@@ -826,37 +1150,37 @@
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得训练数据与知识服务同口径的国内自给或全球份额。",
+                "basis": "查过视觉中国、海天瑞声、拓尔思年报及IDC AI软件追踪：训练语料存在厂商大量自建自用（如运营商、互联网企业自产数据集），外采数据无统一分母，缺同口径自给率或全球份额，保持null。",
                 "key": {
-                  "t": "数据库存量和当期对外授权量要分别看。",
+                  "t": "拓尔思超6,000亿条数据日均更新超6亿条，库存量与当期对外授权量需分开统计。",
                   "s": [
-                    "S30",
-                    "S31",
-                    "S32"
+                    "S51"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "000681",
+                  "desc": "拥有超7亿图片、视频、音乐、3D等多模态核心数据资产，视觉内容与服务年收入7.77亿元。",
                   "s": [
-                    "S31"
-                  ],
-                  "desc": "年报披露可用于AI训练的多模态内容超过7亿，覆盖图片、音视频及3D模型。"
+                    "S50",
+                    "S47"
+                  ]
                 },
                 {
                   "id": "688787",
+                  "desc": "销售智能语音、视觉、自然语言训练数据，2025年收入约1.50亿、1.48亿、0.51亿元。",
                   "s": [
-                    "S30"
-                  ],
-                  "desc": "销售智能语音、计算机视觉和自然语言训练数据。"
+                    "S2"
+                  ]
                 },
                 {
                   "id": "300229",
+                  "desc": "超6,000亿条多模态数据形成超200万亿Token语料池供授权销售；AI软件收入2.63亿元。",
                   "s": [
-                    "S32"
-                  ],
-                  "desc": "以数据资产与拓天大模型支撑行业认知智能服务。"
+                    "S51",
+                    "S49"
+                  ]
                 }
               ],
               "overseas": []
@@ -873,19 +1197,14 @@
               "localization": {
                 "t": "斯坦福统计2025年中国发布30个重要AI模型。",
                 "s": [
-                  "S1",
-                  "S3",
-                  "S11",
-                  "S33"
+                  "S1"
                 ]
               },
               "gap": {
                 "t": "同口径美国50个，头部模型能力差距远小于数量差距。",
                 "s": [
                   "S1",
-                  "S3",
-                  "S11",
-                  "S33"
+                  "S9"
                 ]
               },
               "share": {
@@ -895,82 +1214,87 @@
               },
               "dom": {
                 "level": null,
-                "basis": "仅为单个平台下载结构，不能推断自给率。",
-                "key": {
-                  "t": "2024年8月至2025年8月，中国开放模型开发者占HuggingFace下载量17.1%，美国为15.8%。",
-                  "s": [
-                    "S1",
-                    "S3",
-                    "S11",
-                    "S33"
-                  ]
-                },
+                "basis": "17.1%为Hugging Face单个平台开放模型下载占比（含重复下载），不能推断国内模型市场收入或自给率；重要模型发布数量同样不构成自给率分母，保持null。",
                 "glob": {
                   "v": "17.1%",
-                  "t": "2024年8月至2025年8月中国开放模型开发者作品在Hugging Face下载中的占比。",
+                  "t": "2024年8月至2025年8月，中国开放权重模型开发者占Hugging Face全站模型下载量的17.1%（美国开发者15.8%）；属单平台开放模型下载份额、含重复下载，非收入份额。",
                   "s": [
-                    "S3"
+                    "S10"
+                  ]
+                },
+                "key": {
+                  "t": "2024年8月至2025年8月中国开放模型开发者占Hugging Face下载17.1%、美国15.8%；2025年9月阿里Qwen成为该平台下载最多LLM家族。",
+                  "s": [
+                    "S10"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "x-baidu",
+                  "desc": "2026Q3百度AI业务收入132亿元（占一般性业务收入53%），连续三个季度占比过半。",
                   "s": [
-                    "S11"
-                  ],
-                  "desc": "发布文心大模型4.0Turbo，结合知识增强与检索增强。"
+                    "S44"
+                  ]
                 },
                 {
                   "id": "002230",
+                  "desc": "讯飞星火X1深度推理模型率先落地场景；2025年大模型项目中标金额23.16亿元，中标数量与金额双第一。",
                   "s": [
-                    "S33"
+                    "S52"
                   ],
-                  "desc": "发布星火X1深度推理模型，支持复杂任务推理。"
+                  "leader": "2025年大模型相关项目中标金额23.16亿元、中标数量与金额均列行业第一（智能超参数监测口径，非收入份额，年报第30页转引）。",
+                  "ls": [
+                    "S52"
+                  ]
                 },
                 {
                   "id": "x-alibaba",
+                  "desc": "Qwen系列模型全球下载总量超30亿次、衍生模型超30万个；阿里云AI产品季度收入123.76亿元。",
                   "s": [
-                    "S3"
+                    "S39"
                   ],
-                  "desc": "通义千问开放权重模型家族在HuggingFace广泛传播。"
+                  "leader": "2025年9月Qwen超越Llama成为Hugging Face下载量最多的LLM模型家族（斯坦福HAI简报第3页）。",
+                  "ls": [
+                    "S10"
+                  ]
                 },
                 {
                   "id": "600941",
+                  "desc": "升级九天基础大模型3.0，推出超100款AI+产品及应用方案、29款垂类智能体；算力服务收入898亿元。",
                   "s": [
-                    "S28"
-                  ],
-                  "desc": "升级九天基础大模型3.0，支持行业应用。"
+                    "S40"
+                  ]
                 }
               ],
               "overseas": [
                 {
                   "id": "x-openai",
+                  "t": "发布GPT-5，提供通用推理和编程能力。",
                   "s": [
-                    "S20"
-                  ],
-                  "t": "发布GPT-5，提供通用推理和编程能力。"
+                    "S14"
+                  ]
                 },
                 {
                   "id": "x-anthropic",
+                  "t": "发布Claude Opus 4.5，覆盖编码和智能体任务。",
                   "s": [
-                    "S21"
-                  ],
-                  "t": "发布ClaudeOpus4.5，覆盖编码和智能体任务。"
+                    "S15"
+                  ]
                 },
                 {
                   "id": "x-google",
+                  "t": "Google DeepMind推出Gemini 3多模态模型。",
                   "s": [
-                    "S22"
-                  ],
-                  "t": "GoogleDeepMind推出Gemini3多模态模型。"
+                    "S16"
+                  ]
                 },
                 {
                   "id": "x-meta",
+                  "t": "Llama系列是开放权重模型的重要参照（2025年9月下载被Qwen超越）。",
                   "s": [
-                    "S3"
-                  ],
-                  "t": "Llama系列是开放权重模型的重要参照。"
+                    "S10"
+                  ]
                 }
               ]
             },
@@ -981,17 +1305,15 @@
               "localization": {
                 "t": "国内平台提供模型托管与接口服务。",
                 "s": [
-                  "S13",
-                  "S33",
-                  "S15"
+                  "S44",
+                  "S53",
+                  "S39"
                 ]
               },
               "gap": {
                 "t": "微软将开发与管理结合，迁移时需要比较工具和数据接口。",
                 "s": [
-                  "S13",
-                  "S33",
-                  "S15"
+                  "S17"
                 ]
               },
               "share": {
@@ -1001,39 +1323,46 @@
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得AI开发平台同口径的国内自给或全球份额。",
+                "basis": "查过IDC《中国AI软件市场半年度追踪，26H1》（机器学习平台公有云阿里PAI份额47.5%领先；私有化范式智能45.3%第一、华为20.6%第二）及千帆/讯飞开放平台收入数据：公有云与私有化分开统计且剩余厂商未按国别汇总，无法得全口径国内自给率，保持null。",
                 "key": {
-                  "t": "平台接入模型数量无法替代实际调用量与付费留存。",
+                  "t": "IDC统计2026H1中国机器学习平台公有云市场53.0亿元中阿里份额47.5%领先；私有化市场13.0亿元中范式智能45.3%第一、华为20.6%第二。",
                   "s": [
-                    "S13",
-                    "S33",
-                    "S15"
+                    "S42"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "x-baidu",
+                  "desc": "千帆MaaS平台外部客户Token调用收入同比增长1159%，GPU云收入同比增长191%（2026Q3）。",
                   "s": [
-                    "S13"
-                  ],
-                  "desc": "提供千帆模型服务平台，面向企业开发者。"
+                    "S44"
+                  ]
                 },
                 {
                   "id": "002230",
+                  "desc": "讯飞AI开放平台向开发者提供智能能力，2025年开放平台收入60.88亿元、开发者超1,000万。",
                   "s": [
-                    "S33"
-                  ],
-                  "desc": "通过讯飞AI开放平台向开发者提供智能能力。"
+                    "S53",
+                    "S54"
+                  ]
+                },
+                {
+                  "id": "x-alibaba",
+                  "desc": "阿里云PAI平台提供数据准备、模型训练、微调与推理部署一站式工具链，AI相关产品季收入123.76亿元。",
+                  "s": [
+                    "S42",
+                    "S39"
+                  ]
                 }
               ],
               "overseas": [
                 {
                   "id": "x-msft",
+                  "t": "Azure AI Foundry帮助开发者构建和管理应用及智能体（客户含Fujitsu、NTT Data、Stanford Health Care）。",
                   "s": [
-                    "S15"
-                  ],
-                  "t": "AzureAIFoundry帮助开发者构建和管理应用及智能体。"
+                    "S17"
+                  ]
                 }
               ]
             },
@@ -1044,19 +1373,15 @@
               "localization": {
                 "t": "国内已有飞桨和昇思生态。",
                 "s": [
-                  "S11",
-                  "S12",
-                  "S19",
-                  "S14"
+                  "S3",
+                  "S12"
                 ]
               },
               "gap": {
                 "t": "PyTorch与TensorFlow具备长期社区积累。",
                 "s": [
-                  "S11",
-                  "S12",
-                  "S19",
-                  "S14"
+                  "S13",
+                  "S4"
                 ]
               },
               "share": {
@@ -1066,47 +1391,51 @@
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得算法框架同口径的国内自给或全球份额。",
+                "basis": "查过飞桨（S11：1465万开发者）、昇思MindSpore（S12）及PyTorch（S19）、TensorFlow（S14）公开资料：生态用户口径互相重叠且含大量海外框架使用者，缺少同一时期四套框架国内使用份额，未按开发者注册量划档，保持null。",
                 "key": {
-                  "t": "缺少同一时期国内四套框架使用份额，开发者数未当成市场份额。",
+                  "t": "飞桨文心生态2024年6月披露1465万开发者、37万家企事业单位（生态口径，不等于框架独占市场份额）。",
                   "s": [
-                    "S11",
-                    "S12",
-                    "S19",
-                    "S14"
+                    "S3"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "x-baidu",
+                  "desc": "发布飞桨框架3.0；飞桨文心生态凝聚1,465万开发者、服务37万家企事业单位、创建95万个模型。",
                   "s": [
-                    "S11"
-                  ],
-                  "desc": "发布飞桨框架3.0，用于文心模型研发与优化。"
+                    "S3"
+                  ]
                 },
                 {
                   "id": "x-huawei",
+                  "desc": "昇思MindSpore为上海昇思生态创新中心核心框架；达观数据、合合信息、上海交大、中国商飞等16家机构入驻。",
                   "s": [
                     "S12"
-                  ],
-                  "desc": "参与建设上海昇思生态创新中心，支持MindSpore开发生态。"
+                  ]
+                },
+                {
+                  "id": "x-tencent",
+                  "desc": "开源端侧神经网络推理框架ncnn，已在微信、QQ、Qzone、天天P图等腾讯应用中使用。",
+                  "s": [
+                    "S55"
+                  ]
                 }
               ],
               "overseas": [
                 {
                   "id": "x-meta",
+                  "t": "将PyTorch项目移交Linux基金会体系下的基金会治理。",
                   "s": [
-                    "S19"
-                  ],
-                  "t": "将PyTorch项目移交Linux基金会体系下的基金会治理。"
+                    "S13"
+                  ]
                 },
                 {
                   "id": "x-google",
+                  "t": "开源TensorFlow机器学习框架。",
                   "s": [
-                    "S14"
-                  ],
-                  "t": "开源TensorFlow机器学习框架。"
+                    "S4"
+                  ]
                 }
               ]
             }
@@ -1128,17 +1457,15 @@
               "localization": {
                 "t": "国内已部署行业视觉模型。",
                 "s": [
-                  "S34",
-                  "S35",
-                  "S36"
+                  "S56",
+                  "S57",
+                  "S58"
                 ]
               },
               "gap": {
                 "t": "跨数据集比较需统一误报率与检测条件。",
                 "s": [
-                  "S34",
-                  "S35",
-                  "S36"
+                  "S42"
                 ]
               },
               "share": {
@@ -1148,37 +1475,50 @@
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得计算机视觉同口径的国内自给或全球份额。",
+                "basis": "查过IDC《中国AI软件市场半年度追踪，26H1》计算机视觉私有化市场（2026H1规模43.2亿元，商汤19.5%第一、海康16.5%第二、创新奇智10.2%第三，前三名均为中国厂商、合计46.2%）：报告仅覆盖私有化软件子集且未披露剩余53.8%厂商的国别合计，无法换算全行业自给率，保持null。",
                 "key": {
-                  "t": "应结合具体视频场景评估识别效果。",
+                  "t": "2026H1中国计算机视觉私有化市场43.2亿元（同比+16.8%）：商汤19.5%、海康威视16.5%、创新奇智10.2%（IDC）。",
                   "s": [
-                    "S34",
-                    "S35",
-                    "S36"
+                    "S42"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "002415",
+                  "desc": "观澜大模型底座扎根近百个垂直行业，工业制造等场景算法规模化落地；全年营收925.08亿元。",
                   "s": [
-                    "S34"
-                  ],
-                  "desc": "观澜大模型系列用于工业制造和公共安全等视觉场景。"
+                    "S56",
+                    "S59"
+                  ]
                 },
                 {
                   "id": "002236",
+                  "desc": "星汉大模型用于城市治理与行业智能体，覆盖社会治安、交通畅行等场景；全年营收327.44亿元。",
                   "s": [
-                    "S35"
-                  ],
-                  "desc": "星汉大模型结合视图中台支持视频分析。"
+                    "S57",
+                    "S60"
+                  ]
                 },
                 {
                   "id": "688327",
+                  "desc": "人工智能解决方案收入4.15亿元；机场综合平台基于自研人脸识别与跨镜追踪提供登机全流程服务。",
                   "s": [
-                    "S36"
+                    "S61",
+                    "S62"
+                  ]
+                },
+                {
+                  "id": "x-sensetime",
+                  "desc": "2025年视觉AI收入10.47亿元（同比+3.4%）；IDC计算机视觉私有化份额19.5%居首。",
+                  "s": [
+                    "S58",
+                    "S42"
                   ],
-                  "desc": "将计算机视觉与人机协同操作系统结合用于智慧治理。"
+                  "leader": "中国计算机视觉私有化市场份额19.5%、位居第一（IDC《中国AI软件市场半年度追踪，26H1》）。",
+                  "ls": [
+                    "S42"
+                  ]
                 }
               ],
               "overseas": []
@@ -1190,15 +1530,14 @@
               "localization": {
                 "t": "国内已有多语会议和语音交互产品。",
                 "s": [
-                  "S33",
-                  "S36"
+                  "S63",
+                  "S42"
                 ]
               },
               "gap": {
                 "t": "海外对标应使用相同语言和录音质量。",
                 "s": [
-                  "S33",
-                  "S36"
+                  "S42"
                 ]
               },
               "share": {
@@ -1208,29 +1547,41 @@
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得语音识别同口径的国内自给或全球份额。",
+                "basis": "查过IDC《中国AI软件市场半年度追踪，26H1》语音语义私有化市场（2026H1约62.0亿元，科大讯飞15.6%第一、百度14.7%第二）及上市公司年报：私有化子集未披露全部厂商国别合计，公有云语音与开源语音模型调用未纳入，无同口径国内自给率，保持null。",
                 "key": {
-                  "t": "语音翻译质量还受上游识别错误影响。",
+                  "t": "2026H1中国语音语义私有化市场约62.0亿元：科大讯飞15.6%第一、百度14.7%第二（IDC）。",
                   "s": [
-                    "S33",
-                    "S36"
+                    "S42"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "002230",
+                  "desc": "讯飞听见SaaS总用户突破1亿（海外超170万），升级中英粤自由说语音大模型；开放平台年收入60.88亿元。",
                   "s": [
-                    "S33"
+                    "S63",
+                    "S53"
                   ],
-                  "desc": "讯飞听见推出海外版多语种会议系统。"
+                  "leader": "中国语音语义私有化市场份额15.6%、位居第一（IDC《中国AI软件市场半年度追踪，26H1》）。",
+                  "ls": [
+                    "S42"
+                  ]
                 },
                 {
                   "id": "688327",
+                  "desc": "机场综合服务平台集成自研语音识别与人脸识别技术提供登机全流程服务；全年总营收5.01亿元。",
                   "s": [
-                    "S36"
-                  ],
-                  "desc": "多模态语音模型支持多语种识别、翻译和关键词识别。"
+                    "S62",
+                    "S64"
+                  ]
+                },
+                {
+                  "id": "x-baidu",
+                  "desc": "中国语音语义私有化份额14.7%居第二（IDC）；语音交互升级支持政务热线、金融客服等场景。",
+                  "s": [
+                    "S42"
+                  ]
                 }
               ],
               "overseas": []
@@ -1247,17 +1598,16 @@
               "localization": {
                 "t": "拓天和从容等模型已支持行业服务。",
                 "s": [
-                  "S32",
-                  "S36",
-                  "S33"
+                  "S51",
+                  "S65",
+                  "S66"
                 ]
               },
               "gap": {
                 "t": "不同语言和知识库的问答成绩不能直接比较。",
                 "s": [
-                  "S32",
-                  "S36",
-                  "S33"
+                  "S52",
+                  "S66"
                 ]
               },
               "share": {
@@ -1267,37 +1617,38 @@
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得自然语言处理同口径的国内自给或全球份额。",
+                "basis": "查过拓尔思、云从科技、科大讯飞2025年报及IDC《中国AI软件市场半年度追踪，26H1》（语音语义私有化中含语义，但未单列纯NLP软件全口径份额）：NLP嵌入大量行业软件与通用大模型内，无独立同口径国内自给率统计，保持null。",
                 "key": {
-                  "t": "评估时区分文本生成、检索和业务操作。",
+                  "t": "科大讯飞2025年大模型相关项目中标金额23.16亿元（第三方招投标监测口径），不等于纯NLP软件市场份额。",
                   "s": [
-                    "S32",
-                    "S36",
-                    "S33"
+                    "S52"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "300229",
+                  "desc": "拓天大模型定位政务、金融、媒体等行业专用大模型；人工智能软件产品及服务收入2.63亿元。",
                   "s": [
-                    "S32"
-                  ],
-                  "desc": "结合自然语言处理和拓天大模型提供行业文本处理服务。"
+                    "S51",
+                    "S49"
+                  ]
                 },
                 {
                   "id": "688327",
+                  "desc": "从容多模态模型覆盖自然语言处理、中文理解等场景；人工智能解决方案收入4.15亿元。",
                   "s": [
-                    "S36"
-                  ],
-                  "desc": "基于从容多模态模型和人机协同操作系统提供智能客服。"
+                    "S65",
+                    "S61"
+                  ]
                 },
                 {
                   "id": "002230",
+                  "desc": "提供讯飞智文、讯飞绘文等AI文本创作产品；2025年开放平台收入60.88亿元。",
                   "s": [
-                    "S33"
-                  ],
-                  "desc": "提供讯飞智文、讯飞绘文等内容创作产品。"
+                    "S66",
+                    "S53"
+                  ]
                 }
               ],
               "overseas": []
@@ -1309,17 +1660,14 @@
               "localization": {
                 "t": "国内已有面向企业的知识管理平台。",
                 "s": [
-                  "S37",
-                  "S38",
-                  "S18"
+                  "S67",
+                  "S68"
                 ]
               },
               "gap": {
                 "t": "谷歌面向开放搜索，企业图谱更依赖内部权限与数据质量。",
                 "s": [
-                  "S37",
-                  "S38",
-                  "S18"
+                  "S69"
                 ]
               },
               "share": {
@@ -1329,39 +1677,47 @@
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得知识图谱同口径的国内自给或全球份额。",
+                "basis": "查过星环科技、远光软件、国投智能年报及谷歌知识图谱资料：知识图谱多以模块形式嵌入大数据平台或业务系统，缺少独立产品口径的国内自给率或全球份额统计，保持null。",
                 "key": {
-                  "t": "图中的实体关系与向量相似度解决不同检索问题。",
+                  "t": "企业知识图谱常与向量检索、RAG及图计算组合交付（如星环TKH），单一授权收入难以拆分。",
                   "s": [
-                    "S37",
-                    "S38",
-                    "S18"
+                    "S67"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "688031",
+                  "desc": "TKH平台构建管理企业知识图谱并集成向量检索与图计算；软件产品与技术服务收入3.62亿元。",
                   "s": [
-                    "S37"
-                  ],
-                  "desc": "TKH构建和管理企业知识图谱，整合向量检索和图计算。"
+                    "S67",
+                    "S70"
+                  ]
                 },
                 {
                   "id": "002063",
+                  "desc": "融合大模型、OCR与知识图谱支撑智能问答和填报；人工智能业务收入3.71亿元。",
                   "s": [
-                    "S38"
-                  ],
-                  "desc": "在智能问答和填报中融合大模型、文字识别与知识图谱。"
+                    "S68",
+                    "S71"
+                  ]
+                },
+                {
+                  "id": "300188",
+                  "desc": "Qiko大模型对话平台采用知识图谱检索技术，支持跨模态智能对话；全年营收14.11亿元。",
+                  "s": [
+                    "S72",
+                    "S73"
+                  ]
                 }
               ],
               "overseas": [
                 {
                   "id": "x-google",
+                  "t": "将知识图谱用于搜索实体与关系理解。",
                   "s": [
-                    "S18"
-                  ],
-                  "t": "将知识图谱用于搜索实体与关系理解。"
+                    "S69"
+                  ]
                 }
               ]
             }
@@ -1383,17 +1739,15 @@
               "localization": {
                 "t": "国内已有视频治理和取证分析产品。",
                 "s": [
-                  "S34",
-                  "S35",
-                  "S39"
+                  "S56",
+                  "S57",
+                  "S74"
                 ]
               },
               "gap": {
                 "t": "海外部署还需适应当地数据规则。",
                 "s": [
-                  "S34",
-                  "S35",
-                  "S39"
+                  "S75"
                 ]
               },
               "share": {
@@ -1405,35 +1759,41 @@
                 "level": "na",
                 "basis": "本地服务，不涉及进口替代。",
                 "key": {
-                  "t": "检索结果需保留人工复核流程。",
+                  "t": "检索与取证结果需保留人工复核流程；海康2025年营收925.08亿元、大华327.44亿元为含硬件总口径。",
                   "s": [
-                    "S34",
-                    "S35",
-                    "S39"
+                    "S59",
+                    "S60"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "002415",
+                  "desc": "面向公共安全与城市治理部署观澜系列垂类算法；2025年营业收入925.08亿元。",
                   "s": [
-                    "S34"
+                    "S56",
+                    "S59"
                   ],
-                  "desc": "面向公共安全与城市治理部署观澜系列算法。"
+                  "leader": "2025年全球视频监控设备市场份额约21.6%、连续14年稳居全球第一（Omdia、IDC等机构测算）。",
+                  "ls": [
+                    "S75"
+                  ]
                 },
                 {
                   "id": "002236",
+                  "desc": "以星汉大模型支持社会治安与城市治理视频分析；2025年营业收入327.44亿元。",
                   "s": [
-                    "S35"
-                  ],
-                  "desc": "以星汉大模型和智能中枢支持城市治理视频分析。"
+                    "S57",
+                    "S60"
+                  ]
                 },
                 {
                   "id": "300188",
+                  "desc": "取证分析模块新增AI线索分析推荐、人像检索功能；2025年营业收入14.11亿元。",
                   "s": [
-                    "S39"
-                  ],
-                  "desc": "在取证分析产品中提供AI线索推荐和人像检索。"
+                    "S74",
+                    "S73"
+                  ]
                 }
               ],
               "overseas": []
@@ -1445,17 +1805,16 @@
               "localization": {
                 "t": "国内助手覆盖买家导购、卖家服务和客服。",
                 "s": [
-                  "S40",
-                  "S41",
-                  "S42"
+                  "S76",
+                  "S77",
+                  "S78"
                 ]
               },
               "gap": {
                 "t": "跨境业务还需处理语种与商品规则差异。",
                 "s": [
-                  "S40",
-                  "S41",
-                  "S42"
+                  "S77",
+                  "S76"
                 ]
               },
               "share": {
@@ -1467,35 +1826,35 @@
                 "level": "na",
                 "basis": "本地服务，不涉及进口替代。",
                 "key": {
-                  "t": "导购使用量与增量成交应分开衡量。",
+                  "t": "导购对话量与成交转化需分开衡量：值得买披露AI购物管家带来订单转化率与日均订单量同比变化。",
                   "s": [
-                    "S40",
-                    "S41",
-                    "S42"
+                    "S76"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "300785",
+                  "desc": "AI购物管家张大妈升级多智能体架构，2025年618经其达成订单转化率同比+162.6%、双11日均订单量+13.0%。",
                   "s": [
-                    "S40"
-                  ],
-                  "desc": "将张大妈AI购物管家作为独立应用上线。"
+                    "S76"
+                  ]
                 },
                 {
                   "id": "002315",
+                  "desc": "AI麦可服务外贸卖家、SourcingAI辅助买家，中国制造网收费会员29,793位；全年营收19.14亿元。",
                   "s": [
-                    "S41"
-                  ],
-                  "desc": "AI麦可服务外贸卖家，SourcingAI辅助买家采购。"
+                    "S77",
+                    "S79"
+                  ]
                 },
                 {
                   "id": "688365",
+                  "desc": "AI电商客服快麦小智服务超5,000家品牌与商家；2025年公司营业收入5.63亿元（同比+17.88%）。",
                   "s": [
-                    "S42"
-                  ],
-                  "desc": "快麦小智提供跨平台电商智能客服。"
+                    "S78",
+                    "S80"
+                  ]
                 }
               ],
               "overseas": []
@@ -1507,17 +1866,15 @@
               "localization": {
                 "t": "国内已覆盖影像介入、病历和临床助手。",
                 "s": [
-                  "S43",
-                  "S44",
-                  "S45"
+                  "S81",
+                  "S20",
+                  "S21"
                 ]
               },
               "gap": {
                 "t": "不同地区的临床验证与准入要求难以统一。",
                 "s": [
-                  "S43",
-                  "S44",
-                  "S45"
+                  "S20"
                 ]
               },
               "share": {
@@ -1529,35 +1886,37 @@
                 "level": "na",
                 "basis": "本地服务，不涉及进口替代。",
                 "key": {
-                  "t": "文书辅助和临床诊断属于不同任务，不能共用准确率。",
+                  "t": "文书辅助与介入影像辅助属于不同任务：联影uVera平台升级，嘉和推大模型辅助电子病历，卫宁推就医智能体。",
                   "s": [
-                    "S43",
-                    "S44",
-                    "S45"
+                    "S81",
+                    "S20",
+                    "S21"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "688271",
+                  "desc": "持续升级介入人工智能平台uVera；介入DSA系统uAngio AVIVA年度订单首破100台、累计用户超180家。",
                   "s": [
-                    "S43"
-                  ],
-                  "desc": "在介入诊疗设备体系中提供uVera人工智能平台。"
+                    "S81"
+                  ]
                 },
                 {
                   "id": "688246",
+                  "desc": "自研大模型辅助电子病历自动生成技术，客户中近四十家医院获电子病历五级及以上认证；营收4.04亿元。",
                   "s": [
-                    "S44"
-                  ],
-                  "desc": "已落地病历内涵质控规则库及大模型辅助文书应用。"
+                    "S20",
+                    "S82"
+                  ]
                 },
                 {
                   "id": "300253",
+                  "desc": "子公司就医智能体已在全国上百家医院上线、护理机器人投入实际使用；软件及服务收入17.34亿元。",
                   "s": [
-                    "S45"
-                  ],
-                  "desc": "将WiNGPT医疗模型与WiNEX智能助手嵌入医疗业务系统。"
+                    "S21",
+                    "S83"
+                  ]
                 }
               ],
               "overseas": []
@@ -1569,17 +1928,15 @@
               "localization": {
                 "t": "国内已有金融问答、保险客服和理财柜台应用。",
                 "s": [
-                  "S46",
-                  "S47",
-                  "S48"
+                  "S84",
+                  "S8",
+                  "S25"
                 ]
               },
               "gap": {
                 "t": "多机构使用频率口径差异较大。",
                 "s": [
-                  "S46",
-                  "S47",
-                  "S48"
+                  "S8"
                 ]
               },
               "share": {
@@ -1591,35 +1948,35 @@
                 "level": "na",
                 "basis": "本地服务，不涉及进口替代。",
                 "key": {
-                  "t": "服务次数包含重复交互，不等于独立客户数量。",
+                  "t": "平安AI坐席17.02亿次为外呼与应答服务总次数，包含重复交互，不等于独立客户数。",
                   "s": [
-                    "S46",
-                    "S47",
-                    "S48"
+                    "S8"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "300033",
+                  "desc": "问财投资助手覆盖选股等智能问答场景；2025年营业收入60.29亿元（同比+44.00%）。",
                   "s": [
-                    "S46"
-                  ],
-                  "desc": "问财投资助手提供智能问答、策略生成及风险提示。"
+                    "S84",
+                    "S85"
+                  ]
                 },
                 {
                   "id": "601318",
+                  "desc": "2025年平安AI坐席服务量约17.02亿次、覆盖80%客服总量（语音与文本机器人外呼应答）。",
                   "s": [
-                    "S47"
-                  ],
-                  "desc": "2025年AI坐席服务约17.02亿次，涵盖信用卡和保险外呼及应答。"
+                    "S8"
+                  ]
                 },
                 {
                   "id": "600570",
+                  "desc": "理财销售平台落地大模型智能柜台，完成26家新客户签约、18家上线；全年营收57.83亿元。",
                   "s": [
-                    "S48"
-                  ],
-                  "desc": "理财销售平台已落地大模型智能柜台。"
+                    "S25",
+                    "S86"
+                  ]
                 }
               ],
               "overseas": []
@@ -1636,19 +1993,14 @@
               "localization": {
                 "t": "2026年5月快手披露可灵约70%收入来自海外。",
                 "s": [
-                  "S7",
-                  "S8",
-                  "S9",
-                  "S10"
+                  "S23"
                 ]
               },
               "gap": {
                 "t": "Runway侧重参考图角色一致性，即梦支持多模态输入，缺少可比返工率。",
                 "s": [
-                  "S7",
-                  "S8",
-                  "S9",
-                  "S10"
+                  "S87",
+                  "S88"
                 ]
               },
               "share": {
@@ -1660,52 +2012,52 @@
                 "level": "na",
                 "basis": "本地内容服务，不涉及进口替代。",
                 "key": {
-                  "t": "海外收入占单个产品收入的比例不能代表全球市场份额。",
+                  "t": "可灵海外收入占比70%是单一产品收入结构，不能代表全球市场份额；Runway Gen-4提供图生视频角色一致性。",
                   "s": [
-                    "S7",
-                    "S8",
-                    "S9",
-                    "S10"
+                    "S23",
+                    "S87"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "x-kuaishou",
+                  "desc": "2026Q2可灵AI营业收入超8.5亿元（同比增超200%），全球用户破1亿、企业客户近5万家。",
                   "s": [
-                    "S7"
-                  ],
-                  "desc": "2026年第二季度可灵收入超过8.5亿元。"
+                    "S22"
+                  ]
                 },
                 {
                   "id": "x-bytedance",
+                  "desc": "Seedance 2.0已上线即梦AI、豆包等平台面向用户开放，支持多模态音视频联合生成输入。",
                   "s": [
-                    "S9"
-                  ],
-                  "desc": "即梦AI接入Seedance2.0，支持多类参考素材输入。"
+                    "S88"
+                  ]
                 },
                 {
                   "id": "002624",
+                  "desc": "游戏业务收入57.11亿元；完美AIGC平台集成AI生图与大模型角色扮演并融入内部游戏研发管线。",
                   "s": [
-                    "S49"
-                  ],
-                  "desc": "自研智能体平台，支持游戏生产与开发工具调用。"
+                    "S89",
+                    "S90"
+                  ]
                 },
                 {
                   "id": "000681",
+                  "desc": "面向汽车、快消、传媒等行业客户提供AIGC图片与视频定制服务；视觉内容收入7.77亿元。",
                   "s": [
-                    "S31"
-                  ],
-                  "desc": "提供可用于创作及模型训练的版权视觉内容。"
+                    "S91",
+                    "S47"
+                  ]
                 }
               ],
               "overseas": [
                 {
                   "id": "x-runway",
+                  "t": "Gen-4 Video提供图生视频与角色一致性控制，Gen-4.5支持原生音频生成（2025年12月版清单）。",
                   "s": [
-                    "S10"
-                  ],
-                  "t": "Gen-4提供图生视频与角色一致性控制。"
+                    "S87"
+                  ]
                 }
               ]
             },
@@ -1716,19 +2068,16 @@
               "localization": {
                 "t": "国内已有过程优化和视觉检测应用。",
                 "s": [
-                  "S50",
-                  "S34",
-                  "S51",
-                  "S16"
+                  "S92",
+                  "S93",
+                  "S7"
                 ]
               },
               "gap": {
                 "t": "海外制造项目也将AI嵌入工程设计和生产。",
                 "s": [
-                  "S50",
-                  "S34",
-                  "S51",
-                  "S16"
+                  "S19",
+                  "S92"
                 ]
               },
               "share": {
@@ -1740,45 +2089,45 @@
                 "level": "na",
                 "basis": "本地服务，不涉及进口替代。",
                 "key": {
-                  "t": "内部平台开放使用不能直接计为外部软件销售。",
+                  "t": "内部平台开放使用不等于外部软件收入：汇川iFG目前面向内部全域开放；中控TPT已对外行业落地。",
                   "s": [
-                    "S50",
-                    "S34",
-                    "S51",
-                    "S16"
+                    "S7",
+                    "S92"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "688777",
+                  "desc": "时序大模型TPT拓展至13个行业并在中国石油等落地；全年营业收入80.73亿元。",
                   "s": [
-                    "S50"
-                  ],
-                  "desc": "时间序列大模型TPT用于流程工业装置运行分析。"
+                    "S92"
+                  ]
                 },
                 {
                   "id": "002415",
+                  "desc": "依托安全生产与工业大模型提供生产智造、质控方案，在工业制造规模部署；营收925.08亿元。",
                   "s": [
-                    "S34"
-                  ],
-                  "desc": "在工业制造场景部署垂类视觉大模型算法。"
+                    "S93",
+                    "S59"
+                  ]
                 },
                 {
                   "id": "300124",
+                  "desc": "工业智脑iFG已面向公司内部全域开放（非外部软件销售）；全年营业收入451.05亿元。",
                   "s": [
-                    "S51"
-                  ],
-                  "desc": "汇川工业智脑iFG已面向公司内部开放，整合模型和知识库。"
+                    "S7",
+                    "S94"
+                  ]
                 }
               ],
               "overseas": [
                 {
                   "id": "x-palantir",
+                  "t": "与Natilus合作在航空工程设计与制造中部署AI系统。",
                   "s": [
-                    "S16"
-                  ],
-                  "t": "与Natilus合作部署面向航空工程设计与制造的AI系统。"
+                    "S19"
+                  ]
                 }
               ]
             },
@@ -1789,17 +2138,16 @@
               "localization": {
                 "t": "国内产品涉及电网数智化、智能体和热电装置。",
                 "s": [
-                  "S38",
-                  "S52",
-                  "S50"
+                  "S71",
+                  "S95",
+                  "S96"
                 ]
               },
               "gap": {
                 "t": "不同负荷及燃料条件下的节能结果不可直接类比。",
                 "s": [
-                  "S38",
-                  "S52",
-                  "S50"
+                  "S96",
+                  "S95"
                 ]
               },
               "share": {
@@ -1811,35 +2159,36 @@
                 "level": "na",
                 "basis": "本地服务，不涉及进口替代。",
                 "key": {
-                  "t": "评估热电优化应保留负荷与工况基准。",
+                  "t": "热电及电网优化效果应保留负荷与工况基准；远光智慧能源收入含非AI数智化业务。",
                   "s": [
-                    "S38",
-                    "S52",
-                    "S50"
+                    "S71",
+                    "S96"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "002063",
+                  "desc": "智慧能源业务收入3.89亿元；智能问答、审核等AI项目在国家电网、南方电网、中国华电上线。",
                   "s": [
-                    "S38"
-                  ],
-                  "desc": "面向能源企业提供数智化服务，将知识图谱和模型用于问答及填报。"
+                    "S71",
+                    "S97"
+                  ]
                 },
                 {
                   "id": "600406",
+                  "desc": "AgentSphere智能体平台获信通院5级认证（能源行业唯一），服务能源数字化；全年营收662.29亿元。",
                   "s": [
-                    "S52"
-                  ],
-                  "desc": "提供AgentSphere智能体平台，服务能源行业数字化。"
+                    "S95"
+                  ]
                 },
                 {
                   "id": "688777",
+                  "desc": "面向热电、石化等行业构建控制与优化类Agent，在古雷热电项目应用；总营收80.73亿元。",
                   "s": [
-                    "S50"
-                  ],
-                  "desc": "针对热电等行业提供装置状态评价与参数优化智能体。"
+                    "S96",
+                    "S92"
+                  ]
                 }
               ],
               "overseas": []
@@ -1851,17 +2200,15 @@
               "localization": {
                 "t": "国内已形成路口、轨道和无人出行应用。",
                 "s": [
-                  "S53",
-                  "S54",
-                  "S23"
+                  "S98",
+                  "S99",
+                  "S44"
                 ]
               },
               "gap": {
                 "t": "境外道路测试与国内商业运营阶段不同。",
                 "s": [
-                  "S53",
-                  "S54",
-                  "S23"
+                  "S44"
                 ]
               },
               "share": {
@@ -1873,35 +2220,35 @@
                 "level": "na",
                 "basis": "本地服务，不涉及进口替代。",
                 "key": {
-                  "t": "路侧管理与车内驾驶系统分别统计，详见无人驾驶出租车行业。",
+                  "t": "路侧管理与车内驾驶系统分别统计：萝卜快跑为出行运营里程口径，千方、佳都多为路网/轨交项目口径。",
                   "s": [
-                    "S53",
-                    "S54",
-                    "S23"
+                    "S44",
+                    "S98"
                   ]
                 }
               },
               "companies": [
                 {
                   "id": "002373",
+                  "desc": "路网交通大模型在黑龙江、吉林、河北等多省落地；智慧交通收入27.34亿元（同比+25.32%）。",
                   "s": [
-                    "S53"
-                  ],
-                  "desc": "路网交通大模型已落地多个场景，并提供路口大模型一体机。"
+                    "S98",
+                    "S100"
+                  ]
                 },
                 {
                   "id": "600728",
+                  "desc": "知行交通大模型3.0落地运维与信控，应用于重庆轨道15号线等项目；全年营收101.28亿元。",
                   "s": [
-                    "S54"
-                  ],
-                  "desc": "发布佳都知行交通行业大模型，支持交通业务知识处理。"
+                    "S99"
+                  ]
                 },
                 {
                   "id": "x-baidu",
+                  "desc": "萝卜快跑覆盖30座城市，2026Q3完成约3,400万自动驾驶公里、累计里程超3.9亿公里。",
                   "s": [
-                    "S23"
-                  ],
-                  "desc": "通过ApolloGo萝卜快跑提供无人驾驶出行服务。"
+                    "S44"
+                  ]
                 }
               ],
               "overseas": []
