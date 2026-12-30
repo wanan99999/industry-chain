@@ -1,14 +1,14 @@
 {
   "id": "robotaxi",
   "name": "无人驾驶出租车",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "status": "公开资料核实版",
   "tagline": "从RT6的单车硬件成本到车队运营，分开看车规零件量产、整车交付与载客服务。",
   "share_basis": {
     "label": "单车成本占比",
     "s": "S1",
-    "t": "爱建证券2025年12月23日报告第15页图表26及正文，以百度第六代RT6整车成本为分母。",
-    "rest": "仅列自动驾驶硬件合计，其他整车模块未分拆。传感器、计算、底盘不再单独加总。"
+    "t": "爱建证券2025年12月23日报告第15页图表26（资料来源：沙利文）及正文：以萝卜快跑第六代RT6为例，硬件成本占整车成本约33%。",
+    "rest": "仅“自动驾驶硬件合计”（33%）计入顶层占比合计；摄像头、毫米波雷达、激光雷达、域控制器等均包含在这33%硬件内，子环节不重复加总。其余约67%按正文口径为整车其他非智驾硬件模块成本（车身、底盘、动力、座舱等），原文未逐项拆分，线控底盘、软件、地图与运营费用另作跟踪。"
   },
   "sources": {
     "S1": {
@@ -18,262 +18,454 @@
       "url": "https://pdf.dfcfw.com/pdf/H3_AP202512231806620593_1.pdf#page=15"
     },
     "S2": {
-      "org": "小马智行",
-      "title": "2026年第三季度业绩",
-      "date": "2026-11-17",
-      "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total"
-    },
-    "S3": {
-      "org": "文远知行",
-      "title": "2026年第三季度业绩",
-      "date": "2026-11-20",
-      "url": "https://ir.weride.ai/news-releases/news-release-details/overseas-revenue-1715-yoy-contributing-nearly-half-total-revenue"
-    },
-    "S4": {
-      "org": "百度集团",
-      "title": "2026年第三季度业绩",
-      "date": "2026-11-16",
-      "url": "https://ir.baidu.com/node/14996/pdf#page=2"
-    },
-    "S5": {
-      "org": "Waymo",
-      "title": "2026年度运营回顾",
-      "date": "2026-12-22",
-      "url": "https://waymo.com/blog/2026/12/2026-year-in-review/"
-    },
-    "S6": {
-      "org": "北京市人大常委会",
-      "title": "北京市自动驾驶汽车条例",
-      "date": "2024-12-31",
-      "url": "https://www.bjrd.gov.cn/zyfb/202501/t20250102_3979083.html"
-    },
-    "S7": {
-      "org": "深圳政府在线（引深圳特区报）",
-      "title": "智能网联汽车管理条例修正通过",
-      "date": "2026-05-26",
-      "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12806074.html"
-    },
-    "S8": {
-      "org": "工信部",
-      "title": "准入和上路通行试点进展",
-      "date": "2024-06-04",
-      "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2024/art_53796f0c2b98445783b4dc5ae99ace8f.html"
-    },
-    "S9": {
-      "org": "鑫巨宏审核问询回复（引Yole）",
-      "title": "北交所问询回复·车载激光雷达出货",
-      "date": "2026-08-07",
-      "url": "https://www.bse.cn/disclosure/2026/2026-08-07/1786087823_763573.pdf#page=11"
-    },
-    "S10": {
-      "org": "中投顾问",
-      "title": "智能网联汽车行业深度分析·第15页",
-      "date": "2026-05",
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202605281822944695_1.pdf?1779985568000.pdf=#page=15"
-    },
-    "S11": {
-      "org": "华金证券（引盖世汽车）",
-      "title": "智能驾驶系列报告四·第46页",
-      "date": "2024-10-09",
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202410091640230035_1.pdf#page=46"
-    },
-    "S12": {
-      "org": "华金证券",
-      "title": "2026年投资策略·第49页",
-      "date": "2025-12-30",
-      "url": "https://pdf.dfcfw.com/pdf/H301_AP202512301811259228_1.pdf#page=49"
-    },
-    "S13": {
-      "org": "Uber",
-      "title": "奥斯汀上线Waymo服务",
-      "date": "2025-03-04",
-      "url": "https://investor.uber.com/news-events/news/press-release-details/2025/Ride-Into-the-Future-With-Waymo-on-Uber-in-Austin/"
-    },
-    "S14": {
-      "org": "Lyft",
-      "title": "与百度合作部署自动驾驶出行",
-      "date": "2025-08-04",
-      "url": "https://investor.lyft.com/news-events-presentations/press-releases/detail/95/lyft-partners-with-baidu-to-deploy-autonomous-rides-across-europe"
-    },
-    "S15": {
-      "org": "武汉市交通运输局",
-      "title": "第20250884号提案答复",
-      "date": "2025-09-12",
-      "url": "https://jtj.wuhan.gov.cn/zwgk/zfxxgkml/qtzdgk/jytabl/202510/t20251015_2660464.shtml"
-    },
-    "S16": {
-      "org": "小马智行",
-      "title": "丰田第七代bZ4X量产车下线",
-      "date": "2026-02-08",
-      "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-toyota-advance-commercial-deployment-autonomous"
-    },
-    "S17": {
-      "org": "杭州市政府英文网（引吉利）",
-      "title": "杭州无人出租车试运营",
-      "date": "2026-07-29",
-      "url": "https://ehangzhou.gov.cn/2026-07/29/c_298547.htm"
-    },
-    "S18": {
-      "org": "湘财证券（引锦江在线）",
-      "title": "锦江在线风险提示",
-      "date": "2024-08-06",
-      "url": "https://www.xcsc.com/main/a/20240806/1022919224.shtml"
-    },
-    "S19": {
-      "org": "小马智行",
-      "title": "第七代无人出租车发布",
-      "date": "2025-04-23",
-      "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-unveils-seventh-generation-robotaxi-lineup-targets"
-    },
-    "S20": {
       "org": "工信部等四部门",
       "title": "智能网联汽车准入和上路通行试点通知",
       "date": "2023-11-17",
       "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2023/art_be04a39345354b1ba4624262f86e7cfb.html?from=qcc"
     },
-    "S21": {
-      "org": "特斯拉",
-      "title": "2025年第四季度更新",
-      "date": "2026-01",
-      "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf?gsid=d9ac6fe8-56a3-454c-9370-d866dd11439e#page=11"
+    "S3": {
+      "org": "北京市人大常委会",
+      "title": "北京市自动驾驶汽车条例",
+      "date": "2024-12-31",
+      "url": "https://www.bjrd.gov.cn/zyfb/202501/t20250102_3979083.html"
     },
-    "S22": {
-      "org": "Ouster",
-      "title": "与MayMobility扩大供货协议",
-      "date": "2023-05-16",
-      "url": "https://investors.ouster.com/news-releases/news-release-details/ouster-announces-expansion-supply-agreements-may-mobility"
+    "S4": {
+      "org": "百度集团",
+      "title": "2026年第三季度业绩·第2页",
+      "date": "2026-11-16",
+      "url": "https://ir.baidu.com/node/14996/pdf#page=2"
     },
-    "S23": {
-      "org": "Mobileye",
-      "title": "2026年一季度业绩电话会",
-      "date": "2026-04-23",
-      "url": "https://ir.mobileye.com/static-files/4cda4089-e97e-4b79-8ca1-b51c4035ef73#page=11"
+    "S5": {
+      "org": "新浪科技（转载IT之家）",
+      "title": "争夺美国Robotaxi市场：亚马逊Zoox首秀拉斯维加斯，Lyft首个服务投运",
+      "date": "2025-09-11",
+      "url": "https://finance.sina.com.cn/tech/digi/2025-09-11/doc-infqccei1686283.shtml"
     },
-    "S24": {
-      "org": "广州日报（黄埔区政府转载）",
-      "title": "滴滴自动驾驶广州黄埔运营",
-      "date": "2025-12-04",
-      "url": "https://www.hp.gov.cn/xwzx/mtxx/content/post_10579658.html"
+    "S6": {
+      "org": "小马智行",
+      "title": "第七代Robotaxi发布",
+      "date": "2025-04-23",
+      "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-unveils-seventh-generation-robotaxi-lineup-targets"
     },
-    "S25": {
+    "S7": {
+      "org": "小马智行",
+      "title": "2026年第三季度业绩",
+      "date": "2026-11-18",
+      "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total"
+    },
+    "S8": {
+      "org": "文远知行",
+      "title": "2026年第三季度业绩",
+      "date": "2026-11-20",
+      "url": "https://ir.weride.ai/news-releases/news-release-details/overseas-revenue-1715-yoy-contributing-nearly-half-total-revenue"
+    },
+    "S9": {
+      "org": "Waymo",
+      "title": "2026年度运营回顾",
+      "date": "2026-12-22",
+      "url": "https://waymo.com/blog/2026/12/2026-year-in-review/"
+    },
+    "S10": {
+      "org": "鑫巨宏审核问询回复（引Yole Intelligence）",
+      "title": "北交所审核问询回复·车载激光雷达出货与份额·第11页",
+      "date": "2026-08-07",
+      "url": "https://www.bse.cn/disclosure/2026/2026-08-07/1786087823_763573.pdf#page=11"
+    },
+    "S11": {
       "org": "速腾聚创",
-      "title": "2025年未经审核运营数据",
+      "title": "2025年未经审核运营数据公告·第1页",
       "date": "2026-01-13",
       "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0113/2026011300790_c.pdf#page=1"
     },
+    "S12": {
+      "org": "中投产业研究院",
+      "title": "2026年智能网联汽车行业深度分析报告·第15页",
+      "date": "2026-05",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202605281822944695_1.pdf#page=15"
+    },
+    "S13": {
+      "org": "伯特利",
+      "title": "伯特利2025年年度报告·第12页",
+      "date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225048434.PDF#page=12"
+    },
+    "S14": {
+      "org": "华金证券",
+      "title": "2026年投资策略·线控转向·第49页",
+      "date": "2025-12-30",
+      "url": "https://pdf.dfcfw.com/pdf/H301_AP202512301811259228_1.pdf#page=49"
+    },
+    "S15": {
+      "org": "耐世特汽车系统",
+      "title": "耐世特发布2026年上半年业绩",
+      "date": "2026-08-12",
+      "url": "https://www.chinese.nexteer.com/?p=14606/"
+    },
+    "S16": {
+      "org": "华金证券（引盖世汽车）",
+      "title": "智能驾驶系列报告四·第46页",
+      "date": "2024-10-09",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202410091640230035_1.pdf#page=46"
+    },
+    "S17": {
+      "org": "华金证券",
+      "title": "智能驾驶系列报告四·智能汽车零部件国产化率汇总·第69页",
+      "date": "2024-10-09",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202410091640230035_1.pdf#page=69"
+    },
+    "S18": {
+      "org": "Uber",
+      "title": "奥斯汀上线Waymo服务",
+      "date": "2025-03-04",
+      "url": "https://investor.uber.com/news-events/news/press-release-details/2025/Ride-Into-the-Future-With-Waymo-on-Uber-in-Austin/"
+    },
+    "S19": {
+      "org": "工信部",
+      "title": "准入和上路通行试点进展",
+      "date": "2024-06-04",
+      "url": "https://www.miit.gov.cn/xwdt/gxdt/sjdt/art/2024/art_53796f0c2b98445783b4dc5ae99ace8f.html"
+    },
+    "S20": {
+      "org": "武汉市交通运输局",
+      "title": "第20250884号提案答复",
+      "date": "2025-09-12",
+      "url": "https://jtj.wuhan.gov.cn/zwgk/zfxxgkml/qtzdgk/jytabl/202510/t20251015_2660464.shtml"
+    },
+    "S21": {
+      "org": "深圳政府在线（引深圳特区报）",
+      "title": "智能网联汽车管理条例修正通过",
+      "date": "2026-05-26",
+      "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12806074.html"
+    },
+    "S22": {
+      "org": "广汽集团",
+      "title": "广汽集团2025年年度报告·第23页",
+      "date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047542.PDF#page=23"
+    },
+    "S23": {
+      "org": "杭州市政府英文网（引吉利）",
+      "title": "杭州无人出租车试运营",
+      "date": "2026-07-29",
+      "url": "https://ehangzhou.gov.cn/2026-07/29/c_298547.htm"
+    },
+    "S24": {
+      "org": "豪威集团",
+      "title": "豪威集团2025年年度报告·第20页",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225055056.PDF#page=20"
+    },
+    "S25": {
+      "org": "豪恩汽电",
+      "title": "豪恩汽电2025年年度报告·第11页",
+      "date": "2026-04-03",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-03/1225076124.PDF#page=11"
+    },
     "S26": {
-      "org": "路透社",
-      "title": "Zoox在拉斯维加斯推出免费服务",
-      "date": "2025-09-10",
-      "url": "https://ca.investing.com/news/stock-market-news/amazons-zoox-robotaxi-opens-to-public-with-free-service-in-las-vegas-4198040"
+      "org": "豪恩汽电",
+      "title": "豪恩汽电2025年年度报告·第18页",
+      "date": "2026-04-03",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-03/1225076124.PDF#page=18"
     },
     "S27": {
-      "org": "豪威集团",
-      "title": "2025年年度报告",
-      "date": "2026-03-31",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225055056.PDF"
+      "org": "联创电子",
+      "title": "联创电子2025年年度报告·第12页",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225218247.PDF#page=12"
     },
     "S28": {
-      "org": "豪恩汽电",
-      "title": "2025年年度报告",
-      "date": "2026-04-03",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-03/1225076124.PDF"
+      "org": "Ouster",
+      "title": "与May Mobility扩大供货协议",
+      "date": "2023-05-16",
+      "url": "https://investors.ouster.com/news-releases/news-release-details/ouster-announces-expansion-supply-agreements-may-mobility"
     },
     "S29": {
-      "org": "联创电子",
-      "title": "2025年年度报告",
+      "org": "宇瞳光学",
+      "title": "宇瞳光学2025年年度报告·第19页",
       "date": "2026-04-28",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225218247.PDF"
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225213514.PDF#page=19"
     },
     "S30": {
-      "org": "宇瞳光学",
-      "title": "2025年年度报告",
-      "date": "2026-04-28",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225213514.PDF"
+      "org": "中京电子",
+      "title": "中京电子2025年年度报告·第13页",
+      "date": "2026-04-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225167909.PDF#page=13"
     },
     "S31": {
-      "org": "中京电子",
-      "title": "2025年年度报告",
-      "date": "2026-04-24",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225167909.PDF"
+      "org": "经纬恒润",
+      "title": "经纬恒润2025年年度报告·第25页",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225186431.PDF#page=25"
     },
     "S32": {
-      "org": "经纬恒润",
-      "title": "2025年年度报告",
-      "date": "2026-04-25",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225186431.PDF"
+      "org": "华金证券",
+      "title": "智能驾驶系列报告四·毫米波雷达竞争格局·第12页",
+      "date": "2024-10-09",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202410091640230035_1.pdf#page=12"
     },
     "S33": {
-      "org": "德赛西威",
-      "title": "2025年年度报告",
-      "date": "2026-03-06",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-06/1224998406.PDF"
+      "org": "海康威视",
+      "title": "2025年年度报告·第57页",
+      "date": "2026-04-18",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604171821307240_1.pdf#page=57"
     },
     "S34": {
-      "org": "四维图新",
-      "title": "2025年年度报告",
-      "date": "2026-04-29",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225236620.PDF"
+      "org": "德赛西威",
+      "title": "德赛西威2025年年度报告·第23页",
+      "date": "2026-03-06",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-06/1224998406.PDF#page=23"
     },
     "S35": {
-      "org": "中海达",
-      "title": "2025年年度报告",
-      "date": "2026-04-25",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225182643.PDF"
+      "org": "深圳市汽车电子行业协会（引高工智能汽车，新浪转载）",
+      "title": "搭载豪恩汽电自动泊车APA，萝卜快跑合作Uber闯关全球市场",
+      "date": "2025-07-29",
+      "url": "https://finance.sina.cn/2025-07-29/detail-inficwtv0948274.d.html"
     },
     "S36": {
-      "org": "北斗星通",
-      "title": "2025年年度报告",
-      "date": "2026-03-26",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225030960.PDF"
+      "org": "奥迪威",
+      "title": "2025年年度报告·第16页",
+      "date": "2026-03-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603251820748190_1.pdf#page=16"
     },
     "S37": {
-      "org": "伯特利",
-      "title": "2025年年度报告",
-      "date": "2026-03-28",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225048434.PDF"
+      "org": "奥迪威",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-03-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603251820748190_1.pdf#page=13"
     },
     "S38": {
-      "org": "拓普集团",
-      "title": "2025年年度报告",
-      "date": "2026-03-24",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225026446.PDF"
+      "org": "华金证券（引盖世汽车）",
+      "title": "智能驾驶系列报告四·自动驾驶域控装机排行·第24页",
+      "date": "2024-10-09",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202410091640230035_1.pdf#page=24"
     },
     "S39": {
-      "org": "保隆科技",
-      "title": "2025年年度报告",
-      "date": "2026-04-28",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208822.PDF"
+      "org": "中投产业研究院",
+      "title": "2026年智能网联汽车行业深度分析报告·智驾域控竞争格局·第24页",
+      "date": "2026-05",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202605281822944695_1.pdf#page=24"
     },
     "S40": {
-      "org": "奥联电子",
-      "title": "2025年年度报告",
-      "date": "2026-04-15",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100635.PDF"
+      "org": "四维图新",
+      "title": "四维图新2025年年度报告·第15页",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225236620.PDF#page=15"
     },
     "S41": {
-      "org": "宁波高发",
-      "title": "2025年年度报告",
-      "date": "2026-04-21",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225128745.PDF"
+      "org": "盖世汽车研究院（车质网转载）",
+      "title": "2024年1-12月智能驾驶供应商装机量排行榜",
+      "date": "2025-02-10",
+      "url": "https://www.12365auto.com/news/20250210/542424.shtml"
     },
     "S42": {
-      "org": "广汽集团",
-      "title": "2025年年度报告",
-      "date": "2026-03-28",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047542.PDF"
+      "org": "四维图新",
+      "title": "四维图新2025年年度报告·第11页",
+      "date": "2026-04-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225236620.PDF#page=11"
     },
     "S43": {
-      "org": "上汽集团",
-      "title": "2025年年度报告",
-      "date": "2026-04-02",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-02/1225071780.PDF"
+      "org": "中海达",
+      "title": "中海达2025年年度报告·第20页",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225182643.PDF#page=20"
     },
     "S44": {
-      "org": "锦江在线",
-      "title": "2025年年度报告",
+      "org": "北斗星通",
+      "title": "北斗星通2025年年度报告·第11页",
+      "date": "2026-03-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225030960.PDF#page=11"
+    },
+    "S45": {
+      "org": "北斗星通",
+      "title": "北斗星通2025年年度报告·第19页",
+      "date": "2026-03-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225030960.PDF#page=19"
+    },
+    "S46": {
+      "org": "华测导航",
+      "title": "2025年年度报告·第17页",
+      "date": "2026-04-17",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604161821273678_1.pdf#page=17"
+    },
+    "S47": {
+      "org": "经纬恒润",
+      "title": "经纬恒润2025年年度报告·第29页",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225186431.PDF#page=29"
+    },
+    "S48": {
+      "org": "华金证券（引盖世汽车）",
+      "title": "智能驾驶系列报告四·T-Box供应商份额·第64页",
+      "date": "2024-10-09",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202410091640230035_1.pdf#page=64"
+    },
+    "S49": {
+      "org": "东软集团",
+      "title": "2025年年度报告·第19页",
+      "date": "2026-04-23",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821461116_1.pdf#page=19"
+    },
+    "S50": {
+      "org": "华金证券",
+      "title": "智能驾驶系列报告四·东软集团TBOX·第65页",
+      "date": "2024-10-09",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202410091640230035_1.pdf#page=65"
+    },
+    "S51": {
+      "org": "经纬恒润",
+      "title": "经纬恒润2025年年度报告·第21页",
+      "date": "2026-04-25",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225186431.PDF#page=21"
+    },
+    "S52": {
+      "org": "慧翰股份",
+      "title": "2025年年度报告·第12页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821680938_1.pdf#page=12"
+    },
+    "S53": {
+      "org": "慧翰股份",
+      "title": "2025年年度报告·第18页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821680938_1.pdf#page=18"
+    },
+    "S54": {
+      "org": "经济参考报",
+      "title": "萝卜快跑在武汉现系统故障，多家上市公司为供应商",
+      "date": "2026-04-01",
+      "url": "https://www.jjckb.cn/20260401/a164cc5bd10a48e0a84de430a3031e75/c.html"
+    },
+    "S55": {
+      "org": "Mobileye",
+      "title": "2026年第一季度业绩电话会文字实录·第3页",
+      "date": "2026-04-23",
+      "url": "https://ir.mobileye.com/static-files/4cda4089-e97e-4b79-8ca1-b51c4035ef73#page=3"
+    },
+    "S56": {
+      "org": "拓普集团",
+      "title": "拓普集团2025年年度报告·第12页",
+      "date": "2026-03-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225026446.PDF#page=12"
+    },
+    "S57": {
+      "org": "亚太股份",
+      "title": "亚太股份2025年年度报告·第9页",
       "date": "2026-03-31",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225057230.PDF"
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820865255_1.pdf#page=9"
+    },
+    "S58": {
+      "org": "亚太股份",
+      "title": "2025年年度报告·第10页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820865255_1.pdf#page=10"
+    },
+    "S59": {
+      "org": "保隆科技",
+      "title": "保隆科技2025年年度报告·第14页",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208822.PDF#page=14"
+    },
+    "S60": {
+      "org": "保隆科技",
+      "title": "保隆科技2025年年度报告·第15页",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208822.PDF#page=15"
+    },
+    "S61": {
+      "org": "保隆科技",
+      "title": "保隆科技2025年年度报告·第28页",
+      "date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208822.PDF#page=28"
+    },
+    "S62": {
+      "org": "中鼎股份",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821711634_1.pdf#page=13"
+    },
+    "S63": {
+      "org": "奥联电子",
+      "title": "奥联电子2025年年度报告·第12页",
+      "date": "2026-04-15",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100635.PDF#page=12"
+    },
+    "S64": {
+      "org": "奥联电子",
+      "title": "奥联电子2025年年度报告·第18页",
+      "date": "2026-04-15",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100635.PDF#page=18"
+    },
+    "S65": {
+      "org": "宁波高发",
+      "title": "宁波高发2025年年度报告·第13页",
+      "date": "2026-04-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225128745.PDF#page=13"
+    },
+    "S66": {
+      "org": "凯众股份",
+      "title": "2025年年度报告·第9页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820862186_1.pdf#page=9"
+    },
+    "S67": {
+      "org": "凯众股份",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820862186_1.pdf#page=13"
+    },
+    "S68": {
+      "org": "宁波高发",
+      "title": "宁波高发2025年年度报告·第12页",
+      "date": "2026-04-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225128745.PDF#page=12"
+    },
+    "S69": {
+      "org": "小马智行",
+      "title": "丰田第七代bZ4X Robotaxi量产车下线",
+      "date": "2026-02-08",
+      "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-toyota-advance-commercial-deployment-autonomous"
+    },
+    "S70": {
+      "org": "广汽集团",
+      "title": "广汽集团2025年年度报告·第7页",
+      "date": "2026-03-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047542.PDF#page=7"
+    },
+    "S71": {
+      "org": "广州日报（黄埔区政府网站转载）",
+      "title": "滴滴自动驾驶车广州黄埔全天候开跑",
+      "date": "2025-12-04",
+      "url": "https://www.hp.gov.cn/xwzx/mtxx/content/post_10579658.html"
+    },
+    "S72": {
+      "org": "上汽集团",
+      "title": "上汽集团2025年年度报告·第8页",
+      "date": "2026-04-02",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-02/1225071780.PDF#page=8"
+    },
+    "S73": {
+      "org": "上汽集团",
+      "title": "上汽集团2025年年度报告·第9页",
+      "date": "2026-04-02",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-02/1225071780.PDF#page=9"
+    },
+    "S74": {
+      "org": "锦江在线",
+      "title": "锦江在线2025年年度报告·第11页",
+      "date": "2026-03-31",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225057230.PDF#page=11"
+    },
+    "S75": {
+      "org": "Lyft",
+      "title": "与百度合作部署自动驾驶出行",
+      "date": "2025-08-04",
+      "url": "https://investor.lyft.com/news-events-presentations/press-releases/detail/95/lyft-partners-with-baidu-to-deploy-autonomous-rides-across-europe"
+    },
+    "S76": {
+      "org": "Tesla（SEC EDGAR官方附件）",
+      "title": "Tesla Q4 2025 Update (Form 8-K Exhibit 99.1)",
+      "date": "2026-01-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm"
     }
   },
   "research": [
@@ -284,15 +476,15 @@
         {
           "t": "无人驾驶出租车是在限定条件下由系统执行驾驶任务并提供乘客出行服务的车辆。关注L4运营，普通辅助驾驶装车仅作供应链背景。",
           "s": [
-            "S20",
-            "S6"
+            "S2",
+            "S3"
           ]
         },
         {
-          "t": "道路测试、免费乘车和商业运营应分别记录。百度在伦敦测试，Zoox在拉斯维加斯曾开放免费乘车。",
+          "t": "道路测试、免费乘车和商业运营应分别记录。百度在伦敦与Uber、Lyft开放道路测试，Zoox在拉斯维加斯部分地区开放免费乘车。",
           "s": [
             "S4",
-            "S26"
+            "S5"
           ]
         }
       ]
@@ -302,16 +494,16 @@
       "title": "2 产业链与成本",
       "points": [
         {
-          "t": "爱建证券第15页图表26及正文显示，萝卜快跑第六代RT6自动驾驶硬件约占单车成本33%。传感器和域控制器已在其中。",
+          "t": "爱建证券第15页正文与图表26（沙利文数据）显示，萝卜快跑第六代RT6自动驾驶硬件约占整车成本33%。激光雷达（24000元）、毫米波雷达（3000元）、摄像头（2000元）和域控制器（35000元）均包含在其中。",
           "s": [
             "S1"
           ]
         },
         {
-          "t": "线控底盘和整车平台没有同口径分项占比，地图与运营费另列。小马第七代数据只比较相邻两代。",
+          "t": "线控底盘和整车其他模块没有同口径分项占比，传感器、域控等子环节已含在33%硬件内，不重复加总。小马第七代降本数据只比较相邻两代。",
           "s": [
             "S1",
-            "S19"
+            "S6"
           ]
         }
       ]
@@ -323,14 +515,14 @@
         {
           "t": "2026年9月底小马车队2768辆，10月底文远无人出租车超过2300辆。文远的约4100辆L4车辆还含其他车型。",
           "s": [
-            "S2",
-            "S3"
+            "S7",
+            "S8"
           ]
         },
         {
-          "t": "Waymo在2026年12月回顾中披露已覆盖15座城市、车队超过7000辆。百度披露深圳第三季度全无人运营单量环比增约170%，未换算为车队数。",
+          "t": "Waymo在2026年12月回顾中披露已覆盖15座城市、车队超过7000辆。百度披露2026年第三季度深圳全无人运营单量环比增约170%，未换算为车队数。",
           "s": [
-            "S5",
+            "S9",
             "S4"
           ]
         }
@@ -348,7 +540,7 @@
           80,
           68
         ],
-        "s": "S19"
+        "s": "S6"
       }
     },
     {
@@ -358,14 +550,14 @@
         {
           "t": "Yole统计2025年禾赛占全球ADAS主激光雷达出货量43%。速腾披露同期ADAS雷达销量约60.9万台，不能将全部产品视为主雷达。",
           "s": [
-            "S9",
-            "S25"
+            "S10",
+            "S11"
           ]
         },
         {
-          "t": "中投顾问第15页列示2025年高阶智驾芯片份额，英伟达约63%、华为约16%、地平线约15%。三者均为供应商口径。",
+          "t": "中投产业研究院第15页图表11统计2025年中国城区NOA计算芯片份额：英伟达63%、华为16%、地平线15%，前三合计约94%。这是乘用车高阶智驾口径，不是Robotaxi车队芯片份额。",
           "s": [
-            "S10"
+            "S12"
           ]
         }
       ]
@@ -375,17 +567,19 @@
       "title": "5 壁垒与国产化",
       "points": [
         {
-          "t": "制动与转向都涉及冗余。伯特利WCBS2.0已经量产，采埃孚在ET9实现线控转向配套。",
+          "t": "制动与转向都涉及冗余。伯特利WCBS系列大规模量产交付；采埃孚为蔚来ET9供应线控转向，耐世特首批线控转向项目2026年上半年在中国和墨西哥量产。",
           "s": [
-            "S37",
-            "S12"
+            "S13",
+            "S14",
+            "S15"
           ]
         },
         {
-          "t": "车载雷达的全球中国企业份额、线控制动的国内供应商份额采用不同分母，不能据此判断整车国产化率。",
+          "t": "车载激光雷达的中国企业全球份额（约95%）与线控制动国内厂商份额（博世53.7%）、域控国产化率（56%）分母不同，不能相加或相乘推算整车国产化率。",
           "s": [
-            "S9",
-            "S11"
+            "S10",
+            "S16",
+            "S17"
           ]
         }
       ]
@@ -397,14 +591,14 @@
         {
           "t": "Waymo通过Uber在奥斯汀接入乘客端，平台订单和车辆供给要分开统计。",
           "s": [
-            "S13",
-            "S5"
+            "S18",
+            "S9"
           ]
         },
         {
-          "t": "文远在阿布扎比、迪拜扩大覆盖。百度在迪拜拓展商业运营，在伦敦与Uber、Lyft开展道路测试。",
+          "t": "文远在阿布扎比、迪拜扩大覆盖（目标2026年底实现两城核心城区全覆盖）。百度在迪拜拓展全无人商业运营，在伦敦与Uber、Lyft开展开放道路测试。",
           "s": [
-            "S3",
+            "S8",
             "S4"
           ]
         }
@@ -417,22 +611,22 @@
         {
           "t": "小马第七代套件物料成本较上代降低70%，车载计算单元下降80%，固态激光雷达下降68%。采购降本仍需与维保、远程服务成本一起评估。",
           "s": [
-            "S19"
+            "S6"
           ]
         },
         {
           "t": "2023年四部门试点通知覆盖L3和L4。2024年6月公布9个进入试点的联合体，进入试点后仍要完成产品准入等程序。",
           "s": [
-            "S20",
-            "S8"
+            "S2",
+            "S19"
           ]
         },
         {
           "t": "北京条例自2025年4月施行，涵盖出租车服务。武汉按细则分别审核开放道路和车辆范围。深圳于2026年5月通过智能网联汽车管理条例修正决定。",
           "s": [
-            "S6",
-            "S15",
-            "S7"
+            "S3",
+            "S20",
+            "S21"
           ]
         }
       ]
@@ -444,15 +638,15 @@
         {
           "t": "逐城记录车队、实际载客车辆、可用时段和每车日单量。示范里程和付费订单分别统计。",
           "s": [
-            "S2",
-            "S3",
-            "S42"
+            "S7",
+            "S8",
+            "S22"
           ]
         },
         {
           "t": "跟踪整车折旧、清洁、充电、远程安全与维修支出。只有运营时长和成本范围一致时才比较单车回收周期。",
           "s": [
-            "S17",
+            "S23",
             "S1"
           ]
         }
@@ -475,29 +669,29 @@
                 "t": "RT6已将多类传感器和计算平台集成。",
                 "s": [
                   "S1",
-                  "S19"
+                  "S6"
                 ]
               },
               "gap": {
                 "t": "车型间硬件范围不同，无法按单一报价比较。",
                 "s": [
                   "S1",
-                  "S19"
+                  "S6"
                 ]
               },
               "share": {
                 "v": 33,
                 "s": "S1",
-                "note": "爱建证券第15页图表26及正文，RT6自动驾驶硬件约占单车成本的33%。"
+                "note": "爱建证券第15页正文及图表26：RT6硬件成本约占整车成本33%；正文列激光雷达24000元（8颗）、毫米波3000元（5颗）、摄像头2000元（11颗）、域控35000元，均属该硬件合计，子环节不重复加总。"
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得自动驾驶硬件合计同口径的国内自给或全球份额。",
+                "basis": "自动驾驶硬件套件是激光雷达、毫米波雷达、摄像头、域控制器等的总成（RT6口径占整车成本约33%），各子项国产化率差异大（如激光雷达接近100%、前雷达不足10%、域控56%，见华金证券第69页汇总），已查爱建证券第15页、华金证券报告及百度/小马业绩披露，均无“Robotaxi自动驾驶硬件合计”统一口径的国产化率或全球份额，不以子项拼凑或平均代替。",
                 "key": {
-                  "t": "爱建证券图表26与正文以RT6为例，硬件约占单车成本33%。",
+                  "t": "RT6硬件约占整车成本33%，子环节已包含在这33%内；子项国产化率高低不一，不能据此推算硬件套件整体自给率。",
                   "s": [
                     "S1",
-                    "S19"
+                    "S17"
                   ]
                 }
               },
@@ -507,14 +701,14 @@
                   "s": [
                     "S1"
                   ],
-                  "desc": "第六代RT6集成激光雷达、毫米波雷达、摄像头与域控制器。"
+                  "desc": "第六代RT6硬件成本约占整车成本33%，集成8颗激光雷达与域控。"
                 },
                 {
                   "id": "x-pony",
                   "s": [
-                    "S19"
+                    "S6"
                   ],
-                  "desc": "第七代自动驾驶套件物料成本较上一代降低70%。"
+                  "desc": "第七代自动驾驶套件总物料成本较上代降低70%，含计算单元与激光雷达降本。"
                 }
               ],
               "overseas": []
@@ -531,30 +725,37 @@
               "localization": {
                 "t": "国内已覆盖图像芯片和摄像系统。",
                 "s": [
-                  "S27",
-                  "S28"
+                  "S24",
+                  "S25"
                 ]
               },
               "gap": {
                 "t": "不同车型的像素和冗余配置限制直接比价。",
                 "s": [
-                  "S27",
-                  "S28"
+                  "S24",
+                  "S25"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "属于自动驾驶硬件合计（kit）的33%组成部分，不单独计入顶层成本合计，避免重复计算。RT6正文仅给出11颗摄像头共2000元。"
               },
               "dom": {
-                "level": null,
-                "basis": "暂无统计，未取得车载摄像头同口径的国内自给或全球份额。",
-                "key": {
-                  "t": "图像传感器和摄像模组是上下级部件，不能重复核算。",
+                "level": "part",
+                "rate": {
+                  "v": "超过50%",
+                  "t": "乘用车车载摄像头模组国产化率超过50%（2024年10月华金证券第69页汇总表，列示舜宇光学、德赛西威、海康威视、联创电子等国产厂商；乘用车前装口径，非Robotaxi专属）。",
                   "s": [
-                    "S27",
-                    "S28"
+                    "S17"
+                  ]
+                },
+                "basis": "采用乘用车前装车载摄像头模组国产化率（超过50%）定part档（30%-80%区间）。已查豪威集团、豪恩汽电、联创电子2025年报与华金证券汇总表，无Robotaxi摄像头单独国产化率；图像传感器CIS与镜头/模组为上下游，不混用份额。",
+                "key": {
+                  "t": "摄像头模组国产化率已过半，但图像传感器CIS与摄像模组属上下游，核算时必须分清口径。",
+                  "s": [
+                    "S17",
+                    "S24"
                   ]
                 }
               },
@@ -562,23 +763,24 @@
                 {
                   "id": "603501",
                   "s": [
-                    "S27"
+                    "S24"
                   ],
-                  "desc": "车用图像传感器用于辅助驾驶和自动驾驶，支持高动态范围及闪烁抑制。"
+                  "desc": "图像传感器2025年营收212.46亿元，车载CIS随智驾渗透收入大幅增长（乘用车口径）。"
                 },
                 {
                   "id": "301488",
                   "s": [
-                    "S28"
+                    "S25",
+                    "S26"
                   ],
-                  "desc": "销售车载摄像系统，覆盖车辆视觉感知。"
+                  "desc": "主营含车载摄像系统，ADAS摄像头系列开发项目已实现规模量产（乘用车前装口径）。"
                 },
                 {
                   "id": "002036",
                   "s": [
-                    "S29"
+                    "S27"
                   ],
-                  "desc": "生产车载镜头和影像模组，为汽车视觉系统配套。"
+                  "desc": "2025年车载光学销量6324.64万颗/片（同比+65.05%），含车载镜头与影像模组（乘用车口径）。"
                 }
               ],
               "overseas": []
@@ -590,40 +792,45 @@
               "localization": {
                 "t": "中国企业在全球车载市场约占95%。",
                 "s": [
-                  "S9",
-                  "S25",
-                  "S19"
+                  "S10",
+                  "S11",
+                  "S6"
                 ]
               },
               "gap": {
                 "t": "海外Ouster等供应自动驾驶车队，具体车型配置存在差异。",
                 "s": [
-                  "S9",
-                  "S25",
-                  "S19"
+                  "S10",
+                  "S11",
+                  "S28"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "属于自动驾驶硬件合计（kit）的33%组成部分，不单独计入顶层成本合计，避免重复计算。RT6正文为8颗激光雷达共24000元（均价约3000元/颗）。"
               },
               "dom": {
                 "level": "lead",
-                "basis": "暂无统计，未取得激光雷达同口径的国内自给或全球份额。",
-                "key": {
-                  "t": "Yole区分全车载市场与ADAS主雷达，不能将两者份额互换。",
+                "rate": {
+                  "v": "接近100%",
+                  "t": "乘用车车载激光雷达国产化率接近100%（2024年10月华金证券第69页汇总表，非Robotaxi专属）。",
                   "s": [
-                    "S9",
-                    "S25",
-                    "S19"
+                    "S17"
                   ]
                 },
                 "glob": {
                   "v": "约95%",
-                  "t": "2025年中国企业占全球车载激光雷达市场，非无人出租车专属。",
+                  "t": "2025年中国激光雷达企业占全球车载激光雷达市场份额约95%（鑫巨宏问询回复第11页引Yole等行业统计，为车载整体口径，非Robotaxi专属）。",
                   "s": [
-                    "S9"
+                    "S10"
+                  ]
+                },
+                "basis": "全球份额约95%（2025年车载整体）且乘用车车载激光雷达国产化率接近100%，按档位规则定lead。原文第10页注明Yole报告出处、第11页正文给出95%与禾赛43%数字；车载整体份额与ADAS主雷达份额口径不同。",
+                "key": {
+                  "t": "Yole口径下2025年禾赛以43%居全球ADAS主激光雷达出货第一；全球车载95%与ADAS主雷达43%分母不同，不能互换。",
+                  "s": [
+                    "S10"
                   ]
                 }
               },
@@ -631,43 +838,43 @@
                 {
                   "id": "x-hesai",
                   "s": [
-                    "S9"
+                    "S10"
                   ],
-                  "leader": "Yole统计2025年全球ADAS主激光雷达出货量，禾赛以43%居首。",
+                  "desc": "2025年全球ADAS主激光雷达份额43%居首，获40家汽车品牌超160款车型量产定点。",
+                  "leader": "2025年全球ADAS主激光雷达出货量份额43%，排名第一（Yole统计，鑫巨宏问询回复第11页引述；口径为ADAS主雷达非Robotaxi专属）。",
                   "ls": [
-                    "S9"
-                  ],
-                  "desc": "向车企供应车载激光雷达，覆盖多家汽车品牌。"
+                    "S10"
+                  ]
                 },
                 {
                   "id": "x-robosense",
                   "s": [
-                    "S25"
+                    "S11"
                   ],
-                  "desc": "2025年ADAS激光雷达销量约60.9万台，按公司未经审核数据。"
+                  "desc": "2025年激光雷达销量约91.2万台，其中ADAS激光雷达约60.9万台（未经审核运营公告）。"
                 },
                 {
                   "id": "300790",
                   "s": [
-                    "S30"
+                    "S29"
                   ],
-                  "desc": "激光雷达光学业务已进入批量交付阶段。"
+                  "desc": "激光雷达光学业务进入批量交付阶段，产品覆盖国内主流汽车品牌及部分外资品牌（乘用车口径）。"
                 },
                 {
                   "id": "002579",
                   "s": [
-                    "S31"
+                    "S30"
                   ],
-                  "desc": "已规模量产激光雷达相关电路板。"
+                  "desc": "实现激光雷达相关电路板规模化量产（乘用车供应链口径，暂无Robotaxi专项出处）。"
                 }
               ],
               "overseas": [
                 {
                   "id": "x-ouster",
                   "s": [
-                    "S22"
+                    "S28"
                   ],
-                  "t": "与MayMobility扩大自动驾驶车辆激光雷达供应协议。"
+                  "t": "与May Mobility扩大供货协议，对方承诺合计采购超1000颗激光雷达，计划到2024年出货。"
                 }
               ]
             },
@@ -678,30 +885,36 @@
               "localization": {
                 "t": "国内厂商已量产77GHz雷达。",
                 "s": [
-                  "S32",
+                  "S31",
                   "S1"
                 ]
               },
               "gap": {
                 "t": "缺少同一无人车平台的国内外装机对比。",
                 "s": [
-                  "S32",
-                  "S1"
+                  "S31",
+                  "S32"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "属于自动驾驶硬件合计（kit）的33%组成部分，不单独计入顶层成本合计，避免重复计算。RT6正文为5颗毫米波雷达共3000元。"
               },
               "dom": {
-                "level": null,
-                "basis": "暂无统计，未取得毫米波雷达同口径的国内自给或全球份额。",
-                "key": {
-                  "t": "RT6成本拆分列有毫米波雷达，数量随车辆方案变化。",
+                "level": "import",
+                "rate": {
+                  "v": "不足10%",
+                  "t": "乘用车前装毫米波雷达中，前雷达国产化率不足10%、角雷达30%以上（2024年10月华金证券第69页汇总表）。此处按价值量与技术门槛更高的前雷达口径定import档，非Robotaxi专属。",
                   "s": [
-                    "S32",
-                    "S1"
+                    "S17"
+                  ]
+                },
+                "basis": "毫米波雷达内部差异极大：角雷达国产化率30%以上（部分档），前雷达不足10%（进口档），按核心前雷达定import并在rate.t与basis中同时披露角雷达水平。已查S1、S10、S11、S12，无Robotaxi毫米波雷达专项国产化率。",
+                "key": {
+                  "t": "前雷达由博世、大陆、电装等国际厂商主导（CR5约80%）；2024年1-4月国内角雷达安波福23.57%第一、华为16.93%第二、森思泰克（海康威视子公司）6.46%。",
+                  "s": [
+                    "S32"
                   ]
                 }
               },
@@ -709,12 +922,41 @@
                 {
                   "id": "688326",
                   "s": [
-                    "S32"
+                    "S31"
                   ],
-                  "desc": "实现77GHz毫米波雷达量产，提供车载目标感知。"
+                  "desc": "国内较早实现77GHz毫米波雷达量产，前/角雷达量产配套国内主流主机厂（乘用车口径，暂无Robotaxi专项出处）。"
+                },
+                {
+                  "id": "002415",
+                  "s": [
+                    "S33"
+                  ],
+                  "desc": "海康汽车电子车载毫米波雷达出货规模居国内行业前列（乘用车口径，暂无Robotaxi专项出处）。"
+                },
+                {
+                  "id": "002920",
+                  "s": [
+                    "S34"
+                  ],
+                  "desc": "8T8R 4D毫米波雷达获国内主流车企定点，传感器获广汽丰田、奇瑞订单（乘用车口径，暂无Robotaxi专项出处）。"
                 }
               ],
-              "overseas": []
+              "overseas": [
+                {
+                  "id": "x-bosch",
+                  "s": [
+                    "S32"
+                  ],
+                  "t": "乘用车前雷达市场由博世、大陆、电装等国际厂商主导，CR5约80%（2024年一季度口径）。"
+                },
+                {
+                  "id": "x-aptiv",
+                  "s": [
+                    "S32"
+                  ],
+                  "t": "2024年1-4月中国乘用车前装角雷达市场份额23.57%，排名第一。"
+                }
+              ]
             },
             {
               "id": "ultra",
@@ -723,27 +965,27 @@
               "localization": {
                 "t": "国内已形成整套超声波产品。",
                 "s": [
-                  "S28"
+                  "S25"
                 ]
               },
               "gap": {
                 "t": "无统一的无人车近距探头装配口径。",
                 "s": [
-                  "S28"
+                  "S25"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "RT6正文未单列超声波雷达成本，不计入顶层成本合计。"
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得超声波雷达同口径的国内自给或全球份额。",
+                "basis": "未查到超声波雷达行业整体国产化率或Robotaxi专项份额，保持level=null。已查豪恩汽电、奥迪威2025年报及高工智能汽车数据：高工统计2024年1-10月中国乘用车前装倒车/泊车超声波雷达中豪恩汽电单家份额超40%（单家企业份额不等于全行业国产化率，故不填入rate）；协会资料确认萝卜快跑APA已采用国产豪恩超声波雷达。",
                 "key": {
-                  "t": "属通用车载近距感知配套，未认定所有无人出租车标配。",
+                  "t": "国产超声波雷达已配套萝卜快跑自动泊车场景，但缺少行业整体自给率统计。",
                   "s": [
-                    "S28"
+                    "S35"
                   ]
                 }
               },
@@ -751,12 +993,38 @@
                 {
                   "id": "301488",
                   "s": [
-                    "S28"
+                    "S35"
                   ],
-                  "desc": "将超声波雷达系统列为主要销售产品之一。"
+                  "desc": "APA自动泊车超声波雷达配套萝卜快跑（12颗+控制器方案），乘用车泊车超声波份额超40%。",
+                  "leader": "2024年1-10月中国乘用车前装标配倒车辅助/自动泊车超声波雷达份额超40%，大幅领先（高工智能汽车统计，乘用车口径非Robotaxi专属）。",
+                  "ls": [
+                    "S35"
+                  ]
+                },
+                {
+                  "id": "920491",
+                  "s": [
+                    "S36"
+                  ],
+                  "desc": "新一代AKII车载超声波传感器大批量交付合资与自主品牌车型（乘用车口径，暂无Robotaxi专项出处）。"
                 }
               ],
-              "overseas": []
+              "overseas": [
+                {
+                  "id": "x-bosch",
+                  "s": [
+                    "S37"
+                  ],
+                  "t": "奥迪威年报列示的全球传感器主要国际厂商之一，为传统车载传感器外资龙头。"
+                },
+                {
+                  "id": "x-valeo",
+                  "s": [
+                    "S37"
+                  ],
+                  "t": "奥迪威年报列示的全球传感器主要国际厂商之一（法雷奥）。"
+                }
+              ]
             }
           ]
         },
@@ -770,27 +1038,34 @@
               "localization": {
                 "t": "中投顾问列示华为约16%、地平线约15%。",
                 "s": [
-                  "S10"
+                  "S12"
                 ]
               },
               "gap": {
                 "t": "英伟达凭Orin与Thor平台占约63%。",
                 "s": [
-                  "S10"
+                  "S12"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "属于自动驾驶硬件合计（kit）的33%组成部分，不单独计入顶层成本合计，避免重复计算。芯片为域控制器核心部件，不另计成本。"
               },
               "dom": {
-                "level": null,
-                "basis": "暂无统计，未取得智驾计算芯片同口径的国内自给或全球份额。",
-                "key": {
-                  "t": "2025年高阶智驾芯片市场统计含乘用车，不能作为L4车队芯片自给率。",
+                "level": "part",
+                "rate": {
+                  "v": "约31%",
+                  "t": "2025年中国城区NOA计算芯片市场中，正文单列的两家国产厂商份额合计约31%（华为约16%+地平线约15%）；“其他”6%中还含黑芝麻等国产厂商及Mobileye等外资，故31%为国产份额下限（英伟达63%居首）。口径为中国乘用车城区NOA计算芯片（中投产业研究院第15页图表11），非Robotaxi专属。",
                   "s": [
-                    "S10"
+                    "S12"
+                  ]
+                },
+                "basis": "按档位规则以rate约31%定part档。对照华金证券2024年10月第69页智驾芯片整体国产化率10-20%，差异来自年份与统计范围（城区NOA高算力芯片 vs 全部智驾芯片），已核实两处原文数字；无L4 Robotaxi专属芯片国产化率。",
+                "key": {
+                  "t": "2025年中国城区NOA计算芯片由英伟达（Orin-X/Thor）以63%领跑，华为16%第二、地平线15%第三，前三合计约94%；这是乘用车高阶智驾口径，不能当作Robotaxi车队芯片份额。",
+                  "s": [
+                    "S12"
                   ]
                 }
               },
@@ -798,25 +1073,25 @@
                 {
                   "id": "x-horizon",
                   "s": [
-                    "S10"
+                    "S12"
                   ],
-                  "desc": "征程6M和6P已量产上车，覆盖高阶智驾计算。"
+                  "desc": "征程6M和6P在2025年集中量产上车，中国城区NOA计算芯片份额约15%居第三（乘用车智驾口径）。"
                 },
                 {
                   "id": "x-huawei",
                   "s": [
-                    "S10"
+                    "S12"
                   ],
-                  "desc": "以昇腾芯片及MDC平台提供智能驾驶计算能力。"
+                  "desc": "依托昇腾芯片与MDC平台提供智驾计算，2025年中国城区NOA计算芯片份额约16%居第二（乘用车口径）。"
                 }
               ],
               "overseas": [
                 {
                   "id": "x-nv",
                   "s": [
-                    "S10"
+                    "S12"
                   ],
-                  "t": "提供Orin及Thor平台，中投顾问统计2025年高阶智驾芯片份额约63%。"
+                  "t": "凭Orin-X与Thor平台在2025年中国城区NOA计算芯片市场份额约63%居首（乘用车高阶智驾口径）。"
                 }
               ]
             },
@@ -827,30 +1102,38 @@
               "localization": {
                 "t": "国内域控已大规模量产交付。",
                 "s": [
-                  "S33",
-                  "S19"
+                  "S34",
+                  "S6"
                 ]
               },
               "gap": {
                 "t": "单个计算单元降本无法代表海外整套系统成本。",
                 "s": [
-                  "S33",
-                  "S19"
+                  "S34",
+                  "S6"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "属于自动驾驶硬件合计（kit）的33%组成部分，不单独计入顶层成本合计，避免重复计算。RT6正文域控制器成本为35000元。"
               },
               "dom": {
-                "level": null,
-                "basis": "暂无统计，未取得智驾域控制器同口径的国内自给或全球份额。",
-                "key": {
-                  "t": "小马第七代车载计算单元较上代降本80%，属于代际比较。",
+                "level": "part",
+                "rate": {
+                  "v": "56%",
+                  "t": "自动驾驶域控国产化率56%（2024年10月华金证券第69页汇总表）；同报告第24页统计2024年1-7月国内乘用车前装智驾域控前十大厂商中国产占7席、加总份额56.3%，相互印证（乘用车口径，非Robotaxi专属）。",
                   "s": [
-                    "S33",
-                    "S19"
+                    "S17",
+                    "S38"
+                  ]
+                },
+                "basis": "采用乘用车智驾域控国产化率56%定part档。竞争格局需区分全口径（含车企自研代工，如和硕/广达代工特斯拉2024年1-7月占22.5%）与第三方供应商口径（德赛西威2025年第三方智驾域控中国21.2%、全球8.8%）。",
+                "key": {
+                  "t": "德赛西威在第三方智驾域控市场中国第一（2025年中国市占率21.2%、全球8.8%）；全口径下2024年1-7月德赛23.3%第一、华为16.5%。小马第七代计算单元属Robotaxi定制个案。",
+                  "s": [
+                    "S39",
+                    "S38"
                   ]
                 }
               },
@@ -858,19 +1141,39 @@
                 {
                   "id": "002920",
                   "s": [
-                    "S33"
+                    "S34",
+                    "S39"
                   ],
-                  "desc": "多款智能驾驶域控制器已大规模量产交付。"
+                  "desc": "为小米、理想、广汽丰田等车企配套智驾域控大规模量产，2025年营收325.57亿元（乘用车口径）。",
+                  "leader": "2025年智能驾驶域控制器第三方市场份额中国第一（中国市占率21.2%、全球8.8%，中投产业研究院第24页，乘用车智驾域控口径）。",
+                  "ls": [
+                    "S39"
+                  ]
+                },
+                {
+                  "id": "x-huawei",
+                  "s": [
+                    "S38"
+                  ],
+                  "desc": "华为智驾域控2024年1-7月国内乘用车前装装机24.22万套、份额16.5%（盖世汽车/华金证券，乘用车口径）。"
                 },
                 {
                   "id": "x-pony",
                   "s": [
-                    "S19"
+                    "S6"
                   ],
-                  "desc": "将车载计算单元纳入第七代无人驾驶套件并降低物料成本。"
+                  "desc": "第七代车载计算单元（ADC）随Robotaxi套件部署，物料成本较上代降低80%。"
                 }
               ],
-              "overseas": []
+              "overseas": [
+                {
+                  "id": "x-aptiv",
+                  "s": [
+                    "S38"
+                  ],
+                  "t": "2023年中国乘用车前装智驾域控装机份额4.7%（盖世汽车统计，乘用车口径）。"
+                }
+              ]
             },
             {
               "id": "map",
@@ -879,27 +1182,27 @@
               "localization": {
                 "t": "国内厂商具备全国动态高精度地图服务能力。",
                 "s": [
-                  "S34"
+                  "S40"
                 ]
               },
               "gap": {
                 "t": "本地道路数据和覆盖范围影响跨区域使用。",
                 "s": [
-                  "S34"
+                  "S40"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "地图数据服务不计入单车物料成本。"
               },
               "dom": {
                 "level": "na",
-                "basis": "本地服务，不涉及进口替代。",
+                "basis": "本地测绘与地图数据合规服务，不涉及进口替代（具备全国甲级测绘资质与动态高精地图能力）。据盖世汽车研究院2024年国内乘用车前装高精地图装机榜，本土图商高德（51.9%）、腾讯（12.8%）、朗歌（12.0%）、四维图新（7.4%）占据前列。",
                 "key": {
-                  "t": "地图服务按本地业务处理，未分摊到单车硬件。",
+                  "t": "2024年国内乘用车前装高精地图装机高德83.36万套（51.9%）居首、腾讯20.56万套（12.8%）第二、四维图新11.90万套（7.4%）。",
                   "s": [
-                    "S34"
+                    "S41"
                   ]
                 }
               },
@@ -907,9 +1210,28 @@
                 {
                   "id": "002405",
                   "s": [
-                    "S34"
+                    "S40",
+                    "S42"
                   ],
-                  "desc": "提供动态高精度地图测绘和服务，覆盖全国范围。"
+                  "desc": "具备全国动态高精度地图测绘能力（甲级资质），2025年智云业务收入29.04亿元（同比+28.85%）。"
+                },
+                {
+                  "id": "x-tencent",
+                  "s": [
+                    "S41"
+                  ],
+                  "desc": "2024年国内乘用车前装高精地图装机20.56万套，市场份额12.8%排名第二。"
+                },
+                {
+                  "id": "x-amap",
+                  "s": [
+                    "S41"
+                  ],
+                  "desc": "2024年国内乘用车前装高精地图装机83.36万套，市场份额51.9%排名第一。",
+                  "leader": "2024年国内乘用车前装高精地图装机量83.36万套、市场份额51.9%，排名第一（盖世汽车研究院统计，车质网转载）。",
+                  "ls": [
+                    "S41"
+                  ]
                 }
               ],
               "overseas": []
@@ -921,30 +1243,29 @@
               "localization": {
                 "t": "国内车载定位软硬件已有量产出货。",
                 "s": [
-                  "S35",
-                  "S36"
+                  "S43",
+                  "S44"
                 ]
               },
               "gap": {
                 "t": "需在相同遮挡条件下对比定位误差。",
                 "s": [
-                  "S35",
-                  "S36"
+                  "S43",
+                  "S44"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "组合导航定位部件无RT6单列成本数据，不计入顶层合计。"
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得组合导航与定位同口径的国内自给或全球份额。",
+                "basis": "未查到组合导航与定位行业统一的国产化率或全球份额，保持level=null。已查中海达、北斗星通、华测导航2025年报及华金证券第69页国产化率汇总表（未单列组合导航项）：仅有企业级交付与乘用车细分装机数据（如2024年乘用车前装高精定位系统装机导远33.8%、华为27.8%、华测8.7%），产品形态不一，不能当作全行业自给率。",
                 "key": {
-                  "t": "惯性测量单元的批量标定影响组合导航一致性。",
+                  "t": "乘用车前装高精定位系统装机中国产厂商导远（33.8%）、华为（27.8%）居前，但与组合导航模块口径不完全一致。",
                   "s": [
-                    "S35",
-                    "S36"
+                    "S41"
                   ]
                 }
               },
@@ -952,16 +1273,24 @@
                 {
                   "id": "300177",
                   "s": [
-                    "S35"
+                    "S43"
                   ],
-                  "desc": "掌握GNSS与惯导组合定位和IMU批量标定，车载软硬件已量产出货。"
+                  "desc": "车载高精度定位年交付百万级，与百度萝卜快跑达成量产车型定位软硬件战略定点合作。"
                 },
                 {
                   "id": "002151",
                   "s": [
-                    "S36"
+                    "S44",
+                    "S45"
                   ],
-                  "desc": "提供UM761A等车规组合导航定位模块。"
+                  "desc": "提供UM761A等车规组合导航定位模块；芯片与数据服务板块智能驾驶方向出货同比增206%。"
+                },
+                {
+                  "id": "300627",
+                  "s": [
+                    "S46"
+                  ],
+                  "desc": "乘用车自动驾驶位置单元获多家车企定点、部分车型已量产（乘用车口径，暂无Robotaxi专项出处）。"
                 }
               ],
               "overseas": []
@@ -973,40 +1302,92 @@
               "localization": {
                 "t": "国内已有多系列终端。",
                 "s": [
-                  "S32"
+                  "S47"
                 ]
               },
               "gap": {
                 "t": "海外网络和认证要求不同，缺少统一出货口径。",
                 "s": [
-                  "S32"
+                  "S47",
+                  "S48"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "T-BOX无RT6单列成本数据，不计入顶层合计。"
               },
               "dom": {
-                "level": null,
-                "basis": "暂无统计，未取得车联网终端T-BOX同口径的国内自给或全球份额。",
-                "key": {
-                  "t": "已有车联网产品与面向无人车的新型号分开核实。",
+                "level": "part",
+                "rate": {
+                  "v": "32.50%",
+                  "t": "车载T-BOX国产化率32.50%（2024年10月华金证券第69页汇总表，乘用车T-BOX口径；同报告第64页指出2023年我国车载TBOX份额前十厂商中有六名为国产厂商）。",
                   "s": [
-                    "S32"
+                    "S17",
+                    "S48"
+                  ]
+                },
+                "basis": "采用乘用车T-BOX国产化率32.50%定part档（30%-80%区间）；全球TBOX市场仍主要由博世、LG电子、法雷奥等国际厂商主导（S11第64页）。",
+                "key": {
+                  "t": "2023年中国乘用车T-BOX份额LG电子17.8%第一、东软集团10.0%第二（国产厂商第一）、法雷奥9.1%第三；经纬恒润3.4%、慧翰微电子3.3%进入前十。",
+                  "s": [
+                    "S48"
                   ]
                 }
               },
               "companies": [
                 {
+                  "id": "600718",
+                  "s": [
+                    "S49"
+                  ],
+                  "desc": "4G T-Box/5G Box已量产，车载量产覆盖绝大多数国内车厂，2025年定点金额同比增约40%。",
+                  "leader": "2023年中国乘用车T-BOX市场份额10.0%，位列全部厂商第二、国产厂商第一（盖世汽车/华金证券统计，乘用车T-BOX口径）。",
+                  "ls": [
+                    "S48",
+                    "S50"
+                  ]
+                },
+                {
                   "id": "688326",
                   "s": [
-                    "S32"
+                    "S47",
+                    "S51"
                   ],
-                  "desc": "推出多个T-Box产品系列，涵盖车云与近场通信，未计入预告量产型号。"
+                  "desc": "Entry系列T-Box已量产配套多个客户车型；5G-A T-Box正推进在Robotaxi等行业客户落地。"
+                },
+                {
+                  "id": "301600",
+                  "s": [
+                    "S52",
+                    "S53"
+                  ],
+                  "desc": "主营车联网智能终端，2025年产品销量595.20万个（+18.05%），客户含上汽、德赛西威等（乘用车口径，暂无Robotaxi专项出处）。"
+                },
+                {
+                  "id": "002355",
+                  "s": [
+                    "S54"
+                  ],
+                  "desc": "双5G TBOX及通信域控与百度（萝卜快跑）客户深入合作，提供智能驾驶技术支持（TBOX单品收入未单列）。"
                 }
               ],
-              "overseas": []
+              "overseas": [
+                {
+                  "id": "x-lg-electronics",
+                  "s": [
+                    "S48"
+                  ],
+                  "t": "2023年中国乘用车T-BOX市场份额17.8%排名第一，为全球主要T-BOX供应商。"
+                },
+                {
+                  "id": "x-valeo",
+                  "s": [
+                    "S48"
+                  ],
+                  "t": "2023年中国乘用车T-BOX市场份额9.1%排名第三，为全球主要T-BOX供应商。"
+                }
+              ]
             }
           ]
         }
@@ -1026,39 +1407,37 @@
               "localization": {
                 "t": "国内方案已进入多个城市的实际载客场景。",
                 "s": [
-                  "S2",
-                  "S3",
+                  "S7",
+                  "S8",
                   "S4",
-                  "S5",
-                  "S20"
+                  "S9",
+                  "S2"
                 ]
               },
               "gap": {
                 "t": "Waymo在美国扩展运营，区域和开放条件不同。",
                 "s": [
-                  "S2",
-                  "S3",
+                  "S7",
+                  "S8",
                   "S4",
-                  "S5",
-                  "S20"
+                  "S9",
+                  "S2"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。软件与服务不计入单车物料。"
+                "note": "软件与系统方案不计入单车物料成本合计。"
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得L4自动驾驶系统同口径的国内自给或全球份额。",
+                "basis": "L4自动驾驶系统属软件与运营方案，已查爱建证券（S1）、中投产业研究院（S10）、小马/文远/百度季报与Waymo运营回顾：各公司披露车队规模（Waymo超7000辆、小马2768辆、文远Robotaxi超2300辆、萝卜快跑覆盖30城），但统计时点、运营城市、测试与收费口径不同，无权威统一的L4系统份额统计，不硬定档位。",
                 "key": {
-                  "t": "需区分道路测试、示范运营与正式收费。",
+                  "t": "需区分道路测试、示范运营与正式收费运营，车队数与系统市场份额不是同一口径。",
                   "s": [
-                    "S2",
-                    "S3",
-                    "S4",
-                    "S5",
-                    "S20"
+                    "S7",
+                    "S8",
+                    "S4"
                   ]
                 }
               },
@@ -1066,39 +1445,39 @@
                 {
                   "id": "x-pony",
                   "s": [
-                    "S2"
+                    "S7"
                   ],
-                  "desc": "第七代系统随车队部署，广州运营区域已连接中心城区和南沙。"
+                  "desc": "截至2026年9月底Robotaxi车队2768辆，在广州实现中心城区与南沙连片运营。"
                 },
                 {
                   "id": "x-weride",
                   "s": [
-                    "S3"
+                    "S8"
                   ],
-                  "desc": "在阿布扎比与迪拜部署自动驾驶系统，覆盖主要城区。"
+                  "desc": "在阿布扎比与迪拜部署Robotaxi运营，公司目标2026年底实现两城核心城区全覆盖。"
                 },
                 {
                   "id": "x-baidu",
                   "s": [
                     "S4"
                   ],
-                  "desc": "萝卜快跑在深圳运营，在伦敦与合作方进行公开道路测试。"
+                  "desc": "萝卜快跑在深圳全无人运营单量环比增约170%（2026Q3），在伦敦与Uber、Lyft开放道路测试。"
                 }
               ],
               "overseas": [
                 {
                   "id": "x-waymo",
                   "s": [
-                    "S5"
+                    "S9"
                   ],
-                  "t": "通过WaymoDriver支持美国多城市无人驾驶服务。"
+                  "t": "通过Waymo Driver支持2026年美国15座城市无人驾驶服务，车队规模超7000辆。"
                 },
                 {
                   "id": "x-mobileye",
                   "s": [
-                    "S23"
+                    "S55"
                   ],
-                  "t": "与大众集团旗下MOIA推进无人出租车系统集成。"
+                  "t": "与大众集团旗下自动驾驶部门MOIA合作推进Drive Robotaxi无人驾驶出租车项目。"
                 }
               ]
             }
@@ -1114,30 +1493,36 @@
               "localization": {
                 "t": "伯特利已量产冗余制动系统。",
                 "s": [
-                  "S37",
-                  "S11"
+                  "S13",
+                  "S16"
                 ]
               },
               "gap": {
                 "t": "华金证券指出博世在国内市场占据过半份额。",
                 "s": [
-                  "S37",
-                  "S11"
+                  "S13",
+                  "S16"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "线控制动属底盘执行端，RT6成本未单列，不计入顶层合计。"
               },
               "dom": {
-                "level": null,
-                "basis": "暂无统计，未取得线控制动同口径的国内自给或全球份额。",
-                "key": {
-                  "t": "华金证券第46页所述2024年上半年伯特利份额超过一成，属线控制动行业，未单列无人车。",
+                "level": "part",
+                "rate": {
+                  "v": "超过30%",
+                  "t": "乘用车线控制动国产化率超过30%（2024年10月华金证券第69页汇总表“线控制动超过30%”，乘用车口径非Robotaxi专属）。",
                   "s": [
-                    "S37",
-                    "S11"
+                    "S17"
+                  ]
+                },
+                "basis": "采用线控制动国产化率超过30%定part档（30%-80%区间）；但份额端外资仍强，2024H1国内线控制动市场博世53.7%居首（S11第46页），国产化率与外资份额统计范围存在口径差异。",
+                "key": {
+                  "t": "2024H1国内线控制动份额：博世53.7%（154.95万套）、弗迪动力19.3%、伯特利11.2%、万都7.3%、大陆4.1%（盖世汽车/华金证券第46页）。",
+                  "s": [
+                    "S16"
                   ]
                 }
               },
@@ -1145,18 +1530,34 @@
                 {
                   "id": "603596",
                   "s": [
-                    "S37"
+                    "S13",
+                    "S16"
                   ],
-                  "desc": "WCBS1.0规模量产后，具备制动冗余的WCBS2.0亦已量产。"
+                  "desc": "WCBS1.0/1.5/2.0大规模量产交付；2024H1国内线控制动份额11.2%（乘用车口径，暂无Robotaxi专项出处）。"
+                },
+                {
+                  "id": "601689",
+                  "s": [
+                    "S56"
+                  ],
+                  "desc": "IBS智能刹车系统多个项目开始量产，红旗新能源车型搭载拓普IBS（乘用车口径，暂无Robotaxi专项出处）。"
+                },
+                {
+                  "id": "002284",
+                  "s": [
+                    "S57",
+                    "S58"
+                  ],
+                  "desc": "IBS（ONEBOX）线控制动达ASIL D，IBS、ESC等产品在整车厂应用且订单增加（乘用车口径，暂无Robotaxi专项出处）。"
                 }
               ],
               "overseas": [
                 {
                   "id": "x-bosch",
                   "s": [
-                    "S11"
+                    "S16"
                   ],
-                  "t": "在国内线控制动供应中占据重要位置。"
+                  "t": "2024年上半年国内线控制动市场份额53.7%居首（博世，盖世汽车/华金证券统计，乘用车口径）。"
                 }
               ]
             },
@@ -1167,27 +1568,27 @@
               "localization": {
                 "t": "国内车型已有量产搭载，但不能据车型产地认定系统国产。",
                 "s": [
-                  "S12"
+                  "S14"
                 ]
               },
               "gap": {
                 "t": "采埃孚为蔚来ET9提供线控转向。",
                 "s": [
-                  "S12"
+                  "S14"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "线控转向属底盘执行端，RT6成本未单列，不计入顶层合计。"
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得线控转向同口径的国内自给或全球份额。",
+                "basis": "未查到线控转向统一国产化率，保持level=null。资料存在明确时间差：华金证券2024年10月第69页汇总称线控转向“未实现量产”；2025年12月第49页报告（引深企投）称行业处起步阶段、海外博世/捷太格特/采埃孚先发、多数内资在研发、采埃孚配套蔚来ET9；耐世特官网2026-08-12中期业绩稿确认首批SbW项目在中国和墨西哥量产。量产刚起步，无权威百分比。",
                 "key": {
-                  "t": "华金证券列举的量产案例为乘用车，未获得全车队统计。",
+                  "t": "线控转向海外博世、捷太格特、采埃孚占先发优势，国内多数企业处研发阶段（2025年12月华金证券第49页），不能与EPS电动助力转向混淆。",
                   "s": [
-                    "S12"
+                    "S14"
                   ]
                 }
               },
@@ -1195,18 +1596,32 @@
                 {
                   "id": "x-nexteer",
                   "s": [
-                    "S12"
+                    "S15"
                   ],
-                  "desc": "华金证券将耐世特列为已实现线控转向量产的厂商。"
+                  "desc": "首批线控转向（SbW）项目于2026年上半年在中国和墨西哥实现量产，当期营收23亿美元（乘用车口径）。"
                 }
               ],
               "overseas": [
                 {
                   "id": "x-zf",
                   "s": [
-                    "S12"
+                    "S14"
                   ],
-                  "t": "供应蔚来ET9线控转向系统。"
+                  "t": "供应蔚来ET9线控转向系统（截至2025年12月国内唯一搭载SBW的量产车型配套商）。"
+                },
+                {
+                  "id": "x-bosch",
+                  "s": [
+                    "S14"
+                  ],
+                  "t": "国际线控转向先发优势厂商之一（华金证券2025年12月第49页列示）。"
+                },
+                {
+                  "id": "x-jtekt",
+                  "s": [
+                    "S14"
+                  ],
+                  "t": "国际线控转向先发优势厂商之一（华金证券2025年12月第49页列示）。"
                 }
               ]
             },
@@ -1217,30 +1632,29 @@
               "localization": {
                 "t": "国内供应商已有空气悬架业务。",
                 "s": [
-                  "S38",
-                  "S39"
+                  "S56",
+                  "S59"
                 ]
               },
               "gap": {
                 "t": "整套悬架与单件收入不具直接可比性。",
                 "s": [
-                  "S38",
-                  "S39"
+                  "S56",
+                  "S59"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "空气悬架为底盘选装配置，RT6成本未单列，不计入顶层合计。"
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得电控空气悬架同口径的国内自给或全球份额。",
+                "basis": "未查到空气悬架系统统一的国产化率，保持level=null。已查拓普集团、保隆科技、中鼎股份2025年报与华金证券汇总表：国产厂商已有量产与头部车企订单，但公开报告常见的是“渗透率”而非“国产化率”（如盖世统计2025年中国乘用车空气悬架渗透率5.54%为配置渗透率，不能当作国产自给率）。",
                 "key": {
-                  "t": "空气悬架作为底盘选配跟踪，未作为RT6必备配置。",
+                  "t": "2025年中国乘用车空气悬架渗透率5.54%（盖世研究院，保隆科技年报引述）是配置渗透率而非国产化率；空悬亦属底盘选配而非RT6必备项。",
                   "s": [
-                    "S38",
-                    "S39"
+                    "S60"
                   ]
                 }
               },
@@ -1248,16 +1662,23 @@
                 {
                   "id": "601689",
                   "s": [
-                    "S38"
+                    "S56"
                   ],
-                  "desc": "空气悬架系统为现有汽车零部件业务板块。"
+                  "desc": "空气悬架系统大规模量产，配套赛力斯、小米、理想、极氪等，2026年产能规划约150万套（乘用车口径）。"
                 },
                 {
                   "id": "603197",
                   "s": [
-                    "S39"
+                    "S61"
                   ],
-                  "desc": "经营空气悬架和车用传感器业务，提供底盘配套。"
+                  "desc": "子公司合肥保隆（主营空气悬架系统及零部件）2025年营业收入21.36亿元（年报子公司数据）。"
+                },
+                {
+                  "id": "000887",
+                  "s": [
+                    "S62"
+                  ],
+                  "desc": "旗下AMK中国空气悬架系统取得国内多家新势力及传统自主品牌龙头企业订单（乘用车口径）。"
                 }
               ],
               "overseas": []
@@ -1269,27 +1690,27 @@
               "localization": {
                 "t": "国内已有电子油门踏板总成。",
                 "s": [
-                  "S40"
+                  "S63"
                 ]
               },
               "gap": {
                 "t": "无踏板车型与保留驾驶位的车型不能直接比较。",
                 "s": [
-                  "S40"
+                  "S63"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "踏板输入部件无RT6单列成本数据，不计入顶层合计。"
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得电子油门与加速输入同口径的国内自给或全球份额。",
+                "basis": "未查到电子油门与加速输入的行业国产化率或全球份额，保持level=null。已查奥联电子、宁波高发、凯众股份2025年报及华金证券第69页国产化率汇总表（未单列该细分）：国内厂商踏板销量大（如奥联电子油门踏板343.54万只、宁波高发电子加速踏板破千万套），但无全行业自给率百分比。",
                 "key": {
-                  "t": "踏板只反映人工输入端，不能证明供应无人驾驶纵向控制器。",
+                  "t": "踏板仅反映人工加速输入端，无踏板的全无人车型与保留踏板车型结构不同，不能用踏板份额证明无人驾驶纵向控制份额。",
                   "s": [
-                    "S40"
+                    "S63"
                   ]
                 }
               },
@@ -1297,9 +1718,24 @@
                 {
                   "id": "300585",
                   "s": [
-                    "S40"
+                    "S64"
                   ],
-                  "desc": "生产电子油门踏板总成和电子节气门，用于动力电子控制。"
+                  "desc": "2025年电子油门踏板总成销量343.54万只（同比+16.11%，乘用车口径，暂无Robotaxi专项出处）。"
+                },
+                {
+                  "id": "603788",
+                  "s": [
+                    "S65"
+                  ],
+                  "desc": "电子加速踏板年销量突破1000万套、位居国内前列（乘用车口径，暂无Robotaxi专项出处）。"
+                },
+                {
+                  "id": "603037",
+                  "s": [
+                    "S66",
+                    "S67"
+                  ],
+                  "desc": "电子油门踏板向比亚迪、蔚来等整车厂一级供货；新能源踏板总成（含制动踏板）销量约224万件（暂无Robotaxi专项出处）。"
                 }
               ],
               "overseas": []
@@ -1311,30 +1747,29 @@
               "localization": {
                 "t": "国内电子换挡器已规模销售。",
                 "s": [
-                  "S41",
-                  "S40"
+                  "S68",
+                  "S63"
                 ]
               },
               "gap": {
                 "t": "传统电子换挡销量不能反映无人驾驶换挡接口份额。",
                 "s": [
-                  "S41",
-                  "S40"
+                  "S68",
+                  "S63"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "电子换挡部件无RT6单列成本数据，不计入顶层合计。"
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得电子换挡同口径的国内自给或全球份额。",
+                "basis": "未查到电子换挡的行业国产化率或全球份额，保持level=null。已查宁波高发、奥联电子2025年报与华金证券第69页汇总表（未单列电子换挡）：宁波高发电子换挡器销量348万套、奥联电子换挡控制器61.52万只，均为企业销量，无全行业自给率统计。",
                 "key": {
-                  "t": "宁波高发披露的换挡器销量涵盖多类车型。",
+                  "t": "传统电子换挡器销量涵盖多类乘用车，不能反映无人驾驶换挡接口份额。",
                   "s": [
-                    "S41",
-                    "S40"
+                    "S68"
                   ]
                 }
               },
@@ -1342,16 +1777,17 @@
                 {
                   "id": "603788",
                   "s": [
-                    "S41"
+                    "S68"
                   ],
-                  "desc": "2025年电子换挡器总成销量348万套，同比增长12.26%。"
+                  "desc": "2025年电子换挡器总成销量348万套（同比+12.26%，乘用车口径，暂无Robotaxi专项出处）。"
                 },
                 {
                   "id": "300585",
                   "s": [
-                    "S40"
+                    "S63",
+                    "S64"
                   ],
-                  "desc": "提供换挡控制器和怀挡组合开关。"
+                  "desc": "2025年换挡控制器销量61.52万只（同比-15.54%），另生产怀挡组合开关（乘用车口径，暂无Robotaxi专项出处）。"
                 }
               ],
               "overseas": []
@@ -1374,33 +1810,32 @@
               "localization": {
                 "t": "广汽与滴滴合作的整车已经交付。",
                 "s": [
-                  "S16",
-                  "S42",
-                  "S19"
+                  "S69",
+                  "S70",
+                  "S6"
                 ]
               },
               "gap": {
                 "t": "丰田与小马合作车型已从量产线下线。",
                 "s": [
-                  "S16",
-                  "S42",
-                  "S19"
+                  "S69",
+                  "S70",
+                  "S6"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。RT6未单列此项，避免重复计入。"
+                "note": "整车制造中自动驾驶硬件已计入kit（33%），整车不再另计占比以免重复。"
               },
               "dom": {
                 "level": null,
-                "basis": "暂无统计，未取得前装整车制造同口径的国内自给或全球份额。",
+                "basis": "未查到Robotaxi前装整车制造统一国产化率或全球份额，保持level=null。前装整车在中国本土及合资工厂生产（广汽、广汽丰田等），属地化制造特征强；已查广汽2025年报（与滴滴合作Robotaxi已交付）、小马-丰田量产下线稿与爱建证券成本报告，无同口径整车国产化率百分比。",
                 "key": {
-                  "t": "下线、交付、取得运营资格和载客是不同节点。",
+                  "t": "前装车型下线、正式交付、取得运营资格与开放收费载客是不同节点，不能混为一个渗透率或国产化率。",
                   "s": [
-                    "S16",
-                    "S42",
-                    "S19"
+                    "S70",
+                    "S69"
                   ]
                 }
               },
@@ -1408,25 +1843,25 @@
                 {
                   "id": "601238",
                   "s": [
-                    "S42"
+                    "S70"
                   ],
-                  "desc": "与滴滴自动驾驶联合打造的新一代无人驾驶出租车已交付。"
+                  "desc": "与滴滴自动驾驶联合打造的新一代Robotaxi已正式交付（广汽集团2025年报披露）。"
                 },
                 {
                   "id": "x-pony",
                   "s": [
-                    "S16"
+                    "S69"
                   ],
-                  "desc": "与丰田合作将第七代系统装入bZ4X量产车型。"
+                  "desc": "与丰田/广汽丰田合作的第七代bZ4X Robotaxi首台量产车已于2026年2月下线。"
                 }
               ],
               "overseas": [
                 {
                   "id": "x-toyota",
                   "s": [
-                    "S16"
+                    "S69"
                   ],
-                  "t": "与小马智行合作生产第七代bZ4X无人出租车。"
+                  "t": "与小马智行合作推进第七代bZ4X Robotaxi量产，首台量产车型已下线。"
                 }
               ]
             }
@@ -1442,39 +1877,37 @@
               "localization": {
                 "t": "国内已有多地载客与分区试运营。",
                 "s": [
-                  "S2",
-                  "S3",
+                  "S7",
+                  "S8",
                   "S4",
-                  "S5",
-                  "S17"
+                  "S9",
+                  "S23"
                 ]
               },
               "gap": {
                 "t": "海外车队规模需与收费范围、服务时间一并比较。",
                 "s": [
-                  "S2",
-                  "S3",
+                  "S7",
+                  "S8",
                   "S4",
-                  "S5",
-                  "S17"
+                  "S9",
+                  "S23"
                 ]
               },
               "share": {
                 "v": null,
                 "s": null,
-                "note": "暂无可靠数据。软件与服务不计入单车物料。"
+                "note": "出行运营服务费用不计入单车物料成本。"
               },
               "dom": {
                 "level": "na",
-                "basis": "本地服务，不涉及进口替代。",
+                "basis": "本地出行运营与载客服务，属地监管与牌照管理，按本地服务处理（level=na），不涉及进口替代国产化率。各地按牌照与区域分别开放测试、示范运营或商业运营。",
                 "key": {
-                  "t": "车队数包含不同运营阶段，平台和技术商的同一辆车不能重复相加。",
+                  "t": "车队数包含不同运营阶段，技术商与平台对同一辆车不能重复相加；测试、免费体验与收费运营分开统计。",
                   "s": [
-                    "S2",
-                    "S3",
+                    "S7",
                     "S4",
-                    "S5",
-                    "S17"
+                    "S71"
                   ]
                 }
               },
@@ -1484,85 +1917,85 @@
                   "s": [
                     "S4"
                   ],
-                  "desc": "萝卜快跑在深圳开展无人化运营，并在迪拜拓展商业服务。"
+                  "desc": "萝卜快跑在深圳开展全无人运营（2026Q3单量环比+170%），在迪拜扩大全无人商业运营。"
                 },
                 {
                   "id": "x-pony",
                   "s": [
-                    "S2"
+                    "S7"
                   ],
                   "desc": "2026年9月底无人出租车车队2768辆，运营覆盖广州、上海等地。"
                 },
                 {
                   "id": "x-weride",
                   "s": [
-                    "S3"
+                    "S8"
                   ],
                   "desc": "2026年10月底全球无人出租车超过2300辆，包含中东运营车辆。"
                 },
                 {
                   "id": "x-ruqi",
                   "s": [
-                    "S42"
+                    "S22"
                   ],
                   "desc": "广汽年报披露如祺在广州、深圳、横琴联动运营，累计安全试运营近600万公里。"
                 },
                 {
                   "id": "x-didi",
                   "s": [
-                    "S24"
+                    "S71"
                   ],
-                  "desc": "在广州黄埔开展全天候自动驾驶出行服务。"
+                  "desc": "在广州黄埔核心生活圈示范区域开启全天候（24小时）全无人载客测试（2025年12月披露）。"
                 },
                 {
                   "id": "x-caocao",
                   "s": [
-                    "S17"
+                    "S23"
                   ],
-                  "desc": "在杭州开放无人出租车试乘，配套远程安全服务。"
+                  "desc": "在杭州开放无人出租车试乘（极氪9X试运营），配套远程安全服务平台。"
                 },
                 {
                   "id": "600104",
                   "s": [
-                    "S43"
+                    "S72",
+                    "S73"
                   ],
-                  "desc": "旗下智慧出行业务启动无驾驶人出租车专线商业化运营。"
+                  "desc": "旗下“无驾驶人”Robotaxi启动专线商业化运营，获上海新一批示范运营牌照。"
                 },
                 {
                   "id": "600650",
                   "s": [
-                    "S18",
-                    "S44"
+                    "S74"
                   ],
-                  "desc": "旗下锦江出租在嘉定、临港开展合作示范，2025年取得新一批示范运营牌照。"
+                  "desc": "旗下锦江出租2025年7月获新一批示范运营牌照，在浦东新区开展商业化示范运营。"
                 }
               ],
               "overseas": [
                 {
                   "id": "x-waymo",
                   "s": [
-                    "S5"
+                    "S9"
                   ],
                   "t": "2026年回顾披露运营城市从5个增加到15个，车队超过7000辆。"
                 },
                 {
                   "id": "x-zoox",
                   "s": [
-                    "S26"
+                    "S5"
                   ],
-                  "t": "2025年在拉斯维加斯向公众开放免费乘车。"
+                  "t": "2025年9月在拉斯维加斯部分地区向公众推出免费Robotaxi服务。"
                 },
                 {
                   "id": "x-uber",
                   "s": [
-                    "S13"
+                    "S18"
                   ],
                   "t": "在奥斯汀通过应用接入Waymo自动驾驶出行服务。"
                 },
                 {
                   "id": "x-lyft",
                   "s": [
-                    "S14",
+                    "S75",
                     "S4"
                   ],
                   "t": "与百度合作拓展欧洲业务，伦敦处于道路测试阶段。"
@@ -1570,9 +2003,9 @@
                 {
                   "id": "x-tesla",
                   "s": [
-                    "S21"
+                    "S76"
                   ],
-                  "t": "2025年第四季度更新披露，次年1月开始撤去奥斯汀部分车辆的安全监督员。"
+                  "t": "2025年12月在奥斯汀开始测试无人驾驶Robotaxi，2026年1月起有限范围撤去部分订单的安全监督员。"
                 }
               ]
             }

@@ -4859,5 +4859,59 @@
   "name": "大族激光",
   "market": "A",
   "ex": "SZ"
+ },
+ "000887": {
+  "name": "中鼎股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "600718": {
+  "name": "东软集团",
+  "market": "A",
+  "ex": "SH"
+ },
+ "301600": {
+  "name": "慧翰股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002355": {
+  "name": "兴民智通",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002284": {
+  "name": "亚太股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603037": {
+  "name": "凯众股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-amap": {
+  "name": "高德地图",
+  "market": "PRIVATE"
+ },
+ "x-aptiv": {
+  "name": "安波福",
+  "market": "US",
+  "code": "APTV"
+ },
+ "x-lg-electronics": {
+  "name": "LG电子",
+  "market": "KR",
+  "code": "066570.KS"
+ },
+ "x-valeo": {
+  "name": "法雷奥",
+  "market": "EU",
+  "code": "FR.PA"
+ },
+ "x-jtekt": {
+  "name": "捷太格特",
+  "market": "JP",
+  "code": "6473.T"
  }
 }
