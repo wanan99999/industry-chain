@@ -4913,5 +4913,45 @@
   "name": "捷太格特",
   "market": "JP",
   "code": "6473.T"
+ },
+ "300454": {
+  "name": "深信服",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002212": {
+  "name": "天融信",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002796": {
+  "name": "世嘉科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "002583": {
+  "name": "海能达",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603712": {
+  "name": "七一二",
+  "market": "A",
+  "ex": "SH"
+ },
+ "x-ericsson": {
+  "name": "爱立信",
+  "market": "US",
+  "code": "ERIC"
+ },
+ "x-nokia": {
+  "name": "诺基亚",
+  "market": "US",
+  "code": "NOK"
+ },
+ "x-ciena": {
+  "name": "Ciena",
+  "market": "US",
+  "code": "CIEN"
  }
 }

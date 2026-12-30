@@ -1,7 +1,7 @@
 {
   "id": "6g",
   "name": "6G",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "status": "公开资料核实版",
   "tagline": "6G仍处标准化与验证阶段，首版3GPP规范计划2029年冻结。中国厂商在RAN、光模块和光缆具竞争力，高端射频与后续商用节奏仍需跟踪。",
   "share_basis": {
@@ -13,236 +13,404 @@
     "S1": {
       "org": "3GPP",
       "title": "Release 21 timeline",
-      "date": "",
+      "date": "2026-06-10",
       "url": "https://www.3gpp.org/news-events/3gpp-news/rel21-timeline"
     },
     "S2": {
       "org": "3GPP",
       "title": "First 6G radio access network study approved",
-      "date": "2026-06",
+      "date": "2026-06-14",
       "url": "https://www.3gpp.org/news-events/3gpp-news/6g-38914"
     },
     "S3": {
-      "org": "GSMA Intelligence",
-      "title": "6G: from launch to scale — 2.4 billion connections by 2035",
-      "date": "2026-09-23",
-      "url": "https://www.gsmaintelligence.com/blogs/6g-from-launch-to-scale-2-4-billion-connections-by-2035"
-    },
-    "S4": {
-      "org": "BIS Research",
-      "title": "6G Market — global market forecasts",
-      "date": "",
-      "url": "https://bisresearch.com/industry-report/6g-market.html"
-    },
-    "S5": {
       "org": "Dell’Oro Group",
       "title": "RAN Market Growth 3Q 2026",
       "date": "2026-11-19",
       "url": "https://www.delloro.com/newsroom/ran-market-growth-3q-2026/"
     },
-    "S6": {
-      "org": "Yole Group",
-      "title": "RF Front-End Modules for Mobile: How Chinese OEMs are Driving Innovation and Disruption",
-      "date": "2025-09-05",
-      "url": "https://www.yolegroup.com/press-release/rf-front-end-modules-for-mobile-how-chinese-oems-are-driving-innovation-and-disruption/"
-    },
-    "S7": {
-      "org": "Yole Group",
-      "title": "RF filters in 2025: Choosing the right technology for performance, cost and integration",
-      "date": "",
-      "url": "https://www.yolegroup.com/strategy-insights/rf-filters-in-2025-choosing-the-right-technology-for-performance-cost-and-integration/"
-    },
-    "S8": {
+    "S4": {
       "org": "CRU",
       "title": "2025-2026 China Mobile optical cable tender awards released",
-      "date": "",
+      "date": "2025-06-11",
       "url": "https://www.crugroup.com/en/communities/thought-leadership/2025/2025-2026-China-Mobile-optical-cable-tender-awards-released/"
     },
-    "S9": {
+    "S5": {
+      "org": "GSMA Intelligence",
+      "title": "6G: from launch to scale — 2.4 billion connections by 2035",
+      "date": "2026-09-23",
+      "url": "https://www.gsmaintelligence.com/blogs/6g-from-launch-to-scale-2-4-billion-connections-by-2035"
+    },
+    "S6": {
       "org": "C114通信网（引LightCounting）",
-      "title": "2025年全球光模块供应商排名：中际旭创、新易盛位列前二",
+      "title": "光模块厂商全球Top10：中国包揽前2，7家入围",
       "date": "2026-05-28",
       "url": "https://www.c114.com.cn/ftth/5472/a1311209.html"
     },
+    "S7": {
+      "org": "Yole Group",
+      "title": "RF front-end modules for mobile: how Chinese OEMs are driving innovation and disruption",
+      "date": "2025-09-05",
+      "url": "https://www.yolegroup.com/press-release/rf-front-end-modules-for-mobile-how-chinese-oems-are-driving-innovation-and-disruption/"
+    },
+    "S8": {
+      "org": "Yole Group",
+      "title": "RF filters in 2025: Choosing the right technology for performance, cost and integration",
+      "date": "2025-12-18",
+      "url": "https://www.yolegroup.com/strategy-insights/rf-filters-in-2025-choosing-the-right-technology-for-performance-cost-and-integration/"
+    },
+    "S9": {
+      "org": "天孚通信（300394）",
+      "title": "天孚通信2025年年度报告·第24页",
+      "date": "2026-04-08",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604071821047432_1.pdf#page=24"
+    },
     "S10": {
-      "org": "中际旭创（300308）",
-      "title": "2025年年度报告",
-      "date": "2026-03-31",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-03-31/1225056459.PDF"
+      "org": "信科移动（688387）",
+      "title": "信科移动2025年年度报告·第18页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821569598_1.pdf#page=18"
     },
     "S11": {
-      "org": "新易盛（300502）",
-      "title": "2025年年度报告",
-      "date": "2026-04-24",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-04-24/1225172598.PDF"
+      "org": "中国移动（600941）",
+      "title": "中国移动2025年年度报告·第12页",
+      "date": "2026-03-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603261820773212_1.pdf#page=12"
     },
     "S12": {
-      "org": "光迅科技（002281）",
-      "title": "2025年年度报告",
-      "date": "2026-04-23",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-04-23/1225148212.PDF"
+      "org": "中国电信（601728）",
+      "title": "中国电信2025年年度报告·第14页",
+      "date": "2026-03-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603241820721508_1.pdf#page=14"
     },
     "S13": {
-      "org": "天孚通信（300394）",
-      "title": "2025年年度报告",
-      "date": "2026-04-08",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-04-08/1225082705.PDF"
-    },
-    "S14": {
-      "org": "华工科技（000988）",
-      "title": "2025年年度报告",
-      "date": "2026-03-26",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-03-26/1225031509.PDF"
-    },
-    "S15": {
-      "org": "源杰科技（688498）",
-      "title": "2025年年度报告",
-      "date": "2026-03-25",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-03-25/1225028582.PDF"
-    },
-    "S16": {
-      "org": "武汉凡谷（002194）",
-      "title": "2025年年度报告",
-      "date": "2026-04-29",
-      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002194&id=12240778"
-    },
-    "S17": {
-      "org": "大富科技（300134）",
-      "title": "2025年年度报告",
-      "date": "2026-04-27",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-04-27/1225183273.PDF"
-    },
-    "S18": {
-      "org": "金信诺（300252）",
-      "title": "2025年年度报告",
-      "date": "2026-04-28",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-04-28/1225204731.PDF"
-    },
-    "S19": {
-      "org": "通宇通讯（002792）",
-      "title": "2025年年度报告",
-      "date": "2026-04-28",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-04-28/1225219274.PDF"
-    },
-    "S20": {
-      "org": "盛路通信（002446）",
-      "title": "2025年年度报告",
-      "date": "2026-04-28",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-04-28/1225214262.PDF"
-    },
-    "S21": {
-      "org": "信科移动（688387）",
-      "title": "2025年年度报告",
-      "date": "2026-04-25",
-      "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12199057.PDF"
-    },
-    "S22": {
-      "org": "华为",
-      "title": "2025年年度报告：销售收入、利润与研发投入",
-      "date": "2026-03-31",
-      "url": "https://www.huawei.com/cn/news/2026/3/annual-report-2025"
-    },
-    "S23": {
-      "org": "紫光股份（000938）",
-      "title": "2025年年度报告",
-      "date": "2026-04-15",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-04-15/1225101865.PDF"
-    },
-    "S24": {
-      "org": "中国卫星（600118）",
-      "title": "2025年年度报告",
-      "date": "2026-03-31",
-      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600118&id=12038644"
-    },
-    "S25": {
-      "org": "中国卫通（601698）",
-      "title": "2025年年度报告",
-      "date": "2026-04-01",
-      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12052643"
-    },
-    "S26": {
-      "org": "华力创通（300045）",
-      "title": "2025年年度报告",
-      "date": "2026-04-22",
-      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300045&id=12132871"
-    },
-    "S27": {
-      "org": "海格通信（002465）",
-      "title": "2025年年度报告",
-      "date": "2026-03-28",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-03-28/1225044009.PDF"
-    },
-    "S28": {
-      "org": "宜通世纪（300310）",
-      "title": "2025年年度报告",
-      "date": "2026-03-31",
-      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300310&id=12041023"
-    },
-    "S29": {
-      "org": "润建股份（002929）",
-      "title": "2025年年度报告",
-      "date": "2026-04-27",
-      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002929&id=12205011"
-    },
-    "S30": {
-      "org": "普天科技（002544）",
-      "title": "2025年年度报告",
-      "date": "2026-04-25",
-      "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002544&id=12196723"
-    },
-    "S31": {
-      "org": "中国移动（600941）",
-      "title": "2025年年度报告",
-      "date": "2026-03-27",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-03-27/1225036258.PDF"
-    },
-    "S32": {
-      "org": "中国电信（601728）",
-      "title": "2025年年度报告",
-      "date": "2026-03-24",
-      "url": "https://www.chinatelecom-h.com/sc/ir/report/annual2025_ashare.pdf"
-    },
-    "S33": {
       "org": "国务院国资委",
       "title": "中国联通2025年经营业绩与网络建设情况",
       "date": "2026-03-24",
       "url": "http://www.sasac.gov.cn/n16582853/n16582883/c35382498/content.html"
     },
-    "S34": {
-      "org": "烽火通信（600498）",
-      "title": "2025年年度报告",
+    "S14": {
+      "org": "武汉凡谷（002194）",
+      "title": "武汉凡谷2025年年度报告·第12页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821667375_1.pdf#page=12"
+    },
+    "S15": {
+      "org": "武汉凡谷（002194）",
+      "title": "武汉凡谷2025年年度报告·第11页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821667375_1.pdf#page=11"
+    },
+    "S16": {
+      "org": "大富科技（300134）",
+      "title": "大富科技2025年年度报告·第17页",
+      "date": "2026-04-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821606427_1.pdf#page=17"
+    },
+    "S17": {
+      "org": "金信诺（300252）",
+      "title": "金信诺2025年年度报告·第12页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821626595_1.pdf#page=12"
+    },
+    "S18": {
+      "org": "金信诺（300252）",
+      "title": "金信诺2025年年度报告·第13页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821626595_1.pdf#page=13"
+    },
+    "S19": {
+      "org": "源杰科技（688498）",
+      "title": "源杰科技2025年年度报告·第18页",
+      "date": "2026-03-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603241820725937_1.pdf#page=18"
+    },
+    "S20": {
+      "org": "中际旭创（300308）",
+      "title": "中际旭创2025年年度报告·第23页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820868469_1.pdf#page=23"
+    },
+    "S21": {
+      "org": "新易盛（300502）",
+      "title": "新易盛2025年年度报告·第7页",
+      "date": "2026-04-24",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604231821517547_1.pdf#page=7"
+    },
+    "S22": {
+      "org": "光迅科技（002281）",
+      "title": "光迅科技2025年年度报告·第12页",
+      "date": "2026-04-23",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821455732_1.pdf#page=12"
+    },
+    "S23": {
+      "org": "华工科技（000988）",
+      "title": "华工科技2025年年度报告·第16页",
+      "date": "2026-03-26",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603251820747830_1.pdf#page=16"
+    },
+    "S24": {
+      "org": "中国经营报（证券时报网转载）",
+      "title": "光纤量价齐升 涨价潮中谁获利？",
+      "date": "2026-05-11",
+      "url": "https://www.stcn.com/article/detail/3902314.html"
+    },
+    "S25": {
+      "org": "上海证券报（证券时报网转载）",
+      "title": "光棒之渴 个别类型较年初涨价逾五倍 供应紧缺或将延续至2027年",
+      "date": "2026-06-23",
+      "url": "https://www.stcn.com/article/detail/3973281.html"
+    },
+    "S26": {
+      "org": "中天科技（600522）",
+      "title": "中天科技2025年年度报告·第18页",
       "date": "2026-04-25",
-      "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12181554.PDF"
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821543176_1.pdf#page=18"
+    },
+    "S27": {
+      "org": "网络电信（亚太光通信委员会/网络电信信息研究院）",
+      "title": "重磅！2025年全球|中国光通信最具竞争力企业10强榜单出炉",
+      "date": "2025-11-21",
+      "url": "http://pic.networktelecom.cn/txxw/43894.html"
+    },
+    "S28": {
+      "org": "亨通光电（600487）",
+      "title": "亨通光电2025年年度报告·第13页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821569528_1.pdf#page=13"
+    },
+    "S29": {
+      "org": "亨通光电（600487）",
+      "title": "亨通光电2025年年度报告·第10页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821569528_1.pdf#page=10"
+    },
+    "S30": {
+      "org": "长飞光纤（601869）",
+      "title": "长飞光纤2025年年度报告·第13页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820812315_1.pdf#page=13"
+    },
+    "S31": {
+      "org": "长飞光纤（601869）",
+      "title": "长飞光纤2025年年度报告·第11页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820812315_1.pdf#page=11"
+    },
+    "S32": {
+      "org": "烽火通信（600498）",
+      "title": "烽火通信2025年年度报告·第11页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821544865_1.pdf#page=11"
+    },
+    "S33": {
+      "org": "通宇通讯（002792）",
+      "title": "通宇通讯2025年年度报告·第16页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821643016_1.pdf#page=16"
+    },
+    "S34": {
+      "org": "盛路通信（002446）",
+      "title": "盛路通信2025年年度报告·第21页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821636878_1.pdf#page=21"
     },
     "S35": {
-      "org": "长飞光纤（601869）",
-      "title": "2025年年度报告",
-      "date": "2026-03-27",
-      "url": "https://yofc-oss.oss-cn-beijing.aliyuncs.com/cn/upload/20260327/%E9%95%BF%E9%A3%9E%E5%85%89%E7%BA%A4%E5%85%89%E7%BC%86%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B82025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf"
+      "org": "通宇通讯（002792）",
+      "title": "通宇通讯2025年年度报告·第12页",
+      "date": "2026-04-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821643016_1.pdf#page=12"
     },
     "S36": {
-      "org": "亨通光电（600487）",
-      "title": "2025年年度报告",
-      "date": "2026-04-25",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225195797.PDF"
+      "org": "世嘉科技（002796）",
+      "title": "世嘉科技2025年年度报告·第20页",
+      "date": "2026-04-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604261821591208_1.pdf#page=20"
     },
     "S37": {
-      "org": "锐捷网络（301165）",
-      "title": "2025年年度报告摘要",
-      "date": "2026-03-28",
-      "url": "http://static.cninfo.com.cn/finalpage/2026-03-28/1225040066.PDF"
+      "org": "华为",
+      "title": "华为发布2025年年度报告：经营结果符合预期",
+      "date": "2026-03-31",
+      "url": "https://www.huawei.com/cn/news/2026/3/annual-report-2025"
     },
     "S38": {
-      "org": "启明星辰（002439）",
-      "title": "2025年年度报告",
-      "date": "2026-04-13",
-      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002439&id=12082100"
+      "org": "中兴通讯（000063）",
+      "title": "中兴通讯2025年年度报告·第25页",
+      "date": "2026-03-07",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603061820350616_1.pdf#page=25"
     },
     "S39": {
+      "org": "信科移动（688387）",
+      "title": "信科移动2025年年度报告·第17页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821569598_1.pdf#page=17"
+    },
+    "S40": {
+      "org": "Dell’Oro Group",
+      "title": "Dell’Oro Group称，光传输市场在2025年增长至160亿美元",
+      "date": "2026-02-18",
+      "url": "https://www.delloro.com/newsroom/optical-transport-market-grew-to-16-billion-in-2025?article_lang=zh-Hans"
+    },
+    "S41": {
+      "org": "中兴通讯（000063）",
+      "title": "中兴通讯2025年年度报告·第16页",
+      "date": "2026-03-07",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603061820350616_1.pdf#page=16"
+    },
+    "S42": {
+      "org": "紫光股份（000938）",
+      "title": "紫光股份2025年年度报告·第14页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821193996_1.pdf#page=14"
+    },
+    "S43": {
+      "org": "锐捷网络（301165）",
+      "title": "锐捷网络2025年年度报告·第14页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820800000_1.pdf#page=14"
+    },
+    "S44": {
+      "org": "紫光股份（000938）",
+      "title": "紫光股份2025年年度报告·第16页",
+      "date": "2026-04-15",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604141821193996_1.pdf#page=16"
+    },
+    "S45": {
+      "org": "锐捷网络（301165）",
+      "title": "锐捷网络2025年年度报告·第7页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820800000_1.pdf#page=7"
+    },
+    "S46": {
+      "org": "烽火通信（600498）",
+      "title": "烽火通信2025年年度报告·第10页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821544865_1.pdf#page=10"
+    },
+    "S47": {
+      "org": "中国卫星（600118）",
+      "title": "中国卫星2025年年度报告·第10页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820863340_1.pdf#page=10"
+    },
+    "S48": {
+      "org": "中国卫通（601698）",
+      "title": "中国卫通2025年年度报告·第10页",
+      "date": "2026-04-01",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603311820921980_1.pdf#page=10"
+    },
+    "S49": {
+      "org": "华力创通（300045）",
+      "title": "华力创通2025年年度报告·第27页",
+      "date": "2026-04-22",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604211821389224_1.pdf#page=27"
+    },
+    "S50": {
+      "org": "中国卫星（600118）",
+      "title": "中国卫星2025年年度报告·第14页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820863340_1.pdf#page=14"
+    },
+    "S51": {
+      "org": "华力创通（300045）",
+      "title": "华力创通2025年年度报告·第32页",
+      "date": "2026-04-22",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604211821389224_1.pdf#page=32"
+    },
+    "S52": {
+      "org": "海格通信（002465）",
+      "title": "海格通信2025年年度报告·第18页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820807424_1.pdf#page=18"
+    },
+    "S53": {
+      "org": "宜通世纪（300310）",
+      "title": "宜通世纪2025年年度报告·第23页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820867514_1.pdf#page=23"
+    },
+    "S54": {
+      "org": "润建股份（002929）",
+      "title": "润建股份2025年年度报告·第21页",
+      "date": "2026-04-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604261821591585_1.pdf#page=21"
+    },
+    "S55": {
+      "org": "润建股份（002929）",
+      "title": "润建股份2025年年度报告·第20页",
+      "date": "2026-04-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604261821591585_1.pdf#page=20"
+    },
+    "S56": {
+      "org": "普天科技（002544）",
+      "title": "普天科技2025年年度报告·第18页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821566730_1.pdf#page=18"
+    },
+    "S57": {
+      "org": "普天科技（002544）",
+      "title": "普天科技2025年年度报告·第12页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821566730_1.pdf#page=12"
+    },
+    "S58": {
+      "org": "启明星辰（002439）",
+      "title": "启明星辰2025年年度报告·第25页",
+      "date": "2026-04-13",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604121821140575_1.pdf#page=25"
+    },
+    "S59": {
       "org": "奇安信（688561）",
-      "title": "2025年年度报告",
+      "title": "奇安信2025年年度报告·第2页",
       "date": "2026-04-30",
-      "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-30/12285369.PDF"
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604291821768104_1.pdf#page=2"
+    },
+    "S60": {
+      "org": "深信服（300454）",
+      "title": "深信服2025年年度报告·第30页",
+      "date": "2026-04-01",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603311820920610_1.pdf#page=30"
+    },
+    "S61": {
+      "org": "天融信（002212）",
+      "title": "天融信2025年年度报告·第22页",
+      "date": "2026-04-24",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604231821512318_1.pdf#page=22"
+    },
+    "S62": {
+      "org": "中国移动（600941）",
+      "title": "中国移动2025年年度报告·第14页",
+      "date": "2026-03-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603261820773212_1.pdf#page=14"
+    },
+    "S63": {
+      "org": "中国电信（601728）",
+      "title": "中国电信2025年年度报告·第12页",
+      "date": "2026-03-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603241820721508_1.pdf#page=12"
+    },
+    "S64": {
+      "org": "海格通信（002465）",
+      "title": "海格通信2025年年度报告·第14页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820807424_1.pdf#page=14"
+    },
+    "S65": {
+      "org": "海能达（002583）",
+      "title": "海能达2025年年度报告·第30页",
+      "date": "2026-04-08",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604071821049508_1.pdf#page=30"
+    },
+    "S66": {
+      "org": "海能达（002583）",
+      "title": "海能达2025年年度报告·第23页",
+      "date": "2026-04-08",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604071821049508_1.pdf#page=23"
+    },
+    "S67": {
+      "org": "七一二（603712）",
+      "title": "七一二2025年年度报告·第14页",
+      "date": "2026-04-23",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821459348_1.pdf#page=14"
     }
   },
   "research": [
@@ -258,7 +426,7 @@
           ]
         },
         {
-          "t": "3GPP于2026年6月批准首个6G无线接入网研究项目；Release 21首个6G规范计划于2029年3月完成ASN.1/OpenAPI冻结。",
+          "t": "3GPP于2026年6月批准通过首个6G无线接入网研究报告TR 38.914 v1.0.0（6G场景与需求研究完成）；Release 21首个6G规范计划于2029年3月完成ASN.1/OpenAPI冻结。",
           "s": [
             "S1",
             "S2"
@@ -273,8 +441,8 @@
         {
           "t": "本行业按射频、光模块、光纤光缆和天线等上游部件，中游无线/传输/IT网络、卫星、工程与安全，以及下游运营商和专网服务组织。",
           "s": [
-            "S5",
-            "S8"
+            "S3",
+            "S4"
           ]
         },
         {
@@ -293,25 +461,19 @@
         {
           "t": "GSMA Intelligence于2026年预测：2030年末6G连接约5000万，2035年增至24亿；2035年6G约占移动连接23%。",
           "s": [
-            "S3"
-          ]
-        },
-        {
-          "t": "BIS Research预测全球6G市场由2030年79.345亿美元增至2040年2618.949亿美元；口径含6G专用或6G-ready基础设施、设备、应用及硬件材料，不是当前收入。",
-          "s": [
-            "S4"
+            "S5"
           ]
         },
         {
           "t": "GSMA Intelligence预测全球移动数据流量由2025年每月约144 EB升至2035年604 EB，为网络演进的需求背景而非6G收入。",
           "s": [
-            "S3"
+            "S5"
           ]
         }
       ],
       "chart": {
         "type": "line",
-        "title": "GSMA Intelligence全球6G连接数预测（亿，2026年发布）",
+        "title": "GSMA Intelligence全球6G连接数预测（亿，2026年发布；2031–2034为图表读数约值）",
         "x": [
           "2030E",
           "2031E",
@@ -328,7 +490,7 @@
           19,
           24
         ],
-        "s": "S3"
+        "s": "S5"
       }
     },
     {
@@ -338,25 +500,25 @@
         {
           "t": "Dell’Oro：2026年三季度全球RAN收入前五依次为华为、爱立信、诺基亚、中兴、三星，合计97%；未披露单家份额。",
           "s": [
-            "S5"
+            "S3"
           ]
         },
         {
-          "t": "LightCounting按2025年销售额排名中际旭创、新易盛为全球光模块前二；该排名反映现有光通信业务，不是6G订单。",
+          "t": "LightCounting按2025年销售额排名中际旭创、新易盛为全球光模块前二，全球Top10中国厂商占7席；该排名反映现有光通信业务，不是6G订单。",
           "s": [
-            "S9"
+            "S6"
           ]
         },
         {
-          "t": "CRU披露中国移动2025/2026光缆集采：中天19.36%、亨通15.48%、长飞13.55%、烽火11.61%，前四合计60%。",
+          "t": "CRU披露中国移动2025/2026光缆集采中标份额：中天19.36%、亨通15.48%、长飞13.55%、烽火11.61%，前四合计60%（单次集采份额，非全球市场份额）。",
           "s": [
-            "S8"
+            "S4"
           ]
         },
         {
           "t": "Yole统计2024年移动终端RFFE市场高通21%、博通18%，前五合计超70%；该口径不是基站射频市场。",
           "s": [
-            "S6"
+            "S7"
           ]
         }
       ]
@@ -368,20 +530,20 @@
         {
           "t": "射频壁垒在材料、工艺与集成：Yole称FBAR依赖高成本空腔工艺和8英寸晶圆线，BAW可采用Sc-AlN材料体系。",
           "s": [
-            "S7"
+            "S8"
           ]
         },
         {
           "t": "高速光互连已进入1.6T阶段：天孚通信年报披露1.6T光引擎规模量产，但6G所需最终规格仍取决于标准和设备演进。",
           "s": [
-            "S13",
+            "S9",
             "S2"
           ]
         },
         {
-          "t": "信科移动2025年累计开展21项6G预研，完成IMT-2030推进组全部5项关键技术测试；测试预研设备仅小批量订单，未视作规模业务。",
+          "t": "信科移动2025年累计开展21项6G关键技术预研，完成IMT-2030推进组全部5项关键技术测试；6G尚处预研与测试阶段，未形成规模商用收入。",
           "s": [
-            "S21"
+            "S10"
           ]
         }
       ]
@@ -393,13 +555,13 @@
         {
           "t": "无线主设备由华为、爱立信、诺基亚、中兴和三星主导，2026年三季度前五合计占RAN收入97%。",
           "s": [
-            "S5"
+            "S3"
           ]
         },
         {
           "t": "移动终端射频前端由高通、博通、Qorvo、Skyworks、村田等主导；Yole口径2024年市场规模154亿美元，2030年预计超170亿美元。",
           "s": [
-            "S6"
+            "S7"
           ]
         }
       ]
@@ -417,22 +579,22 @@
         {
           "t": "需求侧看移动流量和连接预测：GSMA Intelligence预计2035年6G连接24亿、移动流量每月604 EB，均属预测而非确定订单。",
           "s": [
-            "S3"
+            "S5"
           ]
         },
         {
           "t": "当前网络投资是演进基础而非6G收入：中国移动、中国电信、中国联通2025年资本开支分别为1509亿元、804亿元、542亿元。",
           "s": [
-            "S31",
-            "S32",
-            "S33"
+            "S11",
+            "S12",
+            "S13"
           ]
         },
         {
           "t": "主要风险是标准、频谱、商用终端与资本开支节奏不匹配；预研、小批量测试与规模商用之间仍有较长验证周期。",
           "s": [
             "S1",
-            "S21"
+            "S10"
           ]
         }
       ]
@@ -451,24 +613,23 @@
         {
           "t": "跟踪Dell’Oro的RAN市场、LightCounting光模块排名与运营商集采，且不要把现有5G或数通需求当作6G收入。",
           "s": [
-            "S5",
-            "S9",
-            "S8"
+            "S3",
+            "S6",
+            "S4"
           ]
         },
         {
           "t": "跟踪运营商资本开支和年报中的6G验证进展；对企业披露的在研、送样、小批量订单单独标注，不提前计入现有业务。",
           "s": [
-            "S21",
-            "S31",
-            "S32"
+            "S10",
+            "S11",
+            "S12"
           ]
         },
         {
-          "t": "预测数据保留机构、发布日期和口径，重点复查GSMA Intelligence连接预测及BIS Research市场预测是否更新。",
+          "t": "预测数据保留机构、发布日期和统计口径，重点复查GSMA Intelligence连接数预测是否随3GPP Release 21时间表与商用节奏更新。",
           "s": [
-            "S3",
-            "S4"
+            "S5"
           ]
         }
       ]
@@ -493,8 +654,8 @@
               "localization": {
                 "t": "Yole的手机RFFE数据不能代替基站射频国产化率；国内厂商已有射频器件收入",
                 "s": [
-                  "S6",
-                  "S16"
+                  "S7",
+                  "S14"
                 ]
               },
               "overseas": [
@@ -502,28 +663,28 @@
                   "id": "x-qcom",
                   "t": "2024年移动终端RFFE份额21%，全球第1；口径不是基站射频",
                   "s": [
-                    "S6"
+                    "S7"
                   ]
                 },
                 {
                   "id": "x-broadcom",
                   "t": "2024年移动终端RFFE份额18%，全球第2；口径不是基站射频",
                   "s": [
-                    "S6"
+                    "S7"
                   ]
                 },
                 {
                   "id": "x-qorvo",
                   "t": "2024年移动终端RFFE前五，前五合计份额超过70%",
                   "s": [
-                    "S6"
+                    "S7"
                   ]
                 },
                 {
                   "id": "x-skyworks",
                   "t": "2024年移动终端RFFE前五，前五合计份额超过70%",
                   "s": [
-                    "S6"
+                    "S7"
                   ]
                 }
               ],
@@ -537,33 +698,35 @@
               "dom": {
                 "level": null,
                 "key": {
-                  "t": "BAW/FBAR的材料、空腔工艺、晶圆制造与模组集成是高端射频壁垒",
+                  "t": "BAW/FBAR滤波器依赖美日厂商：Yole称高通（美）、博通（美）、Qorvo（美）、Skyworks（美）、村田（日）前五占移动终端RFFE超70%，博通凭FBAR份额18%；FBAR依赖高成本空腔工艺与8英寸晶圆线",
                   "s": [
-                    "S6",
-                    "S7"
+                    "S7",
+                    "S8"
                   ]
                 },
-                "basis": "手机RFFE份额不能替代基站射频国产化率，暂无可靠统一口径"
+                "basis": "已查Yole《RF Front-End Modules for Mobile 2025》（2025-09-05）及射频滤波器报告解读（2025-12-18）：中国厂商卓胜微在移动终端RFFE全球份额约4%（中国供应商中最高），美日前五合计超70%；但该口径为手机射频前端而非基站/6G射频，且缺中国厂商合计份额，故不定档，将卡点写入key"
               },
               "companies": [
                 {
                   "id": "002194",
-                  "desc": "2025年营收13.52亿元，射频器件占86.41%；介质波导滤波器主要用于5G-A，6G为技术储备",
+                  "desc": "2025年营收13.52亿元，双工器收入9.07亿元、滤波器2.61亿元；客户含华为、爱立信、诺基亚等（非6G收入）",
+                  "s": [
+                    "S14",
+                    "S15"
+                  ]
+                },
+                {
+                  "id": "300134",
+                  "desc": "2025年营收24.58亿元，通信（射频产品）业务收入14.68亿元、占59.71%，同比增长26.46%（非6G收入）",
                   "s": [
                     "S16"
                   ]
                 },
                 {
-                  "id": "300134",
-                  "desc": "2025年营收26.04亿元，通信业务14.68亿元、毛利率3.01%；现有业务为射频器件等通信零部件",
-                  "s": [
-                    "S17"
-                  ]
-                },
-                {
                   "id": "300252",
-                  "desc": "通信领域约占主营收入50%–60%；自2022年参与5G/6G NTN核心网研制，核心网收入不足1%",
+                  "desc": "通信线缆/连接器业务占主营收入50%–60%；自2022年参与5G/6G NTN核心网研制，核心网收入占主营不足1%",
                   "s": [
+                    "S17",
                     "S18"
                   ]
                 }
@@ -580,7 +743,7 @@
               "localization": {
                 "t": "中国厂商在2025年全球光模块销售额排名中位居前二",
                 "s": [
-                  "S9"
+                  "S6"
                 ]
               },
               "overseas": [],
@@ -594,69 +757,70 @@
               "dom": {
                 "level": "lead",
                 "glob": {
-                  "t": "LightCounting按2025年销售额：中际旭创全球第1、新易盛第2",
+                  "t": "LightCounting按2025年光模块销售额：全球Top10中国厂商占7席（第1、2、4、6、7、8、10名），中际旭创第1、新易盛第2（按席位计非销售额份额）",
+                  "v": "Top10占7家",
                   "s": [
-                    "S9"
+                    "S6"
                   ]
                 },
                 "key": {
-                  "t": "更高速率光引擎与激光器芯片需持续迭代；1.6T量产不等于6G规模商用",
+                  "t": "更高速率光引擎与激光器芯片需持续迭代；1.6T光引擎规模量产不等于6G规模商用",
                   "s": [
-                    "S13",
-                    "S15"
+                    "S9",
+                    "S19"
                   ]
                 },
-                "basis": "以第三方全球排名反映中国厂商竞争力，未据此推算国产化率"
+                "basis": "以第三方LightCounting全球光模块销售额排名反映中国厂商竞争力（前二均为中国厂商、Top10中国占7席），属现有光通信业务口径而非6G份额"
               },
               "companies": [
                 {
                   "id": "300308",
                   "desc": "2025年营收382.40亿元、同比增60.25%，主营高速光模块；现有收入不属于6G收入",
                   "s": [
-                    "S10"
+                    "S20"
                   ],
                   "leader": "LightCounting按2025年光模块销售额排名全球第1",
                   "ls": [
-                    "S9"
+                    "S6"
                   ]
                 },
                 {
                   "id": "300502",
-                  "desc": "2025年营收248.42亿元、同比增187.29%，归母净利95.32亿元，主营光模块",
+                  "desc": "2025年营收248.42亿元、同比增187.29%，归母净利95.32亿元，主营光模块（非6G收入）",
                   "s": [
-                    "S11"
+                    "S21"
                   ],
                   "leader": "LightCounting按2025年光模块销售额排名全球第2",
                   "ls": [
-                    "S9"
+                    "S6"
                   ]
                 },
                 {
                   "id": "002281",
-                  "desc": "光器件供应商；年报引Omdia称2024Q4–2025Q3光器件全球份额5.9%、排名第5",
+                  "desc": "光器件供应商；年报引Omdia称2024Q4–2025Q3光器件全球份额5.9%、排名第5（非6G收入）",
                   "s": [
-                    "S12"
+                    "S22"
                   ]
                 },
                 {
                   "id": "300394",
-                  "desc": "光器件与光引擎供应商，2025年报披露1.6T光引擎已规模量产",
+                  "desc": "光器件与光引擎供应商，2025年报披露已完成1.6T光引擎规模量产（现有数通业务非6G收入）",
                   "s": [
-                    "S13"
+                    "S9"
                   ]
                 },
                 {
                   "id": "000988",
-                  "desc": "2025年联接业务收入60.97亿元、同比增53.39%，覆盖光通信器件与模块",
+                  "desc": "2025年联接业务收入60.97亿元、同比增53.39%，覆盖光通信器件与模块（主要为AI算力联接，非6G收入）",
                   "s": [
-                    "S14"
+                    "S23"
                   ]
                 },
                 {
                   "id": "688498",
-                  "desc": "光芯片供应商，2025年数据中心业务收入3.93亿元、同比增719.06%",
+                  "desc": "光芯片供应商，2025年数据中心业务收入约3.93亿元（39,325.78万元）、同比增719.06%（非6G收入）",
                   "s": [
-                    "S15"
+                    "S19"
                   ]
                 }
               ]
@@ -672,10 +836,18 @@
               "localization": {
                 "t": "中国移动该轮集采前四均为中国厂商，合计60%；仅为单次集采份额",
                 "s": [
-                  "S8"
+                  "S4"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-corning",
+                  "t": "2025年全球光纤市场份额19.5%、居全球第1（东兴证券统计，中国经营报报道）；现有光纤市场口径",
+                  "s": [
+                    "S24"
+                  ]
+                }
+              ],
               "gap": {
                 "t": "首版6G标准尚未冻结，不能把5G-A能力直接等同于6G量产能力",
                 "s": [
@@ -684,57 +856,64 @@
                 ]
               },
               "dom": {
-                "level": null,
-                "key": {
-                  "t": "光纤预制棒、低衰减和超大有效面积等性能仍需持续升级",
+                "level": "lead",
+                "glob": {
+                  "t": "华泰证券：2025年中国光纤产量全球占比57%、光缆产量全球占比47%、光棒产量占比59%（现有光通信产量口径，非6G份额）",
+                  "v": "57%",
                   "s": [
-                    "S35"
+                    "S25"
                   ]
                 },
-                "basis": "CRU单次运营商集采份额可证明供应能力，但不等同国产化率或全球市场份额，暂不定档"
+                "key": {
+                  "t": "光纤预制棒占产业链利润约70%，产线建设周期长、光棒扩产周期约12至18个月，预制棒工艺与高端光纤指标仍需升级",
+                  "s": [
+                    "S25"
+                  ]
+                },
+                "basis": "按中国光纤产量全球占比57%（过半）且国内主流运营商集采由本土厂商主导定lead；光缆产量全球占比47%、光棒产量全球占比59%在glob同注披露。原龙头依据CRU中国移动单次集采份额（非全球份额），已改用第三方全球竞争力排名"
               },
               "companies": [
                 {
                   "id": "600522",
-                  "desc": "光缆供应商；CRU披露其中国移动2025/2026光缆集采中标份额19.36%",
+                  "desc": "2025年营收525.00亿元、同比增9.24%，归母净利29.02亿元；受益光通信行业复苏与算力基建提速（非6G收入）",
                   "s": [
-                    "S8"
+                    "S26"
                   ],
-                  "leader": "CRU：中国移动2025/2026光缆集采中标份额第1，19.36%",
+                  "leader": "2025年全球光纤光缆最具竞争力企业第4（网络电信/亚太光通信委员会）",
                   "ls": [
-                    "S8"
+                    "S27"
                   ]
                 },
                 {
                   "id": "600487",
-                  "desc": "具备“光棒—光纤—光缆—光器件”全产业链；中国移动该轮集采份额15.48%",
+                  "desc": "2025年营收668.55亿元、同比增11.45%；具备“光棒-光纤-光缆-光器件”全产业链（非6G收入）",
                   "s": [
-                    "S36",
-                    "S8"
+                    "S28",
+                    "S29"
                   ],
-                  "leader": "CRU：中国移动2025/2026光缆集采中标份额第2，15.48%",
+                  "leader": "2025年全球光纤光缆最具竞争力企业第3（网络电信/亚太光通信委员会）",
                   "ls": [
-                    "S8"
+                    "S27"
                   ]
                 },
                 {
                   "id": "601869",
-                  "desc": "2025年营收142.52亿元、同比增16.85%，海外收入占比超40%；该轮集采份额13.55%",
+                  "desc": "2025年营收142.52亿元、同比增约16.85%，海外业务收入占营收比例超40%（现有光通信收入非6G收入）",
                   "s": [
-                    "S35",
-                    "S8"
+                    "S30",
+                    "S31"
                   ],
-                  "leader": "CRU：中国移动2025/2026光缆集采中标份额第3，13.55%",
+                  "leader": "2025年全球光纤光缆最具竞争力企业第2（网络电信/亚太光通信委员会）",
                   "ls": [
-                    "S8"
+                    "S27"
                   ]
                 },
                 {
                   "id": "600498",
-                  "desc": "2025年营收249.19亿元，通信系统设备收入186.55亿元；该轮光缆集采份额11.61%",
+                  "desc": "2025年光纤及线缆销售收入46.54亿元；中国移动该轮光缆集采中标份额11.61%（单次集采份额非全球份额）",
                   "s": [
-                    "S34",
-                    "S8"
+                    "S32",
+                    "S4"
                   ]
                 }
               ]
@@ -748,10 +927,10 @@
               },
               "barrier": "多频段、多波束、相控阵、材料与射频协同设计，以及量产一致性和成本是主要壁垒",
               "localization": {
-                "t": "两家公司已有基站或民用通信天线业务，但不能据此推算6G天线国产化率",
+                "t": "国内企业已有基站或民用通信天线业务，但不能据此推算6G天线国产化率",
                 "s": [
-                  "S19",
-                  "S20"
+                  "S33",
+                  "S34"
                 ]
               },
               "overseas": [],
@@ -764,21 +943,36 @@
               },
               "dom": {
                 "level": null,
-                "basis": "缺少可比的6G产品国产化率或中国厂商全球份额统计，暂不定档"
+                "key": {
+                  "t": "通宇通讯为全球首家实现AFU天线批量商用的厂商（现有5G产品），并已对毫米波和6G天线做部署与预研；超维度/相控阵天线是后续演进方向",
+                  "s": [
+                    "S35",
+                    "S1"
+                  ]
+                },
+                "basis": "已查通宇通讯、盛路通信、世嘉科技2025年报及信科移动年报：国内厂商基站天线与卫星天线已有规模收入（通宇基站天线6.12亿元、盛路基站天线2.91亿元），但缺统一第三方全球/国内合计份额统计，且6G天线仍处预研阶段，暂不定档"
               },
               "companies": [
                 {
                   "id": "002792",
-                  "desc": "2025年传统通信收入11.54亿元、占95.35%；星载相控阵仅小批量应用，6G天线为预研",
+                  "desc": "2025年基站天线收入6.12亿元（占55.09%），卫星天线收入0.54亿元；6G天线处预研（现有产品非6G收入）",
                   "s": [
-                    "S19"
+                    "S33",
+                    "S35"
                   ]
                 },
                 {
                   "id": "002446",
-                  "desc": "2025年民用通信收入6.03亿元、微波电子6.03亿元；Ku/Ka相控阵仍属研发",
+                  "desc": "2025年基站天线收入2.91亿元（占24.14%），终端天线收入1.27亿元（现有通信天线收入非6G收入）",
                   "s": [
-                    "S20"
+                    "S34"
+                  ]
+                },
+                {
+                  "id": "002796",
+                  "desc": "2025年天线产品收入1.49亿元、同比增长62.26%，占总收入15.76%；射频器件收入3.02亿元（非6G收入）",
+                  "s": [
+                    "S36"
                   ]
                 }
               ]
@@ -805,15 +999,29 @@
               "localization": {
                 "t": "华为、中兴均为2026Q3全球RAN前五，未披露单家份额",
                 "s": [
-                  "S5"
+                  "S3"
                 ]
               },
               "overseas": [
                 {
-                  "id": "x-samsung",
-                  "t": "2026Q3全球RAN收入第5；前五合计97%",
+                  "id": "x-ericsson",
+                  "t": "2026Q3全球RAN收入第2；前五合计占97%（现有RAN业务非6G收入）",
                   "s": [
-                    "S5"
+                    "S3"
+                  ]
+                },
+                {
+                  "id": "x-nokia",
+                  "t": "2026Q3全球RAN收入第3；前五合计占97%（现有RAN业务非6G收入）",
+                  "s": [
+                    "S3"
+                  ]
+                },
+                {
+                  "id": "x-samsung",
+                  "t": "2026Q3全球RAN收入第5；前五合计占97%（现有RAN业务非6G收入）",
+                  "s": [
+                    "S3"
                   ]
                 }
               ],
@@ -827,9 +1035,10 @@
               "dom": {
                 "level": "self",
                 "glob": {
-                  "t": "2026Q3华为、中兴均位列全球RAN收入前五，前五合计97%，单家份额未披露",
+                  "t": "Dell’Oro：2026Q3全球RAN收入华为第1、中兴第4（爱立信第2、诺基亚第3、三星第5）；前五合计97%含非中厂商，非中国厂商合计份额",
+                  "v": "暂无统计",
                   "s": [
-                    "S5"
+                    "S3"
                   ]
                 },
                 "key": {
@@ -839,45 +1048,39 @@
                     "S2"
                   ]
                 },
-                "basis": "以现有RAN全球竞争格局定档，不代表6G未来份额"
+                "basis": "国内无线主设备市场由华为、中兴等本土厂商主导，Dell’Oro 2026Q3全球RAN收入华为第1、中兴第4，据此保留self档并标glob；前五97%含爱立信、诺基亚、三星份额，不能当作中国厂商全球份额，故glob.v标暂无统计；定档反映现有RAN格局非6G份额"
               },
               "companies": [
                 {
                   "id": "x-huawei",
-                  "desc": "2025年销售收入8809亿元、研发投入1923亿元；Dell’Oro列其2026Q3全球RAN第1",
+                  "desc": "2025年集团销售收入8,809亿元、研发投入1,923亿元（集团整体口径非6G收入）；Dell’Oro列其2026Q3全球RAN第1",
                   "s": [
-                    "S22",
-                    "S5"
+                    "S37",
+                    "S3"
                   ],
                   "leader": "Dell’Oro：2026Q3全球RAN收入排名第1",
                   "ls": [
-                    "S5"
+                    "S3"
                   ]
                 },
                 {
                   "id": "000063",
-                  "desc": "通信主设备商；Dell’Oro列其2026Q3全球RAN第4，6G仍处标准与研发阶段",
+                  "desc": "2025年运营商网络业务收入628.57亿元（含无线与有线，非6G口径）；Dell’Oro列其2026Q3全球RAN收入第4",
                   "s": [
-                    "S5",
-                    "S1"
+                    "S38",
+                    "S3"
                   ],
                   "leader": "Dell’Oro：2026Q3全球RAN收入排名第4",
                   "ls": [
-                    "S5"
+                    "S3"
                   ]
                 },
                 {
                   "id": "688387",
-                  "desc": "2025年营收61.44亿元、研发投入占20.86%；累计21项6G预研，测试预研设备仅小批量订单",
+                  "desc": "2025年营收61.45亿元、研发投入占比20.86%；累计推进21项6G关键技术预研、完成IMT-2030推进组5项测试",
                   "s": [
-                    "S21"
-                  ]
-                },
-                {
-                  "id": "x-samsung",
-                  "desc": "Dell’Oro列其2026Q3全球RAN第5；该排名为现有RAN业务，不代表6G商用收入",
-                  "s": [
-                    "S5"
+                    "S39",
+                    "S10"
                   ]
                 }
               ]
@@ -893,11 +1096,26 @@
               "localization": {
                 "t": "中国设备商具备现有光传输和通信系统交付能力，暂无6G传输国产化率",
                 "s": [
-                  "S22",
-                  "S34"
+                  "S40",
+                  "S32"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-ciena",
+                  "t": "Dell’Oro按收入份额：2025年全球光传输系统供应商第2（现有光传输业务非6G收入）",
+                  "s": [
+                    "S40"
+                  ]
+                },
+                {
+                  "id": "x-nokia",
+                  "t": "Dell’Oro按收入份额：2025年全球光传输系统供应商第3（现有光传输业务非6G收入）",
+                  "s": [
+                    "S40"
+                  ]
+                }
+              ],
               "gap": {
                 "t": "首版6G标准尚未冻结，不能把5G-A能力直接等同于6G量产能力",
                 "s": [
@@ -907,29 +1125,37 @@
               },
               "dom": {
                 "level": null,
-                "basis": "缺少可比的6G产品国产化率或中国厂商全球份额统计，暂不定档"
+                "key": {
+                  "t": "Dell’Oro按收入份额：2025年全球光传输前五大系统供应商为华为、Ciena、诺基亚、中兴、思科（华为第1、中兴第4）；APC竞争力榜烽火第5",
+                  "s": [
+                    "S40",
+                    "S27"
+                  ]
+                },
+                "basis": "已查Dell’Oro 2025Q4光传输季度报告新闻稿（2026-02-18）：2025年全球光传输市场约160亿美元、同比增10%，披露华为第1、中兴第4的收入名次但未披露单家份额百分比，也无中国厂商合计全球份额；APC竞争力榜为综合指标非纯份额，且6G传输标准未定，故不定档"
               },
               "companies": [
                 {
                   "id": "x-huawei",
-                  "desc": "现有业务覆盖通信网络设备；2025年研发投入1923亿元，6G传输能力仍待标准演进",
+                  "desc": "2025年集团销售收入8,809亿元、研发投入1,923亿元（集团整体非6G收入）；Dell’Oro 2025全球光传输收入第1",
                   "s": [
-                    "S22",
-                    "S1"
+                    "S37",
+                    "S40"
                   ]
                 },
                 {
                   "id": "000063",
-                  "desc": "全球RAN前五设备商，传输产品服务现有通信网络；不把现网收入计作6G收入",
+                  "desc": "2025年运营商网络收入628.57亿元、占营收46.94%（含无线与有线非6G口径）；Tbit全光平台连续5年获GlobalData Leader评级",
                   "s": [
-                    "S5"
+                    "S38",
+                    "S41"
                   ]
                 },
                 {
                   "id": "600498",
-                  "desc": "光网络与通信系统设备供应商，2025年通信系统设备收入186.55亿元",
+                  "desc": "2025年通信系统设备销售收入186.55亿元、光纤及线缆收入46.54亿元（现有光网络主业非6G收入）",
                   "s": [
-                    "S34"
+                    "S32"
                   ]
                 }
               ]
@@ -945,8 +1171,8 @@
               "localization": {
                 "t": "紫光股份、锐捷网络年报引用IDC中国市场排名，不等同6G IT网络份额",
                 "s": [
-                  "S23",
-                  "S37"
+                  "S42",
+                  "S43"
                 ]
               },
               "overseas": [],
@@ -959,42 +1185,51 @@
               },
               "dom": {
                 "level": null,
-                "basis": "缺少可比的6G产品国产化率或中国厂商全球份额统计，暂不定档"
+                "key": {
+                  "t": "国产整机在中国交换机市场排名靠前（IDC：2025年新华三企业网交换机份额36.1%第1、以太网交换机34.5%第2），但高端交换芯片与6G网络协同仍待演进",
+                  "s": [
+                    "S42",
+                    "S1"
+                  ]
+                },
+                "basis": "已查紫光股份与锐捷网络2025年报引IDC数据：2025年新华三中国以太网交换机份额34.5%（第2）、数据中心交换机33.1%（第2），锐捷中国以太网交换机与数据中心交换机均列第3；单家中国市场份额不能相加冒充国产化率，且缺中国厂商合计全球份额，故不定档"
               },
               "companies": [
                 {
                   "id": "000938",
-                  "desc": "2025年ICT基础设施与服务收入768.47亿元；年报引IDC称企业网交换机中国份额36.1%",
+                  "desc": "2025年ICT基础设施与服务业务收入768.47亿元、占营收79.43%（现有ICT收入非6G收入）",
                   "s": [
-                    "S23"
+                    "S44"
                   ]
                 },
                 {
                   "id": "301165",
-                  "desc": "网络设备商；年报引IDC称2025年中国以太网及数据中心交换机份额均列第3",
+                  "desc": "2025年营收143.16亿元、同比增22.37%；年报引IDC称其中国以太网及数据中心交换机份额均第3（非6G收入）",
+                  "s": [
+                    "S45",
+                    "S43"
+                  ]
+                },
+                {
+                  "id": "x-huawei",
+                  "desc": "2025年集团销售收入8,809亿元、研发投入1,923亿元（集团整体口径非6G收入）；计算产业抓住人工智能机会",
                   "s": [
                     "S37"
                   ]
                 },
                 {
-                  "id": "x-huawei",
-                  "desc": "通信与ICT设备供应商，2025年研发投入1923亿元；现有IT网络收入不等于6G收入",
-                  "s": [
-                    "S22"
-                  ]
-                },
-                {
                   "id": "000063",
-                  "desc": "通信主设备商，具备运营商网络与IT基础设施协同能力；以现有RAN排名佐证市场地位",
+                  "desc": "2025年政企业务收入372.22亿元、同比增100.49%；服务器等算力产品突破头部客户（现有政企业务非6G收入）",
                   "s": [
-                    "S5"
+                    "S38"
                   ]
                 },
                 {
                   "id": "600498",
-                  "desc": "2025年拓展计算与存储业务，同时保持光网络设备和光纤光缆主业",
+                  "desc": "拓展计算与存储成长型业务，深化与运营商、金融、电力等客户合作；2025年营收249.19亿元（非6G收入）",
                   "s": [
-                    "S34"
+                    "S46",
+                    "S32"
                   ]
                 }
               ]
@@ -1010,9 +1245,9 @@
               "localization": {
                 "t": "国内已具备卫星研制、运营、芯片模组和终端业务；6G星地融合仍处标准与研发期",
                 "s": [
-                  "S24",
-                  "S25",
-                  "S26"
+                  "S47",
+                  "S48",
+                  "S49"
                 ]
               },
               "overseas": [],
@@ -1025,35 +1260,44 @@
               },
               "dom": {
                 "level": null,
-                "basis": "缺少可比的6G产品国产化率或中国厂商全球份额统计，暂不定档"
+                "key": {
+                  "t": "星地融合/NTN为6G候选方向；国内已有卫星研制、运营与卫通芯片模组量产，但6G星地融合标准尚未冻结",
+                  "s": [
+                    "S1",
+                    "S49"
+                  ]
+                },
+                "basis": "已查中国卫星、中国卫通、华力创通2025年报：披露各自卫星发射颗数、在轨运营卫星数与卫星业务收入，中国卫通拥有19颗商用通信广播卫星；但缺乏统一第三方中国厂商全球卫星地面站份额统计，且6G星地标准未冻结，故不定档"
               },
               "companies": [
                 {
                   "id": "600118",
-                  "desc": "2025年营收61.03亿元、同比增18.35%；全年发射11颗小/微小卫星并参与卫星互联网配套",
+                  "desc": "2025年营收约61.03亿元（610,294.49万元）、同比增18.35%；全年成功发射11颗小/微小卫星（非6G收入）",
                   "s": [
-                    "S24"
+                    "S50",
+                    "S47"
                   ]
                 },
                 {
                   "id": "601698",
-                  "desc": "2025年营收26.45亿元；截至年末运营管理19颗商用通信广播卫星，覆盖C/Ku/Ka频段",
+                  "desc": "2025年营收26.45亿元；截至年末拥有19颗商用通信广播卫星，“海星通”覆盖全球超95%海上航线（非6G收入）",
                   "s": [
-                    "S25"
+                    "S48"
                   ]
                 },
                 {
                   "id": "300045",
-                  "desc": "2025年卫星通信收入1.97亿元、同比增67.30%；基带射频一体化芯片和模组已量产导入",
+                  "desc": "卫星通信基带射频一体化芯片已量产，车载/手持卫通模组完成量产及客户导入；卫星应用收入3.67亿元（非6G收入）",
                   "s": [
-                    "S26"
+                    "S49",
+                    "S51"
                   ]
                 },
                 {
                   "id": "002465",
-                  "desc": "2025年营收43.88亿元、研发投入占21.15%；产品覆盖卫星通信等，6G属前瞻研发",
+                  "desc": "2025年营收43.88亿元、研发投入占21.15%；开展卫星互联网与6G等新兴领域技术研发（现有收入非6G收入）",
                   "s": [
-                    "S27"
+                    "S52"
                   ]
                 }
               ]
@@ -1085,23 +1329,25 @@
               "companies": [
                 {
                   "id": "300310",
-                  "desc": "2025年通信网络技术服务收入20.49亿元、占81.73%，涵盖工程、维护与优化",
+                  "desc": "2025年通信网络技术服务收入18.40亿元（其中网络工程6.80亿、维护10.39亿），毛利率8.03%（现有服务非6G收入）",
                   "s": [
-                    "S28"
+                    "S53"
                   ]
                 },
                 {
                   "id": "002929",
-                  "desc": "2025年通信网络收入41.86亿元，在手订单约222亿元；6G仅为前瞻布局",
+                  "desc": "2025年通信网络业务收入44.44亿元（占42.94%），截至2025年底在手订单约222亿元（现有通信服务非6G收入）",
                   "s": [
-                    "S29"
+                    "S54",
+                    "S55"
                   ]
                 },
                 {
                   "id": "002544",
-                  "desc": "2025年公网通信收入10.79亿元，提供咨询设计、工程和监理；卫星通信等仍处培育期",
+                  "desc": "2025年公网通信业务收入14.58亿元（占29.85%），提供咨询设计、工程与监理服务（现有业务非6G收入）",
                   "s": [
-                    "S30"
+                    "S56",
+                    "S57"
                   ]
                 }
               ]
@@ -1128,21 +1374,35 @@
               },
               "dom": {
                 "level": "na",
-                "basis": "本地工程建设、运营或安全服务环节，不按进口替代口径定档"
+                "basis": "本地网络安全服务环节，不按进口替代口径定档"
               },
               "companies": [
                 {
                   "id": "002439",
-                  "desc": "2025年营收23.38亿元，信息网络安全业务占99.10%，提供安全产品、服务与解决方案",
+                  "desc": "2025年营收约23.38亿元，信息网络安全业务收入占99.10%；安全产品收入12.67亿元（非6G安全收入）",
                   "s": [
-                    "S38"
+                    "S58"
                   ]
                 },
                 {
                   "id": "688561",
-                  "desc": "2025年营收43.92亿元、归母净利-12.87亿元，主营网络安全产品与服务",
+                  "desc": "2025年营收43.92亿元、同比增0.97%，归母净利-12.87亿元（同比减亏6.68%），主营网络安全产品与服务",
                   "s": [
-                    "S39"
+                    "S59"
+                  ]
+                },
+                {
+                  "id": "300454",
+                  "desc": "2025年网络安全业务收入35.40亿元、占整体收入44.01%，同比小幅减少2.46%（现有安全业务非6G安全收入）",
+                  "s": [
+                    "S60"
+                  ]
+                },
+                {
+                  "id": "002212",
+                  "desc": "2025年营收25.72亿元，网络安全业务收入25.56亿元、占99.37%，其中网络安全产品收入21.52亿元（非6G收入）",
+                  "s": [
+                    "S61"
                   ]
                 }
               ]
@@ -1169,9 +1429,9 @@
               "localization": {
                 "t": "中国运营商均开展6G研究或验证；现有营收和资本开支不是6G收入或投资",
                 "s": [
-                  "S31",
-                  "S32",
-                  "S33"
+                  "S62",
+                  "S63",
+                  "S13"
                 ]
               },
               "overseas": [],
@@ -1189,23 +1449,25 @@
               "companies": [
                 {
                   "id": "600941",
-                  "desc": "2025年营收10502亿元、资本开支1509亿元；6G国际标准立项数居全球运营商第一阵营",
+                  "desc": "2025年营收10,502亿元、资本开支1,509亿元；6G国际标准立项数居全球运营商第一阵营（现有营收非6G收入）",
                   "s": [
-                    "S31"
+                    "S11",
+                    "S62"
                   ]
                 },
                 {
                   "id": "601728",
-                  "desc": "2025年营收5239亿元、资本开支804亿元；年报称6G架构与关键技术验证取得阶段成果",
+                  "desc": "2025年营收5,239亿元、资本开支804亿元；6G系统架构与关键技术验证取得阶段性成果（现有营收非6G收入）",
                   "s": [
-                    "S32"
+                    "S12",
+                    "S63"
                   ]
                 },
                 {
                   "id": "600050",
-                  "desc": "2025年营收3922亿元、资本开支542亿元；5G-A部署超330个城市并布局6G",
+                  "desc": "2025年营收3922亿元、资本开支542亿元；5G-A基站部署超330个城市并布局6G（现有营收非6G收入）",
                   "s": [
-                    "S33"
+                    "S13"
                   ]
                 }
               ]
@@ -1237,16 +1499,32 @@
               "companies": [
                 {
                   "id": "002465",
-                  "desc": "产品覆盖短波、超短波、卫星通信、数字集群和数据链等，服务专用无线通信场景",
+                  "desc": "370MHz应急指挥无线通信专网在全国加速铺开；2025年集团营收43.88亿元（现有专网业务非6G收入）",
                   "s": [
-                    "S27"
+                    "S64",
+                    "S52"
                   ]
                 },
                 {
                   "id": "002544",
-                  "desc": "2025年专网通信与智慧应用收入17.56亿元；卫星通信等新兴方向仍处培育期",
+                  "desc": "2025年专网通信与智慧应用收入21.56亿元、占总收入44.12%（现有专网收入非6G收入）",
                   "s": [
-                    "S30"
+                    "S56"
+                  ]
+                },
+                {
+                  "id": "002583",
+                  "desc": "2025年营收60.09亿元，专业无线通信设备制造业收入49.91亿元、占83.05%；已为30多个国家建国家级公共安全专网",
+                  "s": [
+                    "S65",
+                    "S66"
+                  ]
+                },
+                {
+                  "id": "603712",
+                  "desc": "2025年专用无线通信业务收入20.00亿元，其中终端产品收入12.54亿元、系统集成收入7.46亿元（非6G收入）",
+                  "s": [
+                    "S67"
                   ]
                 }
               ]
