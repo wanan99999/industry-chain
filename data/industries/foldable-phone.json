@@ -1,188 +1,536 @@
 {
   "id": "foldable-phone",
   "name": "折叠屏手机",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "status": "公开资料核实版",
-  "tagline": "折叠屏手机仍属低渗透率高端品类，增量集中在柔性显示、UTG和铰链。国产供应链已有多项量产披露，但细分份额不足，不以整体行业排名替代折叠屏龙头。",
+  "tagline": "折叠屏手机仍是低渗透率高端品类，2026年苹果iPhone Duo入局成为最大变量；成本增量集中在柔性AMOLED、UTG与铰链，国产供应链在面板、材料、OCA和精密零件环节已有量产突破，但高端材料、原片、蒸镀机本体与DDIC份额仍待提升。",
   "share_basis": {
-    "t": "Galaxy Fold整机BOM，总成本636.7美元；华鑫证券2024年研报PDF第14页（印刷页11）图表24—25，原始资料来源CGS-CIMB。显示／触控模组34.4%，机械／机电系统13.7%，顶层合计48.1%",
+    "t": "2019年初代Galaxy Fold整机BOM，总成本636.7美元；华鑫证券2024年研报PDF第14页（印刷页11）图表24—25读数（经矢量柱高与刻度核对），原始资料来源CGS-CIMB。显示／触控模组34.4%（218.8美元）、机械／机电系统13.7%（87.5美元），顶层合计48.1%。2019年初代机型，暂无更新拆解",
     "s": "S1",
-    "rest": "其余51.9%包括SoC、存储、摄像模组、RF／AF、电源管理、电池、蓝牙／Wi-Fi、传感器、配件及其他，未在本链另建顶层环节；机械／机电系统不是纯铰链口径"
+    "rest": "其余51.9%包括SoC、存储、摄像模组、射频/天线、电源管理、电池、声学、传感器及配件等其他组件（2019年初代Galaxy Fold公开拆解口径，2024–2026年新机暂无同口径公开拆解，故保留旧BOM并注明）；机械/机电系统13.7%为含铰链的大口径，TrendForce另估纯铰链单机BOM占比约5%–8%"
   },
   "sources": {
     "S1": {
       "org": "华鑫证券",
-      "title": "折叠屏手机销量逆势增长，产业链增量组件成长可期",
+      "title": "折叠屏手机销量逆势增长，产业链增量组件成长可期·第14页",
       "date": "2024-02-21",
-      "url": "https://pdf.dfcfw.com/pdf/H3_AP202402211622526926_1.pdf"
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202402211622526926_1.pdf#page=14"
     },
     "S2": {
       "org": "TechInsights",
-      "title": "Deep Dive Teardown: Samsung Galaxy Z Fold5 (SM-F946B) Smartphone",
-      "date": "",
+      "title": "Deep Dive Teardown: Samsung Galaxy Z Fold5 (SM-F946B) Smartphone（日期按对应拆解报告DDT-2308-808发布日2023-10-13推断）",
+      "date": "2023-10",
       "url": "https://www.techinsights.com/blog/deep-dive-teardown-samsung-galaxy-z-fold5-sm-f946b-smartphone"
     },
     "S3": {
-      "org": "Omdia",
-      "title": "Foldable smartphone display shipments forecast to increase 44% in 2026 as wider screens gain ground",
-      "date": "2026-10-21",
-      "url": "https://omdia.tech.informa.com/pr/2026/oct/foldable-smartphone-display-shipments-forecast-to-increase-44percent-in-2026-as-wider-screens-gain-ground"
+      "org": "TechInsights",
+      "title": "Deep Dive Teardown of the Samsung Galaxy Z Fold5 SM-F946B Smartphone（拆解报告产品页DDT-2308-808，页面标注Release Date 13/10/2023）",
+      "date": "2023-10-13",
+      "url": "https://www.techinsights.com/products/ddt-2308-808"
     },
     "S4": {
       "org": "Counterpoint Research",
-      "title": "Global Foldable Smartphone Market Q3 2025",
+      "title": "大折叠面板增长预示折叠屏智能手机面板将在2026年下半年复苏",
+      "date": "2026-09-10",
+      "url": "https://counterpointresearch.com/cn/insights/in-fold-panel-growth-signals-h2-2026-recovery-in-foldable-smartphone-panel-shipments-despite-h1-decline"
+    },
+    "S5": {
+      "org": "Counterpoint Research",
+      "title": "2026年全球折叠屏市场预计同比增长21%，三星将保持领先地位",
+      "date": "2026-07-21",
+      "url": "https://counterpointresearch.com/cn/insights/samsung-to-retain-lead-as-global-foldable-market-set-for-21percent-yoy-growth"
+    },
+    "S6": {
+      "org": "TrendForce集邦咨询",
+      "title": "预估2026年iPhone Duo市占近25%，苹果首款折叠机带动供应链升级（日期按官方新闻稿URL编号20260910推断）",
+      "date": "2026-09-10",
+      "url": "https://www.trendforce.cn/presscenter/news/20260910-13229.html"
+    },
+    "S7": {
+      "org": "新浪科技（转199IT，引Counterpoint数据）",
+      "title": "Counterpoint：2026年折叠面板出货增46% 苹果份额29%",
+      "date": "2026-07-02",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-07-02/doc-inifmmms5863082.shtml"
+    },
+    "S8": {
+      "org": "Counterpoint Research",
+      "title": "Global Foldable Smartphone Shipments Hit Record in Q3 2025, Setting Stage for a Breakout 2026",
       "date": "2025-12-02",
       "url": "https://counterpointresearch.com/en/insights/global-foldable-smartphone-market-q3-2025"
     },
-    "S5": {
-      "org": "IDC",
-      "title": "Smartphone Market Share — Quarterly Market Share",
-      "date": "2026-09-08",
-      "url": "https://www.idc.com/tech-market-trends/smartphone-market-share/quarterly-market-share/"
+    "S9": {
+      "org": "爱集微（引TrendForce）",
+      "title": "机构：预估2025年全球折叠手机铰链市场产值将达12亿美元",
+      "date": "2025-08-19",
+      "url": "https://www.laoyaoba.com/n/955685"
     },
-    "S6": {
+    "S10": {
+      "org": "雅式橡塑网（Adsale CPRJ，引产业世界网2026年报告）",
+      "title": "华为小米苹果折叠屏为啥贵？除芯片成本，还有薄膜、胶水与齿轮",
+      "date": "2026-09-16",
+      "url": "https://www.adsalecprj.com/news/article_details/89801.html"
+    },
+    "S11": {
+      "org": "中商情报网",
+      "title": "2025年中国显示驱动芯片市场规模预测及行业竞争格局分析（图）",
+      "date": "2025-04-02",
+      "url": "https://www.askci.com/news/chanye/20250402/092128274355688740275460.shtml"
+    },
+    "S12": {
+      "org": "合肥欣奕华（官网）",
+      "title": "合肥欣奕华分享蒸镀装备国产化实践，呼吁全产业链协同破局",
+      "date": "2026-12-18",
+      "url": "https://imsineva.com/news_display.php?id=603"
+    },
+    "S13": {
+      "org": "玻璃工业网（来源：ETnews、Counterpoint Research）",
+      "title": "Sunic预计明年成为全球显示设备销售龙头",
+      "date": "2026-11-05",
+      "url": "http://www.chinaglassnet.com/info_main/2026115/52635.html"
+    },
+    "S14": {
+      "org": "财联社",
+      "title": "裂屏风波中的iPhone Duo",
+      "date": "2026-10-28",
+      "url": "https://cls.cn/detail/2518348"
+    },
+    "S15": {
       "org": "Apple",
       "title": "Apple unveils iPhone Duo",
       "date": "2026-09-09",
       "url": "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/"
     },
-    "S7": {
-      "org": "爱集微（引TrendForce）",
-      "title": "2025年全球折叠手机铰链产值预计达12亿美元",
-      "date": "2025-08-19",
-      "url": "https://www.laoyaoba.com/n/955685"
+    "S16": {
+      "org": "深圳新闻网",
+      "title": "HUAWEI Mate X7正式发布，折叠引领者，巅峰之上再突破",
+      "date": "2025-11-25",
+      "url": "https://www.sznews.com/news/content/2025-11/25/content_31784962.htm"
     },
-    "S8": {
-      "org": "华为",
-      "title": "HUAWEI Mate X7 产品页",
-      "date": "",
-      "url": "https://consumer.huawei.com/cn/phones/mate-x7/"
-    },
-    "S9": {
-      "org": "三星电子",
-      "title": "三星Galaxy Z Fold7官方发布",
+    "S17": {
+      "org": "三星电子（中国官网新闻）",
+      "title": "三星Galaxy Z Fold7正式发布：树立Galaxy智能手机新标杆",
       "date": "2025-07-16",
       "url": "https://www.samsung.com.cn/news/product/z-fold7/"
     },
-    "S10": {
-      "org": "小米",
-      "title": "Xiaomi MIX Fold 4 产品页",
-      "date": "",
-      "url": "https://www.mi.com/prod/xiaomi-mix-fold-4"
-    },
-    "S11": {
-      "org": "OPPO",
-      "title": "OPPO Find N5 产品页",
-      "date": "",
-      "url": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/"
-    },
-    "S12": {
-      "org": "荣耀",
-      "title": "荣耀Magic V5 产品页",
-      "date": "",
-      "url": "https://www.honor.com/cn/phones/honor-magic-v5/"
-    },
-    "S13": {
-      "org": "vivo",
-      "title": "vivo X Fold5 产品页及参数页",
-      "date": "",
-      "url": "https://www.vivo.com.cn/vivo/xfold5/"
-    },
-    "S14": {
-      "org": "京东方A（000725）",
-      "title": "2025年年度报告",
-      "date": "2026-04-01",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-01/1225068510.PDF"
-    },
-    "S15": {
-      "org": "维信诺（002387）",
-      "title": "2025年年度报告",
-      "date": "2026-04-29",
-      "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12253805.PDF"
-    },
-    "S16": {
-      "org": "奥来德（688378）",
-      "title": "2025年年度报告",
-      "date": "2026-04-22",
-      "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-22/12135030.PDF"
-    },
-    "S17": {
-      "org": "凯盛科技（600552）",
-      "title": "2025年年度报告",
-      "date": "2026-03-31",
-      "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-3/2026-03-31/12045399.PDF"
-    },
     "S18": {
-      "org": "长信科技（300088）",
-      "title": "2025年年度报告",
-      "date": "2026-04-27",
-      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604261821591679_1.pdf"
+      "org": "中国经济网",
+      "title": "雷军年度演讲开启 2024小米科技春晚 众多重磅新品亮相",
+      "date": "2024-07-20",
+      "url": "https://finance.ce.cn/home/jrzq/dc/202407/20/t20240720_39076194.shtml"
     },
     "S19": {
-      "org": "东睦股份（600114）",
-      "title": "2025年年度报告",
-      "date": "2026-04-21",
-      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600114&id=12119505"
+      "org": "央广网",
+      "title": "钛薄了，太强了，全球最薄折叠旗舰OPPO Find N5正式发布",
+      "date": "2025-02-21",
+      "url": "https://tech.cnr.cn/techph/20250221/t20250221_527077513.shtml"
     },
     "S20": {
-      "org": "统联精密（688210）",
-      "title": "2025年年度报告",
-      "date": "2026-04-29",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225249358.PDF"
+      "org": "荣耀（官网新闻稿）",
+      "title": "比想象更强大，荣耀Magic V5 正式发布，售价8999起",
+      "date": "2025-07-02",
+      "url": "https://www.honor.com/cn/news/honor-magic-v5-launch/"
     },
     "S21": {
-      "org": "宜安科技（300328）",
-      "title": "2025年年度报告",
-      "date": "2026-04",
-      "url": "https://www.e-ande.com/uploadpic/info/1225149979.PDF"
+      "org": "vivo（官网新闻稿）",
+      "title": "再创轻薄新纪录 vivo X Fold5旗舰折叠新品正式发布",
+      "date": "2025-06-25",
+      "url": "https://www.vivo.com.cn/brand/news/detail?id=1313&type=3"
     },
     "S22": {
-      "org": "福蓉科技（603327）",
-      "title": "2026年半年度报告",
-      "date": "2026-08-29",
-      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603327&id=12569628"
-    },
-    "S23": {
-      "org": "铂力特（688333）",
-      "title": "2025年年度报告",
-      "date": "2026-04-30",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225265594.PDF"
-    },
-    "S24": {
-      "org": "精研科技（300709）",
-      "title": "2025年年度报告",
-      "date": "2026-04-27",
-      "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300709&id=12205419"
-    },
-    "S25": {
-      "org": "精研科技（300709）",
-      "title": "2026年5月投资者关系活动记录",
-      "date": "2026-05-15",
-      "url": "http://file.finance.sina.com.cn/cn/diaoyan/jgdy/2026/2026-05/2026-05-15/10181117_1.PDF"
-    },
-    "S26": {
-      "org": "斯迪克（300806）",
-      "title": "2025年年度报告",
-      "date": "2026-04-27",
-      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300806&id=12205506"
-    },
-    "S27": {
-      "org": "同花顺财经（引斯迪克调研记录）",
-      "title": "斯迪克：自研OCA已在国内头部终端品牌折叠屏机型批量供货",
+      "org": "证券时报网·人民财讯（同花顺转载）",
+      "title": "斯迪克：OCA光学胶在国内头部终端品牌折叠屏机型实现批量供货",
       "date": "2026-12-08",
       "url": "https://m.10jqka.com.cn/20261208/c682672532.shtml"
     },
+    "S23": {
+      "org": "云英谷科技招股章程（HKEX披露易）",
+      "title": "招股章程（行业概览概要）·第10页",
+      "date": "2026-05-18",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0518/2026051800022_c.pdf#page=10"
+    },
+    "S24": {
+      "org": "云英谷科技招股章程（HKEX披露易）",
+      "title": "招股章程（全球竞争格局）·第84页",
+      "date": "2026-05-18",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0518/2026051800022_c.pdf#page=84"
+    },
+    "S25": {
+      "org": "云英谷科技招股章程（HKEX披露易）",
+      "title": "招股章程（全球前五大厂商表）·第85页",
+      "date": "2026-05-18",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0518/2026051800022_c.pdf#page=85"
+    },
+    "S26": {
+      "org": "云英谷科技招股章程（HKEX披露易）",
+      "title": "招股章程（业务规模）·第156页",
+      "date": "2026-05-18",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0518/2026051800022_c.pdf#page=156"
+    },
+    "S27": {
+      "org": "爱建证券",
+      "title": "折叠屏产业链深度报告（CPI/UTG/铰链/3D打印企业梳理）·第11页",
+      "date": "2025-12-15",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202512151801144777_1.pdf#page=11"
+    },
     "S28": {
-      "org": "鹏鼎控股（002938）",
-      "title": "2025年年度报告",
-      "date": "2026-03-31",
-      "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002938&id=12046827"
+      "org": "爱建证券",
+      "title": "折叠屏产业链深度报告（CPI与UTG对比）·第13页",
+      "date": "2025-12-15",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202512151801144777_1.pdf#page=13"
     },
     "S29": {
-      "org": "领益智造（002600）",
-      "title": "2026年半年度报告",
+      "org": "爱建证券",
+      "title": "折叠屏产业链深度报告（全球UTG市场格局）·第14页",
+      "date": "2025-12-15",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202512151801144777_1.pdf#page=14"
+    },
+    "S30": {
+      "org": "爱建证券",
+      "title": "折叠屏产业链深度报告（UTG厂商布局）·第15页",
+      "date": "2025-12-15",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202512151801144777_1.pdf#page=15"
+    },
+    "S31": {
+      "org": "爱建证券",
+      "title": "折叠屏产业链深度报告（铰链厂商梳理）·第16页",
+      "date": "2025-12-15",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202512151801144777_1.pdf#page=16"
+    },
+    "S32": {
+      "org": "上海证券",
+      "title": "奥来德公司深度报告（OLED材料竞争格局）·第11页",
+      "date": "2024-06-26",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202406271636943526_1.pdf#page=11"
+    },
+    "S33": {
+      "org": "上海证券",
+      "title": "奥来德公司深度报告（6代AMOLED蒸镀机竞争格局）·第15页",
+      "date": "2024-06-26",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202406271636943526_1.pdf#page=15"
+    },
+    "S34": {
+      "org": "上海证券",
+      "title": "奥来德公司深度报告（国内6代线蒸发源配套表）·第16页",
+      "date": "2024-06-26",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202406271636943526_1.pdf#page=16"
+    },
+    "S35": {
+      "org": "西南证券",
+      "title": "折叠屏产业链专题报告（苹果产业链供应图谱）·第4页",
+      "date": "2026-11",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202611181831823021_1.pdf#page=4"
+    },
+    "S36": {
+      "org": "西南证券",
+      "title": "折叠屏产业链专题报告（iPhone Duo铰链格局）·第12页",
+      "date": "2026-11",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202611181831823021_1.pdf#page=12"
+    },
+    "S37": {
+      "org": "西南证券",
+      "title": "折叠屏产业链专题报告（3D打印供应链）·第18页",
+      "date": "2026-11",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202611181831823021_1.pdf#page=18"
+    },
+    "S38": {
+      "org": "华安证券",
+      "title": "汇成股份公司深度报告（显示驱动芯片封测市场）·第16页",
+      "date": "2025-08-29",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202508311737285895_1.pdf#page=16"
+    },
+    "S39": {
+      "org": "京东方A（000725）",
+      "title": "2025年年度报告·第18页",
+      "date": "2026-04-01",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603311820924514_1.pdf#page=18"
+    },
+    "S40": {
+      "org": "维信诺（002387）",
+      "title": "2025年年度报告·第16页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821688846_1.pdf#page=16"
+    },
+    "S41": {
+      "org": "TCL科技（000100）",
+      "title": "2026年半年度报告·第11页",
       "date": "2026-08-29",
-      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002600&id=12572540"
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202608280006757558_1.pdf#page=11"
+    },
+    "S42": {
+      "org": "深天马A（000050）",
+      "title": "2025年年度报告·第15页",
+      "date": "2026-03-14",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603131820553623_1.pdf#page=15"
+    },
+    "S43": {
+      "org": "莱特光电（688150）",
+      "title": "2025年年度报告·第18页",
+      "date": "2026-04-30",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604291821772081_1.pdf#page=18"
+    },
+    "S44": {
+      "org": "莱特光电（688150）",
+      "title": "2025年年度报告·第8页",
+      "date": "2026-04-30",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604291821772081_1.pdf#page=8"
+    },
+    "S45": {
+      "org": "奥来德（688378）",
+      "title": "2025年年度报告·第9页",
+      "date": "2026-04-22",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604211821393196_1.pdf#page=9"
+    },
+    "S46": {
+      "org": "瑞联新材（688550）",
+      "title": "2025年年度报告·第18页",
+      "date": "2026-04-24",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604231821516996_1.pdf#page=18"
+    },
+    "S47": {
+      "org": "万润股份（002643）",
+      "title": "2025年年度报告·第17页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821567016_1.pdf#page=17"
+    },
+    "S48": {
+      "org": "万润股份（002643）",
+      "title": "2025年年度报告·第29页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821567016_1.pdf#page=29"
+    },
+    "S49": {
+      "org": "鼎龙股份（300054）",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-03-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603261820773685_1.pdf#page=13"
+    },
+    "S50": {
+      "org": "鼎龙股份（300054）",
+      "title": "2025年年度报告·第17页",
+      "date": "2026-03-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603261820773685_1.pdf#page=17"
+    },
+    "S51": {
+      "org": "鼎龙股份（300054）",
+      "title": "2025年年度报告·第21页",
+      "date": "2026-03-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603261820773685_1.pdf#page=21"
+    },
+    "S52": {
+      "org": "凯盛科技（600552）",
+      "title": "2025年年度报告·第9页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820873396_1.pdf#page=9"
+    },
+    "S53": {
+      "org": "凯盛科技（600552）",
+      "title": "2026年半年度报告·第9页",
+      "date": "2026-08-26",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202608251828426413_1.pdf#page=9"
+    },
+    "S54": {
+      "org": "长信科技（300088）",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-04-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604261821591679_1.pdf#page=13"
+    },
+    "S55": {
+      "org": "蓝思科技（300433）",
+      "title": "2025年年度报告·第11页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820884466_1.pdf#page=11"
+    },
+    "S56": {
+      "org": "联得装备（300545）",
+      "title": "2026年半年度报告·第10页",
+      "date": "2026-08-26",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202608250006749131_1.pdf#page=10"
+    },
+    "S57": {
+      "org": "豪威集团（603501）",
+      "title": "2025年年度报告·第24页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820863842_1.pdf#page=24"
+    },
+    "S58": {
+      "org": "豪威集团（603501）",
+      "title": "2025年年度报告·第19页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820863842_1.pdf#page=19"
+    },
+    "S59": {
+      "org": "汇成股份（688403）",
+      "title": "2025年年度报告·第8页",
+      "date": "2026-03-20",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603191820651929_1.pdf#page=8"
+    },
+    "S60": {
+      "org": "汇成股份（688403）",
+      "title": "2025年年度报告·第12页",
+      "date": "2026-03-20",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603191820651929_1.pdf#page=12"
+    },
+    "S61": {
+      "org": "颀中科技（688352）",
+      "title": "2025年年度报告·第17页",
+      "date": "2026-04-20",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604191821320865_1.pdf#page=17"
+    },
+    "S62": {
+      "org": "颀中科技（688352）",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-04-20",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604191821320865_1.pdf#page=13"
+    },
+    "S63": {
+      "org": "鹏鼎控股（002938）",
+      "title": "2025年年度报告·第17页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820875864_1.pdf#page=17"
+    },
+    "S64": {
+      "org": "鹏鼎控股（002938）",
+      "title": "2025年年度报告·第18页",
+      "date": "2026-03-31",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820875864_1.pdf#page=18"
+    },
+    "S65": {
+      "org": "东山精密（002384）",
+      "title": "2025年年度报告·第15页",
+      "date": "2026-04-22",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604211821390360_1.pdf#page=15"
+    },
+    "S66": {
+      "org": "东山精密（002384）",
+      "title": "2025年年度报告·第21页",
+      "date": "2026-04-22",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604211821390360_1.pdf#page=21"
+    },
+    "S67": {
+      "org": "弘信电子（300657）",
+      "title": "2025年年度报告·第14页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821688388_1.pdf#page=14"
+    },
+    "S68": {
+      "org": "弘信电子（300657）",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821688388_1.pdf#page=13"
+    },
+    "S69": {
+      "org": "斯迪克（300806）",
+      "title": "2025年年度报告·第24页",
+      "date": "2026-04-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604261821591768_1.pdf#page=24"
+    },
+    "S70": {
+      "org": "晶华新材（603683）",
+      "title": "2025年年度报告·第14页",
+      "date": "2026-04-17",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604161821269024_1.pdf#page=14"
+    },
+    "S71": {
+      "org": "晶华新材（603683）",
+      "title": "2025年年度报告·第21页",
+      "date": "2026-04-17",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604161821269024_1.pdf#page=21"
+    },
+    "S72": {
+      "org": "鹿山新材（603051）",
+      "title": "2025年年度报告·第12页",
+      "date": "2026-04-30",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604291821783642_1.pdf#page=12"
+    },
+    "S73": {
+      "org": "鹿山新材（603051）",
+      "title": "2025年年度报告·第19页",
+      "date": "2026-04-30",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604291821783642_1.pdf#page=19"
+    },
+    "S74": {
+      "org": "东睦股份（600114）",
+      "title": "2025年年度报告·第25页",
+      "date": "2026-04-21",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604201821341903_1.pdf#page=25"
+    },
+    "S75": {
+      "org": "东睦股份（600114）",
+      "title": "2025年年度报告·第29页",
+      "date": "2026-04-21",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604201821341903_1.pdf#page=29"
+    },
+    "S76": {
+      "org": "统联精密（688210）",
+      "title": "2025年年度报告·第12页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821704354_1.pdf#page=12"
+    },
+    "S77": {
+      "org": "统联精密（688210）",
+      "title": "2025年年度报告·第19页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821704354_1.pdf#page=19"
+    },
+    "S78": {
+      "org": "统联精密（688210）",
+      "title": "2025年年度报告·第31页",
+      "date": "2026-04-29",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821704354_1.pdf#page=31"
+    },
+    "S79": {
+      "org": "精研科技（300709）",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-04-27",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604261821591836_1.pdf#page=13"
+    },
+    "S80": {
+      "org": "宜安科技（300328）",
+      "title": "2025年年度报告·第18页",
+      "date": "2026-04-23",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821458278_1.pdf#page=18"
+    },
+    "S81": {
+      "org": "福蓉科技（603327）",
+      "title": "2025年年度报告·第10页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821556152_1.pdf#page=10"
+    },
+    "S82": {
+      "org": "福蓉科技（603327）",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-04-25",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604241821556152_1.pdf#page=13"
+    },
+    "S83": {
+      "org": "领益智造（002600）",
+      "title": "2025年年度报告·第2页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820809352_1.pdf#page=2"
+    },
+    "S84": {
+      "org": "领益智造（002600）",
+      "title": "2025年年度报告·第17页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820809352_1.pdf#page=17"
+    },
+    "S85": {
+      "org": "铂力特（688333）",
+      "title": "2025年年度报告·第19页",
+      "date": "2026-04-30",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604291821774355_1.pdf#page=19"
+    },
+    "S86": {
+      "org": "华曙高科（688433）",
+      "title": "2025年年度报告·第12页",
+      "date": "2026-03-28",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202603271820805864_1.pdf#page=12"
+    },
+    "S87": {
+      "org": "大族激光（002008）",
+      "title": "2025年年度报告·第13页",
+      "date": "2026-04-17",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202604161821273470_1.pdf#page=13"
     }
   },
   "research": [
@@ -191,16 +539,17 @@
       "title": "1 行业是什么",
       "points": [
         {
-          "t": "折叠屏手机以柔性显示模组和铰链实现屏幕反复弯折，在便携机身中提供更大显示面积；现有官方产品覆盖横向、竖向及多折叠形态。",
+          "t": "折叠屏手机是采用柔性OLED显示面板与精密铰链、可反复弯折开合的智能手机，形态包括横向内折（大折叠/阔折叠）、外折与竖向翻盖（小折叠）。相对直板机，其成本与工艺增量集中在柔性显示模组、超薄柔性玻璃（UTG）/CPI盖板与光学胶、精密铰链（MIM/液态金属/3D打印零件）及柔性电路板。",
           "s": [
-            "S8",
-            "S9"
+            "S1",
+            "S27"
           ]
         },
         {
-          "t": "相较直板手机，主要增量集中在柔性AMOLED、盖板、OCA、FPC、铰链及轻量化支撑结构；本行业只收录有明确折叠屏产品、客户或量产披露的公司。",
+          "t": "本链条将上游显示/材料/设备与铰链精密结构件、中游整机组装代工、下游终端品牌分层呈现；成本占比统一采用2019年初代Galaxy Fold整机BOM（总成本636.7美元）口径，并明确标注“2019年初代机型，暂无更新拆解”。",
           "s": [
-            "S1"
+            "S1",
+            "S28"
           ]
         }
       ]
@@ -210,22 +559,18 @@
       "title": "2 产业链与成本结构",
       "points": [
         {
-          "t": "产业链上游包括柔性AMOLED、OLED材料与蒸镀设备、CPI／UTG、DDIC、FPC、OCA，以及MIM、液态金属、CNC、金属3D打印和铰链组装；中游为整机组装，下游为手机品牌。",
+          "t": "上游包括柔性AMOLED面板与OLED材料、蒸镀设备、盖板（UTG/CPI）、DDIC、FPC、OCA及铰链精密零件；中游为整机组装与代工（三星以自产为主，苹果iPhone Duo组装由工业富联等承接）；下游为华为、三星、苹果、小米、OPPO、荣耀、vivo等品牌。",
           "s": [
-            "S1"
+            "S14",
+            "S35",
+            "S4"
           ]
         },
         {
-          "t": "华鑫证券研报PDF第14页（印刷页11）图表24—25引CGS-CIMB拆解：Galaxy Fold总BOM为636.7美元，显示／触控模组218.8美元、占34.4%，机械／机电系统87.5美元、占13.7%，两项合计48.1%。",
-          "s": [
-            "S1"
-          ]
-        },
-        {
-          "t": "机械／机电系统13.7%是大口径，不能写成纯铰链占比；爱集微引TrendForce的另一口径称纯铰链约占单机BOM 5%—8%，两者不得混用或相加。",
+          "t": "成本口径严格区分：2019年初代Galaxy Fold整机BOM 636.7美元中，显示／触控模组218.8美元（34.4%）、机械／机电系统87.5美元（13.7%，为含铰链的大口径）；TrendForce另估纯铰链占单机BOM约5%–8%，2025年全球折叠手机铰链产值预估12亿美元。两组数字口径不同，不可混用。",
           "s": [
             "S1",
-            "S7"
+            "S9"
           ]
         }
       ]
@@ -235,36 +580,40 @@
       "title": "3 市场规模与出货量",
       "points": [
         {
-          "t": "Counterpoint统计2025年三季度全球折叠屏手机出货同比增长14%，占全部智能手机出货2.5%；这是季度实际统计，不是全年预测。",
+          "t": "Counterpoint数据：2025年第三季度全球折叠屏智能手机出货量同比增长14%，创单季历史新高（Galaxy Z Fold7系列带动），但当季折叠机仅占全球智能手机出货量的2.5%，渗透率仍低。",
           "s": [
+            "S8"
+          ]
+        },
+        {
+          "t": "2026年整机出货预测存在明显分歧：TrendForce 2026-09-10官方新闻稿预估2026年全球折叠手机出货约2,020万支（同比仅+0.5%），若排除苹果，安卓品牌合计约1,520万支、同比减少逾20%（主因零部件成本上涨）。而Counterpoint 9月10日面板口径预测2026年折叠面板出货同比+23%（H2占全年61%）。台数与面板片数、不同发布时点不可直接混算。",
+          "s": [
+            "S6",
             "S4"
           ]
         },
         {
-          "t": "Omdia于2026年10月预测2026年折叠AMOLED面板出货2900万片、同比增长44%；口径是面板片数，不等于折叠屏手机整机台数。",
+          "t": "苹果iPhone Duo成为2026年最大增量变量：TrendForce预估其2026年出货约500万支（份额约24.8%）；Counterpoint 2026年7月亦预计苹果首年可占折叠整机份额25%。",
           "s": [
-            "S3"
-          ]
-        },
-        {
-          "t": "IDC于2026年9月更新预测：2026年折叠屏手机出货2290万台、同比增长12.6%，2027年约2700万台、同比增长18%；均为预测值。",
-          "s": [
+            "S6",
             "S5"
           ]
         }
       ],
       "chart": {
         "type": "bar",
-        "title": "IDC全球折叠屏手机出货量预测（百万台，2026年9月更新）",
+        "title": "TrendForce对2026年全球折叠手机主要品牌出货预估（百万支，2026-09-10新闻稿预测值）",
         "x": [
-          "2026E",
-          "2027E"
+          "三星",
+          "华为",
+          "iPhone Duo"
         ],
         "y": [
-          22.9,
-          27.0
+          7.1,
+          5.0,
+          5.0
         ],
-        "s": "S5"
+        "s": "S6"
       }
     },
     {
@@ -272,21 +621,21 @@
       "title": "4 竞争格局",
       "points": [
         {
-          "t": "Omdia预测Samsung Display在2026年折叠AMOLED面板市场份额为66%；这是单家海外面板厂预测份额，不能据此反推中国厂商合计份额。",
+          "t": "整机品牌份额（Counterpoint 2026-07-21官方预测）：三星份额预计由2025年的40%降至2026年的32%但仍居第1；苹果首年预计占25%，华为预计占24%，摩托罗拉与荣耀分别占8%和3%。按正文单列中国大陆品牌加总（华为24%+荣耀3%），中国品牌份额下限约27%。",
           "s": [
-            "S3"
+            "S5"
           ]
         },
         {
-          "t": "Counterpoint披露2025年三季度折叠屏手机出货增长和渗透率，但该公开页没有各品牌精确份额，因此本行业不编造品牌排名或龙头。",
+          "t": "面板端（Counterpoint 2026-09-10官方）：2026Q2全球折叠屏显示面板出货份额为三星显示66%（同比+6%，份额提升13.5个百分点）、京东方22%（份额下降约9个百分点）；2026上半年三星显示、京东方出货同比分别为+10%和-31%。品牌面板采购份额2026年预测为三星33%、苹果27%、华为25%，三家合计86%。",
           "s": [
             "S4"
           ]
         },
         {
-          "t": "苹果于2026年9月发布iPhone Duo，10月16日预售、10月23日开售，折叠屏品牌竞争进一步扩展；官方发布不构成对任何供应商的指向。",
+          "t": "另有Counterpoint全年柔性折叠面板预测经199IT/新浪科技转引为：三星显示57%、京东方22%、维信诺10%、TCL华星9%、天马2%（合计100%），中国大陆四家合计43%。该数据为2026全年预测口径，与Q2单季实际口径并列展示、不混用。",
           "s": [
-            "S6"
+            "S7"
           ]
         }
       ]
@@ -296,30 +645,29 @@
       "title": "5 技术壁垒与国产化",
       "points": [
         {
-          "t": "显示模组需同时解决柔性发光器件、盖板、驱动、贴合和反复弯折可靠性；铰链则需兼顾高强度、耐磨、轻薄、精度与寿命。",
+          "t": "显示模组降本明显但壁垒仍高：TechInsights拆解显示Galaxy Z Fold5主显示子系统（Main Display）重量33.43克、价格121.99美元，而Fold4主显示为34.43克、199.23美元，且Fold4无抗冲击分散层（shock dispersion layer）。博客页未标日期，日期按对应拆解报告DDT-2308-808产品页标注的Release Date（2023-10-13）推断为2023-10。",
           "s": [
-            "S1",
-            "S21",
-            "S24"
+            "S2",
+            "S3"
           ]
         },
         {
-          "t": "TechInsights拆解显示，Fold5主显示／触控子系统成本121.99美元、重33.43克，Fold4对应199.23美元、34.43克；不同代际和机型不能直接当作行业价格曲线。",
+          "t": "材料端分化：OLED核心材料整体自给率据公司年报披露已达32%，但发光层材料国内占比不足5%；CPI薄膜国内仍在量产前夜（瑞华泰中试、长阳延期），全球CPI CR5产量份额78.5%均为境外企业；UTG原片被康宁、AGC主导，国内凯盛以全国产化UTG产业链和8%整体UTG份额追赶。",
           "s": [
-            "S2"
+            "S51",
+            "S32",
+            "S10",
+            "S27",
+            "S29"
           ]
         },
         {
-          "t": "国产UTG已有批量交付和终端订单披露：凯盛科技覆盖原片、薄化与加工，长信科技披露具体荣耀机型供应；但公开资料不足以计算全国自给率。",
+          "t": "驱动与铰链：云英谷是中国大陆最大AMOLED DDIC设计商（2024年大陆份额12.4%、全球5.7%），但全球DDIC前五大仍占81.3%；铰链一级总成由安费诺、新日兴等承接，国内东睦、精研、宜安、铂力特在模组组装、转轴MIM、液态金属零件与3D打印环节形成量产突破。",
           "s": [
-            "S17",
-            "S18"
-          ]
-        },
-        {
-          "t": "金属3D打印已进入具体折叠机型量产：铂力特年报披露OPPO Find N5应用；这不能被扩展为其他品牌或其他机型的供应关系。",
-          "s": [
-            "S23"
+            "S23",
+            "S25",
+            "S36",
+            "S31"
           ]
         }
       ]
@@ -329,21 +677,30 @@
       "title": "6 海外格局",
       "points": [
         {
-          "t": "Omdia预测2026年Samsung Display折叠AMOLED面板份额66%，显示面板环节仍由海外头部厂商占据重要位置。",
+          "t": "韩美厂商占据高端与品牌高地：三星显示2026Q2占全球折叠面板66%；三星电子2026年折叠整机份额预测32%（Counterpoint）或35.1%（TrendForce）；苹果以iPhone Duo入局，TrendForce预计首年出货约500万支、份额约24.8%。",
           "s": [
-            "S3"
-          ]
-        },
-        {
-          "t": "爱集微引TrendForce称新日兴、Amphenol提供折叠手机转轴与金属零组件；公开转引未给出可比份额，故不据此标记龙头。",
-          "s": [
-            "S7"
-          ]
-        },
-        {
-          "t": "苹果iPhone Duo采用7.6英寸内屏、5.4英寸外屏，铰链盖使用100%再生钛的3D打印结构；官方资料未披露相关供应商名称。",
-          "s": [
+            "S4",
+            "S5",
             "S6"
+          ]
+        },
+        {
+          "t": "上游材料与设备海外集中度极高：CPI薄膜CR5（SKC、三菱瓦斯化学、可隆、达迈、杜邦）产量份额约78.5%，日韩占高端约80%；OLED终端材料国外厂商合计超90%；蒸镀机本体Tokki在国内6代AMOLED产线市占率约82%，Sunic（先益系统）亦获全球大额订单；OLED DDIC中商情报网图表列三星电子57.7%、LX Semicon 15.3%、联咏11.1%、瑞鼎4.6%（未标统计年份的图表读数）。",
+          "s": [
+            "S10",
+            "S32",
+            "S33",
+            "S13",
+            "S11"
+          ]
+        },
+        {
+          "t": "海外/台系厂商在精密制造与贴附环节仍有深厚积累：安费诺、KH Vatec、新日兴分别绑定三星或安卓/iPhone一级铰链与转轴供应链，康宁、AGC、肖特（SCHOTT）、日本电气硝子（NEG）在UTG/CPI原片侧居主导。",
+          "s": [
+            "S31",
+            "S36",
+            "S27",
+            "S28"
           ]
         }
       ]
@@ -353,25 +710,27 @@
       "title": "7 驱动因素与风险",
       "points": [
         {
-          "t": "大屏体验、轻薄化和产品形态创新是需求驱动；IDC与Omdia均预计2026年相关出货增长，但两者分别统计整机和面板，不能直接比较。",
+          "t": "驱动力一——苹果入局与生态扩容：iPhone Duo于2026年9月9日（美国当地时间）发布，采用7.6英寸内屏、5.4英寸外屏及100%再生钛3D打印铰链盖，带动UTG、钛合金3D打印、FPC、OCA与整机组装新一轮扩产和订单。",
           "s": [
-            "S5",
-            "S3"
+            "S15",
+            "S14",
+            "S37"
           ]
         },
         {
-          "t": "头部品牌持续推出新品可带动柔性屏、UTG、铰链和轻量化结构升级；具体供应链仍以企业公告和客户披露为准。",
+          "t": "驱动力二——极致轻薄化：2025–2026年旗舰折叠机密集突破轻薄极限，Galaxy Z Fold7折叠厚8.9mm/重215g，OPPO Find N5薄至8.93mm（天穹铰链厚2.35mm），荣耀Magic V5厚8.8mm/重217g，vivo X Fold5轻至217g，直接拉动钛合金、3D打印与高强铝结构件渗透。",
+          "s": [
+            "S17",
+            "S19",
+            "S20",
+            "S21"
+          ]
+        },
+        {
+          "t": "风险：TrendForce预计2026年非苹果安卓折叠机出货同比减少逾20%，零部件成本上涨压缩利润；财联社报道援引iFixit 2026年10月25日压力测试报告，指出折叠时若铰链中心支撑杆无法完全移开、形成应力集中点，可能导致屏幕、铰链与后盖空间干涉并引发裂屏风险，可靠性与维修成本仍是普及瓶颈。",
           "s": [
             "S6",
-            "S8",
-            "S9"
-          ]
-        },
-        {
-          "t": "风险在于折叠屏2025年三季度仅占智能手机出货2.5%，仍属小众高端品类；预测兑现、良率、成本、耐用性和终端售价都会影响放量。",
-          "s": [
-            "S4",
-            "S1"
+            "S14"
           ]
         }
       ]
@@ -381,35 +740,26 @@
       "title": "8 如何跟踪",
       "points": [
         {
-          "t": "分别跟踪Counterpoint、IDC的整机出货与Omdia的面板出货，保留实际值／预测值、季度／年度和台／片口径，不混算。",
+          "t": "跟踪Counterpoint、TrendForce、Omdia等发布的折叠整机出货与折叠面板出货数据：严格区分整机台数与面板片数、单季实际值与全年预测值（如2026年预测从7月Counterpoint的+21%到9月TrendForce的+0.5%波动很大），并分开记录三星显示单季份额与全年预测份额。",
           "s": [
-            "S4",
             "S5",
-            "S3"
+            "S4",
+            "S6"
           ]
         },
         {
-          "t": "跟踪上市公司年报和投资者关系记录中的折叠屏量产、订单、客户和收入披露；样品、送样、在研或小批量测试不提前计为现有业务。",
+          "t": "跟踪iPhone Duo量产爬坡与供应链订单兑现：以财联社等主流媒体对公司证券部的采访、上市公司年报/半年报披露（如蓝思UTG发货、工业富联组装订单）为准，警惕自媒体夸大的独家份额说法（如未经证实的UTG单一供应商70%份额传闻）。",
           "s": [
-            "S19",
-            "S25",
-            "S27"
+            "S14",
+            "S55"
           ]
         },
         {
-          "t": "跟踪新拆解的显示／触控和机械／机电系统成本，同时把纯铰链与大口径机械系统分开，避免成本重复计算。",
+          "t": "跟踪关键材料从验证到量产的跨越：CPI重点看瑞华泰中试转量产、长阳项目进度及国内品牌是否采用国产CPI；DDIC看云英谷及豪威在面板厂的份额变化；铰链与3D打印看国内厂商能否从二级零件进入一级总成配套。",
           "s": [
-            "S1",
-            "S2",
-            "S7"
-          ]
-        },
-        {
-          "t": "跟踪品牌官方新品及材料、铰链、盖板规格，但官方采用某项技术并不等于披露供应商，不能据此映射供应链。",
-          "s": [
-            "S6",
-            "S8",
-            "S11"
+            "S10",
+            "S23",
+            "S36"
           ]
         }
       ]
@@ -429,79 +779,200 @@
               "share": {
                 "v": 34.4,
                 "s": "S1",
-                "note": "Galaxy Fold整机BOM：显示／触控模组218.8美元，占34.4%；华鑫研报PDF第14页（印刷页11）图表24—25，原始资料CGS-CIMB"
+                "note": "2019年初代Galaxy Fold整机BOM：显示／触控模组218.8美元，占34.4%；华鑫证券研报PDF第14页（印刷页11）图表24—25读数（经矢量柱高与刻度核对），原始资料CGS-CIMB；2019年初代机型，暂无更新拆解"
               },
               "barrier": "柔性发光器件、反复弯折寿命、折痕控制、模组贴合、良率和规模交付构成壁垒",
               "localization": {
-                "t": "京东方、维信诺已披露柔性OLED出货或折叠产品量产供货；暂无中国厂商合计份额",
+                "t": "中国大陆厂商（京东方、维信诺、TCL华星、天马）在Counterpoint 2026年预测口径下合计占全球柔性折叠面板43%；TCL科技披露折叠产品已向品牌客户量产交付",
                 "s": [
-                  "S14",
-                  "S15"
+                  "S7",
+                  "S41"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-sdc",
+                  "t": "三星显示：2026Q2全球折叠屏显示面板出货份额66%，全年预测份额57%（Counterpoint口径）",
+                  "s": [
+                    "S4",
+                    "S7"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "Omdia预测Samsung Display在2026年折叠AMOLED面板市场份额为66%",
+                "t": "三星显示2026Q2单季份额66%仍显著高于任何单一中国厂商；Counterpoint预计2026下半年折叠面板出货回升（2026全年面板出货同比+23%预测）",
                 "s": [
-                  "S3"
+                  "S4"
                 ]
               },
               "dom": {
                 "level": null,
-                "key": {
-                  "t": "折叠面板需兼顾反复弯折、折痕控制、可靠性和良率",
+                "glob": {
+                  "v": "43%",
+                  "t": "按Counterpoint 2026年全年预测（新浪科技转199IT报道），中国大陆四家面板厂全球柔性折叠面板份额为京东方22%、维信诺10%、TCL华星9%、天马2%，合计43%，三星显示57%；2026Q2单季实际为三星显示66%、京东方22%（Counterpoint官方）",
                   "s": [
-                    "S1"
+                    "S7",
+                    "S4"
                   ]
                 },
-                "basis": "有海外单家预测份额，但没有国内自给率或中国厂商合计全球份额，暂不定档"
+                "key": {
+                  "t": "三星显示仍是第一大供应商：2026Q2全球折叠面板出货份额66%（京东方22%）；全年预测口径三星显示57%、中国大陆四家合计43%",
+                  "s": [
+                    "S4",
+                    "S7"
+                  ]
+                },
+                "basis": "已找到中国厂商全球折叠OLED份额（2026年预测四家合计43%）及三星显示份额（预测57%、2026Q2实际66%），但未找到折叠OLED面板专门的国内自给率；全球份额未过半，按规则不判国产主导，level留空"
               },
               "companies": [
                 {
                   "id": "000725",
-                  "desc": "2025年营收2045.90亿元，显示器件收入1664.17亿元；柔性OLED出货稳定增长",
+                  "desc": "2025年显示器件业务收入1664.17亿元，柔性OLED器件出货量保持增长；2026Q2全球折叠面板份额22%",
                   "s": [
-                    "S14"
+                    "S39",
+                    "S4"
+                  ],
+                  "leader": "2026年二季度全球折叠屏显示面板出货份额22%，仅次于三星显示（66%）居全球第2（其余厂商合计12%，无单家超过22%）",
+                  "ls": [
+                    "S4"
                   ]
                 },
                 {
                   "id": "002387",
-                  "desc": "2025年营收81.44亿元；合肥6代柔性AMOLED线量产供货折叠等产品，客户含荣耀、小米、OPPO、vivo",
+                  "desc": "2025年营收81.44亿元，其中OLED产品营收78.74亿元（+5.07%）；Counterpoint预测其2026年全球柔性折叠面板份额10%",
                   "s": [
-                    "S15"
+                    "S40",
+                    "S7"
+                  ]
+                },
+                {
+                  "id": "000100",
+                  "desc": "2026年上半年已实现折叠产品向品牌客户量产交付，形成技术开发、客户验证到规模量产的完整能力",
+                  "s": [
+                    "S41"
+                  ]
+                },
+                {
+                  "id": "000050",
+                  "desc": "2025年柔性AMOLED手机显示出货量同比持续增长（公司年报口径）；Counterpoint预测2026年天马占全球柔性折叠面板份额2%",
+                  "s": [
+                    "S42",
+                    "S7"
                   ]
                 }
               ]
             },
             {
               "id": "oled-materials",
-              "name": "OLED发光材料",
+              "name": "OLED发光与功能材料",
               "share": {
                 "v": null,
-                "note": "属于柔性AMOLED上游材料投入，公开资料未披露其占整机BOM的独立比例"
+                "note": "属于柔性AMOLED上游材料投入，公开拆解未披露其占整机BOM的独立比例"
               },
-              "barrier": "发光效率、寿命、色纯度、材料体系迭代、客户验证和批量一致性构成壁垒",
+              "barrier": "发光效率、寿命、色纯度、材料体系迭代、专利壁垒、客户验证和批量一致性构成壁垒",
               "localization": {
-                "t": "奥来德已有有机发光材料收入并进入多家面板厂供应链，但不能据此推算国产化率",
+                "t": "鼎龙股份YPI、PSPI、TFE-INK已在客户端规模销售，并成为部分主流面板客户第一供应商；莱特光电、奥来德等OLED材料已形成亿元级收入",
                 "s": [
-                  "S16"
+                  "S49",
+                  "S44",
+                  "S45"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-idemitsu",
+                  "t": "出光兴产：上海证券研报列为全球OLED有机材料代表厂商，持有蓝色发光材料核心专利布局",
+                  "s": [
+                    "S32"
+                  ]
+                },
+                {
+                  "id": "x-merck",
+                  "t": "默克：被上海证券研报列为占OLED终端材料市场超90%份额的国外代表厂商之一",
+                  "s": [
+                    "S32"
+                  ]
+                },
+                {
+                  "id": "x-samsungsdi",
+                  "t": "三星SDI：被上海证券研报列为全球OLED材料主要国外供应商之一",
+                  "s": [
+                    "S32"
+                  ]
+                },
+                {
+                  "id": "x-udc",
+                  "t": "UDC：被上海证券研报列为全球OLED材料主要国外供应商之一，多项早期磷光OLED专利陆续到期",
+                  "s": [
+                    "S32"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "缺少同口径的国内外折叠屏细分对比，暂不作量化判断",
-                "s": []
+                "t": "上海证券研报引DSCC口径：国外厂商占OLED终端材料超90%份额；电子/空穴功能材料国内占比约12%，发光层材料国内占比不足5%（与“国内OLED核心材料自给率32%”口径不同）",
+                "s": [
+                  "S32"
+                ]
               },
               "dom": {
-                "level": null,
-                "basis": "公司收入和供应链披露可证明国产材料已有应用，缺少折叠屏专用材料的自给率或全球份额"
+                "level": "part",
+                "rate": {
+                  "v": "32%",
+                  "t": "截至2025年国内OLED核心材料自给率32%（鼎龙股份2025年报PDF第21页披露口径，为OLED核心材料整体而非仅折叠材料）；另据上海证券研报PDF第11页引行业口径，电子/空穴功能材料国内占比约12%、发光层不足5%，两种口径层次不同",
+                  "s": [
+                    "S51",
+                    "S32"
+                  ]
+                },
+                "key": {
+                  "t": "高端发光层材料仍由海外主导：国内占比不足5%；电子/空穴功能材料国内占比约12%，国外厂商整体占OLED终端材料超90%（上海证券研报）",
+                  "s": [
+                    "S32"
+                  ]
+                },
+                "basis": "32%为国内OLED核心材料整体自给率（含YPI/PSPI等功能材料），落在30%–80%区间按规则对应part；同时列出电子/空穴12%、发光层<5%的细分口径供对照"
               },
               "companies": [
                 {
-                  "id": "688378",
-                  "desc": "2025年有机发光材料收入2.88亿元、其他功能材料0.61亿元；进入京东方、TCL华星等供应链",
+                  "id": "688150",
+                  "desc": "2025年营收5.52亿元（+17.05%），OLED终端材料实现量产供应，并跻身全球前十",
                   "s": [
-                    "S16"
+                    "S44",
+                    "S43"
+                  ],
+                  "leader": "据Counterpoint《半年期AMOLED材料报告》（公司年报引述），2025年成为首个跻身全球前十的中国OLED终端材料企业（OLED终端材料口径）",
+                  "ls": [
+                    "S43"
+                  ]
+                },
+                {
+                  "id": "688378",
+                  "desc": "2025年有机发光材料营业收入2.88亿元（另有其他功能材料0.61亿元、蒸发源设备2.27亿元）",
+                  "s": [
+                    "S45"
+                  ]
+                },
+                {
+                  "id": "688550",
+                  "desc": "OLED材料主要为升华前材料；2025年显示材料板块（OLED升华前材料+液晶单体）销售收入13.14亿元（+3.04%）",
+                  "s": [
+                    "S46"
+                  ]
+                },
+                {
+                  "id": "002643",
+                  "desc": "子公司九目化学（OLED前端材料）2025年营业收入7.84亿元；三月科技OLED用PSPI成品材料已在下游面板厂实现供应",
+                  "s": [
+                    "S48",
+                    "S47"
+                  ]
+                },
+                {
+                  "id": "300054",
+                  "desc": "YPI、PSPI、TFE-INK已在客户端规模销售；2025年半导体显示材料业务收入5.44亿元（+35.47%，含部分非OLED品类）",
+                  "s": [
+                    "S49",
+                    "S50"
                   ]
                 }
               ]
@@ -513,28 +984,72 @@
                 "v": null,
                 "note": "属于面板制造设备投入，不是单台折叠手机BOM的独立组成，成本占比留空"
               },
-              "barrier": "真空环境、蒸发源控制、膜层均匀性、设备精度、稳定性和产线验证构成壁垒",
+              "barrier": "高真空环境、蒸发源温度均匀性、膜厚精度、蒸镀机对位、长期稳定性与产线验证构成壁垒",
               "localization": {
-                "t": "奥来德蒸发源设备已形成收入并进入国内面板厂供应链",
+                "t": "奥来德子公司上海升翕蒸发源已配套京东方、华星光电、天马等多条国内6代AMOLED线；合肥欣奕华具备G1至G4.5蒸镀机出货实绩",
                 "s": [
-                  "S16"
+                  "S33",
+                  "S34",
+                  "S12"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-canontokki",
+                  "t": "佳能特机（Canon Tokki）：截至2023年3月末在国内6代AMOLED产线蒸镀机市占率约82%，蒸镀机本体不提供蒸发源",
+                  "s": [
+                    "S33"
+                  ]
+                },
+                {
+                  "id": "x-sunic",
+                  "t": "先益系统（Sunic System）：全球两大OLED蒸镀机核心供应商之一；获多家中国企业Micro OLED蒸镀设备订单并交付十余台量产设备",
+                  "s": [
+                    "S13"
+                  ]
+                },
+                {
+                  "id": "x-ulvac",
+                  "t": "爱发科（ULVAC）：国内部分6代AMOLED产线采用其蒸镀机，蒸镀机与蒸发源配套出售（如天马武汉6代线部分产能）",
+                  "s": [
+                    "S33",
+                    "S34"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "缺少同口径的国内外折叠屏细分对比，暂不作量化判断",
-                "s": []
+                "t": "蒸镀机本体长期由佳能Tokki垄断：截至2023年3月末Tokki蒸镀机在国内6代AMOLED产线市占率约82%；合肥欣奕华亦指出高端蒸镀设备及泵、阀等部件仍需进口",
+                "s": [
+                  "S33",
+                  "S12"
+                ]
               },
               "dom": {
                 "level": null,
-                "basis": "已有国产设备收入和客户验证，但没有折叠屏蒸镀设备的国内自给率或全球份额"
+                "key": {
+                  "t": "蒸镀机本体高度依赖进口：截至2023年3月末Tokki在国内6代AMOLED产线蒸镀机市占率约82%；国产厂商在高端蒸镀机及部分泵阀部件上仍处追赶阶段",
+                  "s": [
+                    "S33",
+                    "S12"
+                  ]
+                },
+                "basis": "奥来德蒸发源组件已规模替代并配套多条6代线（2025年收入2.27亿元），合肥欣奕华已交付G1–G4.5蒸镀机；但未查到G6手机OLED蒸镀机本体统一的国产化率百分比，不硬凑档位"
               },
               "companies": [
                 {
                   "id": "688378",
-                  "desc": "2025年蒸发源设备收入2.27亿元；客户覆盖京东方、TCL华星、维信诺、天马、和辉",
+                  "desc": "2025年蒸发源设备收入2.27亿元（+34.38%）；子公司上海升翕蒸发源配套国内多条6代AMOLED产线",
                   "s": [
-                    "S16"
+                    "S45",
+                    "S33",
+                    "S34"
+                  ]
+                },
+                {
+                  "id": "x-sineva",
+                  "desc": "非上市国产设备商：已交付G1/G2.5 OLED及硅基蒸镀设备，2026年向头部面板厂交付G4.5蒸镀机并获新订单",
+                  "s": [
+                    "S12"
                   ]
                 }
               ]
@@ -545,25 +1060,78 @@
               "share": {
                 "v": null,
                 "of": "amoled-screen",
-                "note": "显示模组子项，已包含在34.4%的显示／触控模组内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
-              "barrier": "光学透明度、耐热性、机械强度、耐弯折性、涂布均匀性和表面硬化构成壁垒",
+              "barrier": "光学透明度、耐热性、机械强度、耐弯折性、涂布均匀性和表面硬化涂覆构成壁垒",
               "localization": {
-                "t": "研报将CPI列为柔性盖板路线之一；本次未把仅有样品或测试披露的企业计为现有业务",
+                "t": "国产CPI仍处实验室/中试向规模化量产过渡早期：瑞华泰CPI光学级薄膜中试线尚未量产，长阳科技100万平方米/年CPI项目延期（雅式橡塑网2026-09-16报道）；大陆A股暂无满足量产证据的公司入选本环节companies",
                 "s": [
-                  "S1"
+                  "S10"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-mgc",
+                  "t": "三菱瓦斯化学：与SKC、可隆、达迈、杜邦合计占全球CPI薄膜产量约78.5%",
+                  "s": [
+                    "S10"
+                  ]
+                },
+                {
+                  "id": "x-dupont",
+                  "t": "杜邦：全球CPI薄膜产量前五企业之一，列入CR5（合计约78.5%）名单",
+                  "s": [
+                    "S10"
+                  ]
+                },
+                {
+                  "id": "x-sumitomo-chem",
+                  "t": "住友化学：爱建证券CPI与UTG对比表将住友化学列为CPI代表供应商之一（代表供应商名单口径，非份额排名）",
+                  "s": [
+                    "S28"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "本次未找到满足收录条件的折叠屏CPI量产公司，暂无法比较国内外量产能力",
-                "s": []
+                "t": "全球CPI薄膜产量CR5（SKC、三菱瓦斯化学、可隆、达迈、杜邦）合计约78.5%且均为境外企业，日韩占高端市场约80%；同时UTG成本下降正逐步替代CPI（爱建证券观点）",
+                "s": [
+                  "S10",
+                  "S28"
+                ]
               },
               "dom": {
                 "level": null,
-                "basis": "缺少可核验的折叠屏CPI量产、国内自给率和全球份额数据，暂不定档"
+                "key": {
+                  "t": "全球CPI薄膜CR5产量份额合计约78.5%，均为境外企业；日韩企业占据高端市场约80%份额",
+                  "s": [
+                    "S10"
+                  ]
+                },
+                "basis": "核查了长阳科技年报/半年报、雅式橡塑网2026-09-16报道及券商研报：大陆A股公司（长阳验证延期、瑞华泰中试、鼎龙为YPI而非CPI盖板膜）均无柔性显示用CPI规模量产披露。因规则要求环节companies不能为空，列3家有第三方产量份额出处的境外量产企业；自给率与大陆厂商份额未披露，level留空"
               },
-              "companies": []
+              "companies": [
+                {
+                  "id": "x-skc",
+                  "desc": "韩国CPI薄膜量产企业，列入全球CPI薄膜产量份额前五名单（雅式引产业世界网2026年报告）",
+                  "s": [
+                    "S10"
+                  ]
+                },
+                {
+                  "id": "x-kolon",
+                  "desc": "韩国可隆工业：CPI薄膜量产企业，列入全球CPI薄膜产量份额前五名单（CR5合计约78.5%）",
+                  "s": [
+                    "S10"
+                  ]
+                },
+                {
+                  "id": "x-taimide",
+                  "desc": "中国台湾地区CPI薄膜量产企业，列入全球CPI薄膜产量份额前五名单（CR5合计约78.5%）",
+                  "s": [
+                    "S10"
+                  ]
+                }
+              ]
             },
             {
               "id": "utg-glass",
@@ -571,84 +1139,148 @@
               "share": {
                 "v": null,
                 "of": "amoled-screen",
-                "note": "显示模组子项，已包含在34.4%的显示／触控模组内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
-              "barrier": "玻璃配方、超薄成型、强度、厚度均匀性、耐弯折和规模良率构成壁垒",
+              "barrier": "高强玻璃配方、超薄成型、厚度均匀性、化学强化、耐弯折和规模良率构成壁垒",
               "localization": {
-                "t": "凯盛科技已披露高强玻璃及UTG产业链，二期主体产线建成并批量交付",
+                "t": "凯盛科技UTG二期1500万片产能已于2026年4月达到预定可使用状态、二期全面投产；爱建证券称其构建全国产化UTG产业链并切入荣耀、小米供应链",
                 "s": [
-                  "S17"
+                  "S53",
+                  "S30"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-schott",
+                  "t": "肖特（SCHOTT）：2023年全球UTG整体市场份额45%居首（B&Y Consulting），并被爱建列为UTG代表供应商",
+                  "s": [
+                    "S29",
+                    "S28"
+                  ]
+                },
+                {
+                  "id": "x-corning",
+                  "t": "康宁（Corning）：2023年全球UTG整体市场份额18%居第2（B&Y）；爱建称其与AGC垄断UTG原片生产",
+                  "s": [
+                    "S29",
+                    "S27"
+                  ]
+                },
+                {
+                  "id": "x-neg",
+                  "t": "日本电气硝子（NEG）：爱建证券CPI与UTG对比图表将其列为UTG代表供应商之一",
+                  "s": [
+                    "S28"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "缺少同口径的国内外折叠屏细分对比，暂不作量化判断",
-                "s": []
+                "t": "UTG原片生产被Corning、AGC等海外厂商垄断；2023年全球UTG整体市场CR3超75%（SCHOTT 45%、Corning 18%、Dowo Insys 15%，B&Y Consulting整体UTG口径）",
+                "s": [
+                  "S27",
+                  "S29"
+                ]
               },
               "dom": {
                 "level": null,
                 "key": {
-                  "t": "高强玻璃、极薄薄化与高精度后加工需形成协同能力",
+                  "t": "UTG原片生产主要由康宁、AGC等海外厂商主导；2023年全球UTG整体市场CR3超75%，海外厂商占主导",
                   "s": [
-                    "S17"
+                    "S27",
+                    "S29"
                   ]
                 },
-                "basis": "已有国产UTG产业链和批量交付披露，但没有原片环节的国内自给率或全球份额"
+                "basis": "爱建证券明确指出原片生产被Corning、AGC垄断；未查到UTG原片环节单独的国内自给率。B&Y的凯盛8%+长信5%为含加工的整体UTG口径，不直接当作原片份额"
               },
               "companies": [
                 {
                   "id": "600552",
-                  "desc": "具备“高强玻璃—极薄薄化—高精度后加工”UTG产业链；1500万片二期主体产线建成并批量交付",
+                  "desc": "UTG二期1500万片项目全面投产并实现批量交付；券商称其构建全国产化UTG产业链，切入荣耀、小米供应链",
                   "s": [
-                    "S17"
+                    "S52",
+                    "S53",
+                    "S30"
+                  ],
+                  "leader": "2023年全球UTG市场份额8%，排名第4且为中国大陆厂商第1（B&Y Consulting整体UTG口径，含原片与加工，非仅原片份额）",
+                  "ls": [
+                    "S29"
                   ]
                 }
               ]
             },
             {
               "id": "utg-processing",
-              "name": "UTG减薄加工",
+              "name": "UTG减薄与贴附加工",
               "share": {
                 "v": null,
                 "of": "amoled-screen",
-                "note": "显示模组子项，已包含在34.4%的显示／触控模组内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
-              "barrier": "极薄薄化、成型、贴合、边缘处理、抗冲击与弯折可靠性及加工良率构成壁垒",
+              "barrier": "极薄薄化、成型、贴合、边缘处理、抗冲击与弯折可靠性、贴附气泡控制与良率构成壁垒",
               "localization": {
-                "t": "凯盛科技、长信科技均披露UTG加工能力和批量交付或终端订单",
+                "t": "凯盛科技、长信科技、蓝思科技均披露UTG供货或加工交付；长信为荣耀Magic V Flip2独家供应UTG，联得装备UTG贴附设备向头部客户批量出货",
                 "s": [
-                  "S17",
-                  "S18"
+                  "S52",
+                  "S54",
+                  "S55",
+                  "S56"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-dowo",
+                  "t": "Dowo Insys：2023年全球UTG市场份额15%，排名第3（B&Y Consulting整体UTG口径）",
+                  "s": [
+                    "S29"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "缺少同口径的国内外折叠屏细分对比，暂不作量化判断",
-                "s": []
+                "t": "B&Y Consulting整体UTG份额中韩国Dowo Insys占15%居第3；高端UTG加工与海外原片厂、三星显示供应链协同紧密",
+                "s": [
+                  "S29"
+                ]
               },
               "dom": {
                 "level": null,
                 "key": {
-                  "t": "薄化后仍需兼顾成型、贴合、强度与加工良率",
+                  "t": "国内厂商已打通UTG减薄加工与供货（凯盛、长信、蓝思），并在荣耀等机型独供落地；贴附设备端联得装备实现批量出货",
                   "s": [
-                    "S18"
+                    "S54",
+                    "S56",
+                    "S52"
                   ]
                 },
-                "basis": "已有具体客户和量产证据，但公开资料不足以计算UTG加工国内自给率或中国厂商全球份额"
+                "basis": "UTG减薄加工与贴附细分的国内自给率或全球份额未单独统计；B&Y 2023整体UTG份额凯盛8%、长信5%仅为整体口径参考，不当作加工环节精确份额"
               },
               "companies": [
                 {
                   "id": "600552",
-                  "desc": "UTG覆盖高强玻璃、极薄薄化和高精度后加工；二期主体产线已建成并批量交付",
+                  "desc": "具备高强玻璃、极薄薄化和高精度后加工产业链；UTG二期1500万片项目主体产线建成并批量交付",
                   "s": [
-                    "S17"
+                    "S52"
                   ]
                 },
                 {
                   "id": "300088",
-                  "desc": "UTG覆盖2—20寸、30—100μm；东信光电为荣耀Magic V Flip 2独家供应UTG，并获Magic V6订单",
+                  "desc": "2025年子公司东信光电切入荣耀供应链，为Magic V Flip2独家供应UTG；2026年获荣耀Magic V6订单",
                   "s": [
-                    "S18"
+                    "S54"
+                  ]
+                },
+                {
+                  "id": "300433",
+                  "desc": "为多家高端折叠机供货UTG及3D玻璃盖板等结构件；2026年10月证券部称生产任务饱满、加班生产发货",
+                  "s": [
+                    "S55",
+                    "S14"
+                  ]
+                },
+                {
+                  "id": "300545",
+                  "desc": "折叠屏UTG超薄柔性玻璃贴附类设备已向行业头部客户实现批量出货（公司为贴附设备商）",
+                  "s": [
+                    "S56"
                   ]
                 }
               ]
@@ -659,25 +1291,105 @@
               "share": {
                 "v": null,
                 "of": "amoled-screen",
-                "note": "显示模组子项，已包含在34.4%的显示／触控模组内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
-              "barrier": "显示算法、高压与低功耗设计、工艺适配、良率、面板厂和终端验证构成壁垒",
+              "barrier": "显示驱动算法、高压与低功耗设计、先进制程适配、良率、面板厂和终端验证构成壁垒",
               "localization": {
-                "t": "研报将DDIC列为显示模组组成；本环节未纳入缺乏折叠屏DDIC量产证据的公司",
+                "t": "云英谷为中国大陆最大智能手机AMOLED DDIC设计商（2024年大陆份额12.4%）；豪威OLED DDIC量产出货；封测端颀中、汇成规模领先（华安证券引述2020年大陆显示驱动封测本土市占率34%，为整体封测口径）",
                 "s": [
-                  "S1"
+                  "S23",
+                  "S57",
+                  "S61",
+                  "S59",
+                  "S38"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-samsung",
+                  "t": "三星电子（旗下DDIC业务）：中商情报网图表显示三星电子占OLED DDIC份额57.7%（图表读数，图中未标统计年份）",
+                  "s": [
+                    "S11"
+                  ]
+                },
+                {
+                  "id": "x-lxsemicon",
+                  "t": "LX Semicon：中商情报网图表显示其占OLED DDIC份额15.3%，列第2（图表读数，未标年份）",
+                  "s": [
+                    "S11"
+                  ]
+                },
+                {
+                  "id": "x-novatek",
+                  "t": "联咏科技：中商情报网图表显示其占OLED DDIC份额11.1%，列第3（图表读数，未标年份）",
+                  "s": [
+                    "S11"
+                  ]
+                },
+                {
+                  "id": "x-raydium",
+                  "t": "瑞鼎科技：中商情报网图表显示其占OLED DDIC份额4.6%，列第4（图表读数，未标年份）",
+                  "s": [
+                    "S11"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "本次核验未发现满足条件的折叠屏DDIC量产公司，暂不量化国内外差距",
-                "s": []
+                "t": "全球智能手机AMOLED DDIC由韩台厂商主导：2024年前五大厂商合计占全球销量81.3%，第1名韩国厂商占42.5%，云英谷以5.7%列第5、为前5中唯一中国大陆厂商",
+                "s": [
+                  "S24",
+                  "S25"
+                ]
               },
               "dom": {
                 "level": null,
-                "basis": "缺少折叠屏DDIC量产证据、国内自给率和中国厂商全球份额，暂不定档"
+                "key": {
+                  "t": "2024年全球智能手机AMOLED DDIC前五大厂商合计销量份额81.3%（第1名韩国厂商42.5%）；云英谷全球份额5.7%列第5，为中国大陆最大供应商",
+                  "s": [
+                    "S24",
+                    "S25"
+                  ]
+                },
+                "basis": "招股书第82页37.0%为中国大陆市场需求销量占全球比例，不是大陆厂商供给份额；大陆厂商合计全球供给份额与折叠屏专用DDIC国内自给率未直接披露，故不硬填rate/glob、level留空"
               },
-              "companies": []
+              "companies": [
+                {
+                  "id": "x-yunyinggu",
+                  "desc": "2025年AMOLED DDIC销量52.6百万颗、收入11.057亿元；2024年全球智能手机AMOLED DDIC份额5.7%",
+                  "s": [
+                    "S26",
+                    "S23"
+                  ],
+                  "leader": "按2024年销量计，在中国大陆智能手机AMOLED显示驱动芯片市场份额12.4%、排名第3，且为中国大陆本土供应商第1（弗若斯特沙利文）",
+                  "ls": [
+                    "S23"
+                  ]
+                },
+                {
+                  "id": "603501",
+                  "desc": "智能手机用OLED DDIC已导入一线面板厂商量产出货（非折叠专用口径）；2025年显示解决方案收入9.41亿元（含LCD-TDDI等）",
+                  "s": [
+                    "S57",
+                    "S58"
+                  ]
+                },
+                {
+                  "id": "688403",
+                  "desc": "2025年营收17.83亿元（+18.79%），主营显示驱动芯片封装测试，封测芯片类型涵盖AMOLED显示驱动芯片",
+                  "s": [
+                    "S59",
+                    "S60"
+                  ]
+                },
+                {
+                  "id": "688352",
+                  "desc": "2025年显示驱动芯片封测销量20.8亿颗、收入20.08亿元；COP封装工艺适用于曲面或可折叠AMOLED屏幕",
+                  "s": [
+                    "S61",
+                    "S62"
+                  ]
+                }
+              ]
             },
             {
               "id": "fpc",
@@ -685,36 +1397,59 @@
               "share": {
                 "v": null,
                 "of": "amoled-screen",
-                "note": "显示模组子项，已包含在34.4%的显示／触控模组内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
               "barrier": "超细线路、动态弯折寿命、材料与层间可靠性、精密制造和量产良率构成壁垒",
               "localization": {
-                "t": "鹏鼎控股披露动态弯折FPC模块、超细线路FPC组件用于折叠手机等终端",
+                "t": "鹏鼎披露成为折叠手机核心供货商；东山精密被西南证券列入苹果产业链PCB/FPC供应商；弘信电子FPC收入高增并直供国内主流手机品牌（未单列折叠机型客户）",
                 "s": [
-                  "S28"
+                  "S64",
+                  "S35",
+                  "S67"
                 ]
               },
               "overseas": [],
               "gap": {
-                "t": "缺少同口径的国内外折叠屏细分对比，暂不作量化判断",
-                "s": []
+                "t": "折叠FPC独立全球份额与国内自给率缺少公开权威拆解；东山年报提及MFLEX全球第二产能为公司自述，不单作折叠FPC第三方排名",
+                "s": [
+                  "S65"
+                ]
               },
               "dom": {
                 "level": null,
                 "key": {
-                  "t": "动态弯折寿命与超细线路制造是折叠终端FPC的直接要求",
+                  "t": "动态弯折寿命（百万次级）与极小弯折半径下的超细线路是折叠屏FPC的直接门槛",
                   "s": [
-                    "S28"
+                    "S64",
+                    "S67"
                   ]
                 },
-                "basis": "有折叠屏FPC产品和供应披露，但整体PCB排名不能替代折叠FPC份额，暂不定档"
+                "basis": "有折叠FPC供货及公司收入证据，但折叠FPC细分的国内自给率与全球份额未披露；弘信电子为收入+行业方向证据、未单列折叠机型客户，如实标注"
               },
               "companies": [
                 {
                   "id": "002938",
-                  "desc": "2025年营收391.47亿元、通讯用板254.37亿元；动态弯折FPC模块等用于折叠手机",
+                  "desc": "2025年营收391.47亿元（+11.40%）；动态弯折FPC模块、超细线路FPC组件使公司成为折叠手机等终端核心供货商",
                   "s": [
-                    "S28"
+                    "S63",
+                    "S64"
+                  ]
+                },
+                {
+                  "id": "002384",
+                  "desc": "2025年电子电路产品收入256.20亿元；年报指折叠屏驱动FPC用量提升，被券商列入苹果链PCB/FPC供应商",
+                  "s": [
+                    "S66",
+                    "S65",
+                    "S35"
+                  ]
+                },
+                {
+                  "id": "300657",
+                  "desc": "2025年FPC业务收入38.86亿元（+25.48%），直供国内头部手机品牌；折叠FPC为年报重点应用方向但未单列机型",
+                  "s": [
+                    "S67",
+                    "S68"
                   ]
                 }
               ]
@@ -730,55 +1465,55 @@
               "share": {
                 "v": null,
                 "of": "hinge-assembly",
-                "note": "机械／机电系统子项，已包含在13.7%的大口径内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
-              "barrier": "金属粉末与喂料、模具、脱脂烧结、尺寸精度、强度耐磨和批量一致性构成壁垒",
+              "barrier": "金属粉末与喂料配方、模具、脱脂烧结变形控制、尺寸精度、强度耐磨和批量一致性构成壁垒",
               "localization": {
-                "t": "东睦、统联、精研均有折叠屏相关MIM零件或量产配套披露",
+                "t": "东睦、统联、精研均有折叠屏MIM零件或量产配套收入：东睦折叠等高端消费占MIM收入73.28%，统联MIM产品收入2.77亿元，精研转轴MIM配套安卓品牌",
                 "s": [
-                  "S19",
-                  "S20",
-                  "S25"
+                  "S74",
+                  "S78",
+                  "S79"
                 ]
               },
               "overseas": [],
               "gap": {
-                "t": "爱集微引TrendForce称新日兴、Amphenol提供转轴与金属零组件，但未给可比份额",
+                "t": "爱建证券将Amphenol、KH Vatec、精研科技、东睦股份等列为MIM相关厂商，未给折叠MIM厂商份额百分比",
                 "s": [
-                  "S7"
+                  "S27"
                 ]
               },
               "dom": {
                 "level": null,
                 "key": {
-                  "t": "高强度、高耐磨、尺寸精度和批量一致性是铰链MIM零件的关键要求",
+                  "t": "高强度、高耐磨、尺寸精度和批量一致性是铰链MIM零件的关键要求；耐磨钢等新材料导入提升加工门槛",
                   "s": [
-                    "S24"
+                    "S79"
                   ]
                 },
-                "basis": "多家国内公司已有折叠屏MIM业务，缺少统一的国内自给率和全球份额，暂不定档"
+                "basis": "多家国内企业已有折叠MIM收入或量产配套披露，但折叠屏MIM细分的统一国内自给率和全球份额未公开披露"
               },
               "companies": [
                 {
                   "id": "600114",
-                  "desc": "2025年MIM收入25.40亿元、同比增29.26%；折叠机等高端消费电子占MIM收入73.28%",
+                  "desc": "2025年MIM销售收入25.40亿元（+29.26%），其中折叠机等高端消费电子产品占MIM平台收入73.28%",
                   "s": [
-                    "S19"
+                    "S74"
                   ]
                 },
                 {
                   "id": "688210",
-                  "desc": "折叠屏铰链零件含支撑件、活动杆、定位块、轴盖等；具备MIM及四轴／五轴CNC能力",
+                  "desc": "2025年MIM产品收入2.77亿元；折叠屏铰链精密零件含支撑件、活动杆、定位块、轴盖等，具备MIM制造能力",
                   "s": [
-                    "S20"
+                    "S78",
+                    "S77"
                   ]
                 },
                 {
                   "id": "300709",
-                  "desc": "折叠业务分转轴MIM零件和铰链组件，并配合头部客户量产配套；年报披露高强度、高耐磨要求",
+                  "desc": "具备转轴用MIM零部件及组件制造量产能力，折叠屏手机转轴等终端客户为国内安卓系知名品牌",
                   "s": [
-                    "S24",
-                    "S25"
+                    "S79"
                   ]
                 }
               ]
@@ -789,36 +1524,54 @@
               "share": {
                 "v": null,
                 "of": "hinge-assembly",
-                "note": "机械／机电系统子项，已包含在13.7%的大口径内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
-              "barrier": "材料成分、真空成型、精密模具、弹性与疲劳性能、尺寸精度和成本构成壁垒",
+              "barrier": "非晶合金成分设计、真空成型、精密模具、弹性与疲劳性能、尺寸精度和成本构成壁垒",
               "localization": {
-                "t": "宜安科技非晶合金铰链结构件已批量应用于折叠屏手机",
+                "t": "宜安科技非晶合金产品已在折叠屏手机铰链批量应用，为国内多家知名手机终端提供多款非晶合金铰链结构件",
                 "s": [
-                  "S21"
+                  "S80"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-amphenol",
+                  "t": "安费诺：西南证券研报称其承接iPhone Duo铰链一级总成并供应液态金属主轴等零部件",
+                  "s": [
+                    "S36"
+                  ]
+                },
+                {
+                  "id": "x-shinzu",
+                  "t": "新日兴：西南证券研报称其承接iPhone Duo铰链一级总成并供应液态金属主轴等零部件",
+                  "s": [
+                    "S36"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "缺少同口径的国内外折叠屏细分对比，暂不作量化判断",
-                "s": []
+                "t": "西南证券研报指iPhone Duo铰链一级总成由安费诺、新日兴承接，并供应液态金属主轴等零部件；核心总成环节仍由外资/台系厂商掌握",
+                "s": [
+                  "S36"
+                ]
               },
               "dom": {
                 "level": null,
                 "key": {
-                  "t": "非晶合金用于铰链需兼顾厚度、强度、精度和疲劳性能",
+                  "t": "非晶合金用于铰链需兼顾厚度、强度、精度和疲劳性能；iPhone Duo液态金属主轴配套与总成由安费诺、新日兴等承接",
                   "s": [
-                    "S21"
+                    "S80",
+                    "S36"
                   ]
                 },
-                "basis": "已有国内企业批量应用证据，但没有液态金属铰链结构件自给率或全球份额"
+                "basis": "国内宜安科技非晶合金铰链结构件已批量应用，但苹果链液态金属主轴与一级总成由海外/台系厂商供应；行业国产化率未披露，level留空"
               },
               "companies": [
                 {
                   "id": "300328",
-                  "desc": "非晶合金产品已在折叠屏手机铰链批量应用，为国内多家手机终端提供多款非晶合金铰链结构件",
+                  "desc": "非晶合金产品已在折叠屏手机铰链批量应用，已为国内多家知名手机终端提供多款非晶合金铰链结构件",
                   "s": [
-                    "S21"
+                    "S80"
                   ]
                 }
               ]
@@ -829,52 +1582,59 @@
               "share": {
                 "v": null,
                 "of": "hinge-assembly",
-                "note": "机械／机电系统子项，已包含在13.7%的大口径内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
-              "barrier": "多轴加工、薄壁与复杂结构精度、材料加工、表面处理、自动化和良率构成壁垒",
+              "barrier": "多轴加工、薄壁与复杂结构精度、钛合金/铝合金材料加工、表面处理、自动化和良率构成壁垒",
               "localization": {
-                "t": "统联、福蓉、领益分别披露折叠屏精密零件、铝制结构件材料或支撑板业务",
+                "t": "统联、福蓉、领益分别披露折叠屏精密零件、铝制结构件材料或钛合金/碳纤维支撑板量产与品牌应用",
                 "s": [
-                  "S20",
-                  "S22",
-                  "S29"
+                  "S77",
+                  "S81",
+                  "S83"
                 ]
               },
               "overseas": [],
               "gap": {
-                "t": "缺少同口径的国内外折叠屏细分对比，暂不作量化判断",
-                "s": []
+                "t": "CNC与精密结构件跨品类较多（中框材料、支撑板、转轴零件），口径差异大，公开资料无统一折叠专用份额",
+                "s": [
+                  "S77",
+                  "S82"
+                ]
               },
               "dom": {
                 "level": null,
                 "key": {
-                  "t": "轻薄化要求多轴加工、材料、成型与自动化产线协同",
+                  "t": "轻薄化要求多轴加工、材料、成型与自动化产线协同，折叠中框与支撑板材料向高强度铝合金、钛合金及碳纤维升级",
                   "s": [
-                    "S29"
+                    "S82",
+                    "S83"
                   ]
                 },
-                "basis": "国内企业已有多类折叠屏精密结构件业务，产品口径差异大，无法计算统一自给率或全球份额"
+                "basis": "国内企业已有多类折叠精密结构件量产和收入披露，但产品口径差异大，无法计算统一自给率或全球份额"
               },
               "companies": [
                 {
                   "id": "688210",
-                  "desc": "具备四轴／五轴CNC加工能力，报告期内相关精密零部件已应用于折叠屏手机",
+                  "desc": "2025年营收8.57亿元（+5.24%）；折叠屏产品含支撑件、活动杆、定位块、轴盖等铰链零件，具四/五轴CNC加工能力",
                   "s": [
-                    "S20"
+                    "S76",
+                    "S77"
                   ]
                 },
                 {
                   "id": "603327",
-                  "desc": "2026年上半年消费电子铝制结构件材料收入6.424亿元；披露三星第七代折叠屏、OPPO Find N6等订单／量产",
+                  "desc": "折叠屏铝制中框材料已应用于三星、谷歌、OPPO等品牌；新型7系铝合金材料批量用于三星第七代折叠屏手机",
                   "s": [
-                    "S22"
+                    "S81",
+                    "S82"
                   ]
                 },
                 {
                   "id": "002600",
-                  "desc": "2024年三折叠碳纤维支撑板量产；2026年向北美大客户供应铰链精密结构件、屏幕支撑板等",
+                  "desc": "量产出货超薄钛合金折叠屏支撑件，并独供三折叠碳纤维支撑板（2025年报披露）",
                   "s": [
-                    "S29"
+                    "S83",
+                    "S84"
                   ]
                 }
               ]
@@ -885,39 +1645,59 @@
               "share": {
                 "v": null,
                 "of": "hinge-assembly",
-                "note": "机械／机电系统子项，已包含在13.7%的大口径内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
               "barrier": "钛合金粉末、打印工艺、复杂结构成形、后处理、一致性、成本和规模量产构成壁垒",
               "localization": {
-                "t": "铂力特年报披露金属3D打印已用于OPPO Find N5大规模量产",
+                "t": "铂力特3D打印用于OPPO Find N5天穹铰链（第二个3C大规模量产案例）；西南证券称华曙高科等进入苹果供应链落地，大族激光提供智能手机金属3D打印配套量产设备",
                 "s": [
-                  "S23"
+                  "S85",
+                  "S37",
+                  "S87"
                 ]
               },
               "overseas": [],
               "gap": {
-                "t": "苹果官方披露再生钛3D打印铰链盖但未披露供应商，不能据此映射国内公司",
+                "t": "苹果官方披露iPhone Duo铰链盖采用100%再生钛3D打印但未披露具体供应商，不能直接映射国内公司（华曙/大族聚维等仅按券商研报表述列示）",
                 "s": [
-                  "S6",
-                  "S23"
+                  "S15",
+                  "S37"
                 ]
               },
               "dom": {
                 "level": null,
                 "key": {
-                  "t": "从工艺验证到3C大规模量产仍需解决一致性、后处理与成本",
+                  "t": "从工艺验证到3C大规模量产需解决一致性、后处理与成本；钛合金3D打印已在OPPO、荣耀及苹果新机上落地",
                   "s": [
-                    "S23"
+                    "S85",
+                    "S31",
+                    "S37"
                   ]
                 },
-                "basis": "有具体折叠机型量产案例，但没有行业自给率或中国厂商全球份额，暂不定档"
+                "basis": "有具体折叠机型大规模量产案例，但3D打印在折叠铰链中的渗透率与厂商份额无权威统计，暂不定档"
               },
               "companies": [
                 {
                   "id": "688333",
-                  "desc": "金属3D打印用于OPPO Find N5，是继荣耀Magic V2后第二个3C大规模量产案例",
+                  "desc": "金属3D打印用于OPPO Find N5（继荣耀Magic V2后第二个3C大规模量产案例），使铰链刚性提升36%",
                   "s": [
-                    "S23"
+                    "S85",
+                    "S31"
+                  ]
+                },
+                {
+                  "id": "688433",
+                  "desc": "工业级金属3D打印设备商（40余款设备应用于消费电子等领域）；西南证券研报称其已进入苹果供应链并实现项目落地",
+                  "s": [
+                    "S86",
+                    "S37"
+                  ]
+                },
+                {
+                  "id": "002008",
+                  "desc": "2025年消费电子设备业务营收24.72亿元（+15.33%），在智能手机金属3D打印等项目中提供配套量产设备",
+                  "s": [
+                    "S87"
                   ]
                 }
               ]
@@ -928,47 +1708,81 @@
               "share": {
                 "v": 13.7,
                 "s": "S1",
-                "note": "Galaxy Fold整机BOM：机械／机电系统87.5美元，占13.7%；这是含铰链的大口径，不是纯铰链占比；华鑫研报PDF第14页图表24—25"
+                "note": "2019年初代Galaxy Fold整机BOM：机械／机电系统87.5美元，占13.7%（华鑫研报PDF第14页图表24—25读数核对）；这是含铰链的大口径，纯铰链单机BOM占比约5%–8%（TrendForce）"
               },
-              "barrier": "多零件协同、公差与装配、开合手感、屏幕支撑、疲劳寿命、可靠性和自动化构成壁垒",
+              "barrier": "多零件协同、公差与装配精度、开合手感、屏幕支撑、疲劳寿命、可靠性和自动化装配构成壁垒",
               "localization": {
-                "t": "东睦由MIM零件向零件＋模组发展，精研披露铰链组件量产配套",
+                "t": "东睦配备5条折叠机模组产线并提供铰链组装服务；精研转轴组件规模化供应；TrendForce称新日兴、安费诺长期提供高精度转轴，纯铰链约占BOM 5%–8%",
                 "s": [
-                  "S19",
-                  "S25"
+                  "S31",
+                  "S79",
+                  "S9"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-amphenol",
+                  "t": "安费诺：折叠屏铰链客户涵盖荣耀、小米、OPPO、vivo、摩托罗拉，并被指承接iPhone Duo铰链一级总成",
+                  "s": [
+                    "S31",
+                    "S36"
+                  ]
+                },
+                {
+                  "id": "x-khvatec",
+                  "t": "KH Vatec：自2019年起成为三星Galaxy系列折叠屏手机的铰链主要供应商（爱建证券图表22）",
+                  "s": [
+                    "S31"
+                  ]
+                },
+                {
+                  "id": "x-shinzu",
+                  "t": "新日兴：具备折叠机专用转轴量产能力；TrendForce称其为品牌高精度转轴长期供应商",
+                  "s": [
+                    "S31",
+                    "S9"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "爱集微引TrendForce称新日兴、Amphenol提供转轴与金属零组件；纯铰链约占BOM 5%—8%",
+                "t": "西南证券指出iPhone Duo铰链一级总成由安费诺、新日兴承接，核心总成环节仍掌握在境外厂商手中，国内上市公司以精密零件配套为主",
                 "s": [
-                  "S7"
+                  "S36"
                 ]
               },
               "dom": {
                 "level": null,
                 "key": {
-                  "t": "铰链需兼顾高强度、高耐磨、轻薄、装配精度与寿命",
+                  "t": "核心铰链一级总成仍由境外/台系厂商主导：iPhone Duo铰链一级总成由安费诺、新日兴承接；国内厂商由MIM零件向模组组装升级",
                   "s": [
-                    "S21",
-                    "S24"
+                    "S36",
+                    "S31"
                   ]
                 },
-                "basis": "国内企业已有铰链组件披露，但没有折叠铰链组装的统一国内自给率或中国厂商全球份额"
+                "basis": "国内东睦、精研、瑞声有铰链模组组装或量产配套，但折叠铰链组装的统一国内自给率与中国厂商全球份额未披露；TrendForce只给出铰链产值与BOM占比区间"
               },
               "companies": [
                 {
                   "id": "600114",
-                  "desc": "由MIM零件向“零件＋模组”发展；2025年折叠机等高端消费电子占MIM收入73.28%",
+                  "desc": "配备5条折叠机模组生产线并提供铰链组装服务；折叠机铰链模组能力提升带动订单与产销量大幅提升",
                   "s": [
-                    "S19"
+                    "S31",
+                    "S75"
                   ]
                 },
                 {
                   "id": "300709",
-                  "desc": "折叠业务包含铰链组件，与转轴MIM零件分开披露，并配合头部客户量产配套",
+                  "desc": "折叠屏转轴组件及配套MIM零件通过安卓系头部客户量产验证并规模化供应，折叠转轴量产能力扎实",
                   "s": [
-                    "S25"
+                    "S31",
+                    "S79"
+                  ]
+                },
+                {
+                  "id": "x-aac",
+                  "desc": "联合荣耀开展折叠屏铰链材料与工艺创新，助力荣耀Magic V2铰链实现“折合无缝、展开平整”落地",
+                  "s": [
+                    "S31"
                   ]
                 }
               ]
@@ -984,38 +1798,81 @@
               "share": {
                 "v": null,
                 "of": "amoled-screen",
-                "note": "显示模组子项，已包含在34.4%的显示／触控模组内；公开拆解未给独立比例，不参与顶层合计"
+                "note": "子项已包含在上一级整机BOM大口径成本占比内；2019年初代Galaxy Fold公开拆解未给该细分独立比例，不参与顶层合计"
               },
-              "barrier": "光学透过率、粘接与耐候性、柔性弯折、气泡控制、涂布和贴合工艺构成壁垒",
+              "barrier": "光学透过率、低模量应力解耦、粘接与耐候性、柔性弯折抗蠕变、气泡控制与洁净涂布构成壁垒",
               "localization": {
-                "t": "斯迪克年报披露柔性材料用于一线品牌折叠屏手机，调研记录披露自研OCA批量供货",
+                "t": "斯迪克自研OCA已在国内头部终端品牌折叠屏机型批量供货；晶华新材在折叠场景规模化量产；鹿山新材OCA进入京东方、天马供应链",
                 "s": [
-                  "S26",
-                  "S27"
+                  "S22",
+                  "S70",
+                  "S73"
                 ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-3m",
+                  "t": "3M：雅式橡塑网列为垄断全球OCA 80%以上份额的国际巨头之一（全球OCA整体口径）",
+                  "s": [
+                    "S10"
+                  ]
+                },
+                {
+                  "id": "x-nitto-denko",
+                  "t": "日东电工：雅式橡塑网列为垄断全球OCA 80%以上份额的国际巨头之一（全球OCA整体口径）",
+                  "s": [
+                    "S10"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "缺少同口径的国内外折叠屏细分对比，暂不作量化判断",
-                "s": []
+                "t": "雅式橡塑网称全球OCA被3M、日东电工、三菱垄断80%以上份额（全球OCA口径），折叠OCA单价约647元/平方米；该口径与年报“中国厂商全球OCA份额28%–32%”存在统计差异，不宜直接相加",
+                "s": [
+                  "S10",
+                  "S71"
+                ]
               },
               "dom": {
                 "level": null,
-                "key": {
-                  "t": "折叠应用要求OCA兼顾光学性能、粘接与反复弯折可靠性",
+                "glob": {
+                  "v": "28%–32%",
+                  "t": "晶华新材2025年年度报告PDF第21页披露：2025年中国厂商在全球OCA光学胶膜市场份额约28%–32%（整体OCA光学胶膜口径，非仅折叠屏OCA，也非国内自给率）",
                   "s": [
-                    "S26"
+                    "S71"
                   ]
                 },
-                "basis": "已有国产OCA在头部品牌折叠机型批量供货证据，但没有国内自给率或全球份额"
+                "key": {
+                  "t": "折叠屏OCA需低模量应力解耦以缓解折痕，单价高（雅式文中列647元/平方米）；国产厂商斯迪克、晶华已实现折叠机型批量供货/量产",
+                  "s": [
+                    "S10",
+                    "S22",
+                    "S70"
+                  ]
+                },
+                "basis": "有中国厂商全球OCA整体份额（年报披露约28%–32%），但缺少折叠屏OCA单独的国内自给率；且外资垄断口径与28%–32%口径不同，level留空不定档"
               },
               "companies": [
                 {
                   "id": "300806",
-                  "desc": "2025年营收30.16亿元；自研OCA已在国内头部终端品牌折叠屏机型批量供货",
+                  "desc": "自研OCA已在国内头部终端品牌折叠屏机型批量供货（2026年12月调研披露）；2025年营收30.16亿元",
                   "s": [
-                    "S26",
-                    "S27"
+                    "S22",
+                    "S69"
+                  ]
+                },
+                {
+                  "id": "603683",
+                  "desc": "在折叠屏等柔性显示场景实现规模化量产并批量供货国内外消费电子终端客户（OCA光学胶膜板块）",
+                  "s": [
+                    "S70"
+                  ]
+                },
+                {
+                  "id": "603051",
+                  "desc": "OCA产品含专为柔性折叠OLED全贴合设计的胶膜；整体OCA已进入京东方、天马供应链批量供货",
+                  "s": [
+                    "S72",
+                    "S73"
                   ]
                 }
               ]
@@ -1036,23 +1893,54 @@
               "name": "整机组装／代工",
               "share": {
                 "v": null,
-                "note": "整机BOM口径不再把组装／代工费用作为独立物料项，成本占比留空"
+                "note": "整机BOM口径为物料成本，不把组装／代工费用作为独立物料项重复计入，成本占比留空"
               },
-              "barrier": "复杂整机装配、屏幕与铰链协同、测试、良率、供应链管理和规模交付构成壁垒",
+              "barrier": "复杂整机装配、屏幕与铰链协同、防水防尘、测试、良率、供应链管理和规模交付构成壁垒",
               "localization": {
-                "t": "本次未找到可明确对应折叠屏整机组装且满足收录条件的公司证据，暂不收录",
-                "s": []
+                "t": "财联社报道工业富联负责iPhone Duo整机组装，其证券部确认生产经营及订单正常；西南证券果链组装图谱列工业富联、富士康",
+                "s": [
+                  "S14",
+                  "S35"
+                ]
               },
-              "overseas": [],
+              "overseas": [
+                {
+                  "id": "x-samsung",
+                  "t": "三星电子：折叠整机以自产体系为主；TrendForce预估2026年三星折叠手机出货约710万支（份额35.1%）",
+                  "s": [
+                    "S6"
+                  ]
+                },
+                {
+                  "id": "x-foxconn",
+                  "t": "鸿海精密（富士康）：西南证券苹果产业链图谱将富士康与工业富联同列为整机组装厂商",
+                  "s": [
+                    "S35"
+                  ]
+                }
+              ],
               "gap": {
-                "t": "缺少折叠屏整机组装的明确公司和份额资料，暂不比较国内外差距",
-                "s": []
+                "t": "三星折叠整机以自产体系为主；iPhone Duo初期产能受铰链良率与组装良率约束（西南证券、财联社报道提及组装良率/裂屏挑战）",
+                "s": [
+                  "S6",
+                  "S36",
+                  "S14"
+                ]
               },
               "dom": {
                 "level": "na",
-                "basis": "整机组装属于制造服务，且本次无合格公司条目，不按零部件进口替代口径定档"
+                "basis": "整机组装属于制造服务，不按零部件进口替代口径定档（level=na）。产业格局上，三星折叠以自产为主、华为折叠以自有供应链体系为主（定性说明）；苹果iPhone Duo组装由富士康/工业富联体系承接（财联社、西南证券报道）"
               },
-              "companies": []
+              "companies": [
+                {
+                  "id": "601138",
+                  "desc": "财联社报道其负责苹果iPhone Duo整机组装，公司证券部确认目前生产经营及订单情况均正常",
+                  "s": [
+                    "S14",
+                    "S35"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1074,74 +1962,89 @@
               },
               "barrier": "产品定义、软硬件整合、显示与铰链协同、可靠性验证、渠道和品牌生态构成壁垒",
               "localization": {
-                "t": "华为、小米、OPPO、荣耀、vivo均有官方折叠屏产品；公开来源未给可比的中国品牌合计份额",
+                "t": "华为、小米、OPPO、荣耀、vivo均有量产的旗舰折叠机型；Counterpoint预测2026年华为与荣耀合计占全球折叠整机出货27%（仅单列中国品牌加总）",
                 "s": [
-                  "S8",
-                  "S10",
-                  "S11",
-                  "S12",
-                  "S13"
+                  "S16",
+                  "S18",
+                  "S19",
+                  "S20",
+                  "S21",
+                  "S5"
                 ]
               },
               "overseas": [],
               "gap": {
-                "t": "Counterpoint公开页未给各品牌精确份额，因此不量化国内外品牌差距",
+                "t": "三星与苹果全球影响力强：Counterpoint预测2026年三星份额32%、苹果25%；TrendForce预测2026年三星35.1%、苹果iPhone Duo约24.8%，两机构预测时点不同存在差异",
                 "s": [
-                  "S4"
+                  "S5",
+                  "S6"
                 ]
               },
               "dom": {
                 "level": "na",
-                "basis": "终端品牌环节不按零部件进口替代口径定档；公开来源未给出可比的中国品牌合计份额"
+                "glob": {
+                  "v": "27%",
+                  "t": "Counterpoint 2026年7月21日官方预测口径：2026年华为占全球折叠屏智能手机出货份额24%、荣耀3%，合计27%。仅加总正文单列的中国大陆品牌（不含摩托罗拉8%）；未单列的小米/OPPO/vivo等在剩余Others份额中，故27%为中国品牌下限口径。TrendForce 9月10日另预测华为单家24.8%",
+                  "s": [
+                    "S5",
+                    "S6"
+                  ]
+                },
+                "basis": "终端品牌环节不按零部件进口替代口径定档（level=na）；glob按Counterpoint官方预测加总正文单列的中国大陆品牌份额（华为24%+荣耀3%=27%，2026年预测值）"
               },
               "companies": [
                 {
                   "id": "x-huawei",
-                  "desc": "Mate X7配备8英寸可折叠柔性OLED内屏、6.49英寸外屏，采用UTG玻璃、碳纤维支撑层及水滴铰链",
+                  "desc": "Mate X7搭载超可靠折叠玄武架构，配玄武水滴铰链、第二代玄武钢化昆仑玻璃外屏与三重复合超韧叠层内屏",
                   "s": [
-                    "S8"
-                  ]
-                },
-                {
-                  "id": "x-samsung",
-                  "desc": "Galaxy Z Fold7于2025年7月9日发布，配备8英寸内屏和6.5英寸外屏",
-                  "s": [
-                    "S9"
-                  ]
-                },
-                {
-                  "id": "x-apple",
-                  "desc": "iPhone Duo于2026年9月发布，配备7.6英寸内屏、5.4英寸外屏，铰链盖采用100%再生钛3D打印结构",
-                  "s": [
+                    "S16"
+                  ],
+                  "leader": "Counterpoint预测2026年华为全球折叠屏手机出货份额24%，居全球第3、中国大陆品牌第1；TrendForce另预测华为2026年出货约500万支（份额24.8%）",
+                  "ls": [
+                    "S5",
                     "S6"
                   ]
                 },
                 {
-                  "id": "x-xiaomi",
-                  "desc": "MIX Fold 4采用小米龙骨转轴，并在机身结构中使用碳纤维材料",
+                  "id": "x-samsung",
+                  "desc": "Galaxy Z Fold7于7月25日全渠道开售（13999元起），配8.0英寸内屏、6.5英寸外屏，厚8.9mm、重215g",
                   "s": [
-                    "S10"
+                    "S17"
+                  ]
+                },
+                {
+                  "id": "x-apple",
+                  "desc": "iPhone Duo于2026年9月9日（美国当地时间）发布，配7.6英寸内屏、5.4英寸外屏，铰链盖用100%再生钛3D打印",
+                  "s": [
+                    "S15"
+                  ]
+                },
+                {
+                  "id": "x-xiaomi",
+                  "desc": "MIX Fold 4于7月23日正式开售（8999元起），采用小米龙骨转轴2.0与全碳架构",
+                  "s": [
+                    "S18"
                   ]
                 },
                 {
                   "id": "x-oppo",
-                  "desc": "Find N5机身厚度8.93mm，采用钛合金天穹铰链、3D打印钛合金及UTG",
+                  "desc": "Find N5机身薄至8.93mm，配2.35mm厚钛合金天穹铰链（最薄零件0.15mm）及航空级钛合金3D打印部件",
                   "s": [
-                    "S11"
+                    "S19"
                   ]
                 },
                 {
                   "id": "x-honor",
-                  "desc": "Magic V5配备7.95英寸可折叠柔性OLED内屏，采用鲁班缓震铰链",
+                  "desc": "Magic V5于2025年7月2日发布（8999元起），厚8.8mm、重217g，铰链零件匹配精度提升至0.003mm",
                   "s": [
-                    "S12"
+                    "S20"
                   ]
                 },
                 {
                   "id": "x-vivo",
-                  "desc": "X Fold5于2025年6月上市，配备8.03英寸AMOLED内屏，采用轻量铰链",
+                  "desc": "X Fold5于6月25日发布、7月2日开售（6999元起），机身轻至217g并具IPX8/IPX9防护",
                   "s": [
-                    "S13"
+                    "S21"
                   ]
                 }
               ]

@@ -4691,5 +4691,173 @@
   "name": "超捷股份",
   "market": "A",
   "ex": "SZ"
+ },
+ "x-kolon": {
+  "name": "可隆工业（Kolon Industries）",
+  "market": "KR",
+  "code": "120115.KS"
+ },
+ "x-taimide": {
+  "name": "达迈科技",
+  "market": "TW",
+  "code": "3645.TWO"
+ },
+ "x-mgc": {
+  "name": "三菱瓦斯化学",
+  "market": "JP",
+  "code": "4182.T"
+ },
+ "x-sineva": {
+  "name": "合肥欣奕华",
+  "market": "PRIVATE"
+ },
+ "x-sdc": {
+  "name": "三星显示",
+  "market": "KR"
+ },
+ "x-udc": {
+  "name": "通用显示（UDC）",
+  "market": "US",
+  "code": "OLED"
+ },
+ "x-canontokki": {
+  "name": "佳能特机（Canon Tokki）",
+  "market": "JP"
+ },
+ "x-sunic": {
+  "name": "先益系统（Sunic System）",
+  "market": "KR"
+ },
+ "x-ulvac": {
+  "name": "爱发科（ULVAC）",
+  "market": "JP",
+  "code": "6728.T"
+ },
+ "x-schott": {
+  "name": "肖特（SCHOTT）",
+  "market": "EU"
+ },
+ "x-corning": {
+  "name": "康宁（Corning）",
+  "market": "US",
+  "code": "GLW"
+ },
+ "x-neg": {
+  "name": "日本电气硝子（NEG）",
+  "market": "JP",
+  "code": "5214.T"
+ },
+ "x-dowo": {
+  "name": "Dowo Insys",
+  "market": "KR"
+ },
+ "x-yunyinggu": {
+  "name": "云英谷科技",
+  "market": "HK",
+  "code": "3310.HK"
+ },
+ "x-lxsemicon": {
+  "name": "LX Semicon",
+  "market": "KR",
+  "code": "066970.KS"
+ },
+ "x-novatek": {
+  "name": "联咏科技",
+  "market": "TW",
+  "code": "3034.TW"
+ },
+ "x-raydium": {
+  "name": "瑞鼎科技",
+  "market": "TW",
+  "code": "3592.TW"
+ },
+ "x-3m": {
+  "name": "3M",
+  "market": "US",
+  "code": "MMM"
+ },
+ "x-nitto-denko": {
+  "name": "日东电工",
+  "market": "JP",
+  "code": "6988.T"
+ },
+ "x-aac": {
+  "name": "瑞声科技",
+  "market": "HK",
+  "code": "2018.HK"
+ },
+ "x-khvatec": {
+  "name": "KH Vatec",
+  "market": "KR"
+ },
+ "x-shinzu": {
+  "name": "新日兴",
+  "market": "TW",
+  "code": "3376.TW"
+ },
+ "000100": {
+  "name": "TCL科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "000050": {
+  "name": "深天马A",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688150": {
+  "name": "莱特光电",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688550": {
+  "name": "瑞联新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002643": {
+  "name": "万润股份",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300433": {
+  "name": "蓝思科技",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "300545": {
+  "name": "联得装备",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "688403": {
+  "name": "汇成股份",
+  "market": "A",
+  "ex": "SH"
+ },
+ "688352": {
+  "name": "颀中科技",
+  "market": "A",
+  "ex": "SH"
+ },
+ "300657": {
+  "name": "弘信电子",
+  "market": "A",
+  "ex": "SZ"
+ },
+ "603683": {
+  "name": "晶华新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "603051": {
+  "name": "鹿山新材",
+  "market": "A",
+  "ex": "SH"
+ },
+ "002008": {
+  "name": "大族激光",
+  "market": "A",
+  "ex": "SZ"
  }
 }
